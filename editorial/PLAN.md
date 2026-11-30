@@ -11,7 +11,7 @@ Le site francophone le plus fiable et le plus rapide pour savoir quelles aides f
 - appels d'offres Québec PME (catégorie à développer avec SEAO)
 
 ## Prochains sujets
-1. ESSOR 1B/1C (2026-11-13) et volet 2 (2026-11-16) publiés. Suivre la révision des aides (le cadre ESSOR échoit le 31 mars 2027). Piste : ESSOR volet 3 (environnement, 75 % de cumul pour énergies renouvelables/hydrogène vert) après lecture mot à mot de la section 5.
+1. ESSOR 1B/1C (2026-11-13), volet 2 (2026-11-16) et 1A (2026-11-30) publiés : volet 1 complet. Piste : page de référence ESSOR (tous les volets) quand le volet 3 sera couvert. Suivre la révision des aides (le cadre ESSOR échoit le 31 mars 2027). Piste : ESSOR volet 3 (environnement, 75 % de cumul pour énergies renouvelables/hydrogène vert) après lecture mot à mot de la section 5.
 2. Suivi de la révision des aides aux entreprises (fin des prêts pardonnables, 9 nov. 2026) : mettre à jour l'article dès que des modalités officielles sont publiées.
 3. Productivité-Compétences : appel Formation aux gestionnaires publié le 2026-11-19. Piste : appel « Économie verte et transformation numérique » (lire le guide CPMT). Pilier « Subventions salariales et formation » quand la catégorie emploi aura ~5 articles (2 actuellement : EEC, Productivité-Compétences).
 5. Pilier « Subventions pour PME au Québec » publié le 2026-11-17 (/subventions-pme-quebec/) : le mettre à jour à chaque nouvel article de subvention et au 1er de chaque mois. Piste : pilier « Aides aux entreprises touchées par les tarifs » (PAUPME, IRRT, budget fédéral).

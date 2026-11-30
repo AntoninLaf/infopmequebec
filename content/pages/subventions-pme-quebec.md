@@ -5,7 +5,7 @@ description: "Guide des subventions, prêts et garanties offerts aux PME du Qué
 
 Ce guide réunit les principaux programmes d'aide financière que les PME du Québec peuvent demander en ce moment, selon les articles d'InfoPME Québec. Pour chaque programme, il indique la forme d'aide, le montant maximal, à qui il s'adresse et l'échéance à surveiller. Les détails et les sources officielles se trouvent dans l'article lié.
 
-*Mis à jour le 27 novembre 2026. Les montants et les dates proviennent des articles liés, vérifiés aux sources officielles à la date indiquée dans chacun.*
+*Mis à jour le 30 novembre 2026. Les montants et les dates proviennent des articles liés, vérifiés aux sources officielles à la date indiquée dans chacun.*
 
 ## Les dates limites à ne pas manquer
 
@@ -23,6 +23,7 @@ Plusieurs programmes québécois acceptent les demandes en continu, mais leur ca
 | Programme | Forme d'aide | Montant | Pour qui |
 |---|---|---|---|
 | [ESSOR, sous-volets 1B et 1C (numérique)](/essor-diagnostic-numerique-plan-numerique-subvention-pme/) | Contribution non remboursable, 50 % des dépenses admissibles | Au plus 20 000 $ (diagnostic et plan) et 50 000 $ (mise en œuvre) | Entreprises de 250 employés et moins ayant un chiffre d'affaires d'au moins 2,5 M$ |
+| [ESSOR, sous-volet 1A (études de faisabilité)](/essor-etude-faisabilite-subvention-pme-50000/) | Contribution non remboursable, 50 % des dépenses admissibles | Au plus 50 000 $ par projet (250 000 $ pour les équipementiers et transformateurs de l'aluminium) | Entreprises à but lucratif et d'économie sociale immatriculées au Québec, sans limite de taille |
 | [ESSOR, volet 2 (projets d'investissement)](/essor-volet-2-projets-investissement-pme-pret-garantie/) | Prêt et garantie de prêt à privilégier; subvention aussi prévue | Au plus 25 % des dépenses admissibles en impact budgétaire et 10 M$ par projet | Projets d'au moins 100 000 $ de dépenses admissibles |
 | [DÉPART](/programme-depart-subvention-pme-regions-125000/) | Subvention, jusqu'à 50 % des dépenses admissibles (60 % pour les études de faisabilité) | 15 000 $ à 125 000 $ par demande | PME de 250 employés ou moins situées dans les MRC ciblées |
 
@@ -52,6 +53,8 @@ Plusieurs programmes québécois acceptent les demandes en continu, mais leur ca
 **Vous voulez numériser vos opérations ou intégrer l'IA?** Le [diagnostic et le plan numérique d'ESSOR](/essor-diagnostic-numerique-plan-numerique-subvention-pme/) sont non remboursables, mais réservés aux entreprises d'au moins 2,5 M$ de chiffre d'affaires. L'[IRIA de DEC](/iria-dec-intelligence-artificielle-pme-quebec/) offre une aide remboursable, et les coûts n'y sont admissibles qu'à partir du dépôt de la demande.
 
 **Vous voulez développer des marchés hors Québec?** Le [PSCE](/psce-subvention-exportation-pme-quebec-60000/) subventionne salons, représentant commercial à l'étranger et certifications, mais seulement pendant des périodes de dépôt de deux semaines : la prochaine est prévue au printemps 2027.
+
+**Vous évaluez un projet d'implantation ou d'expansion?** Une étude de faisabilité (marché, site, technologie, réglementation) peut être financée à 50 %, jusqu'à 50 000 $, par le [sous-volet 1A d'ESSOR](/essor-etude-faisabilite-subvention-pme-50000/). Dans une MRC ciblée, [DÉPART](/programme-depart-subvention-pme-regions-125000/) couvre aussi ces études, jusqu'à 60 %.
 
 **Vous investissez dans de l'équipement ou une hausse de production?** Voyez [ESSOR volet 2](/essor-volet-2-projets-investissement-pme-pret-garantie/) pour les projets d'au moins 100 000 $, et, si vous êtes dans une MRC ciblée, [DÉPART](/programme-depart-subvention-pme-regions-125000/). Dans huit territoires jugés économiquement vulnérables par DEC, l'[appui ciblé de DEC](/dec-mrc-economiquement-vulnerables-aide-pme/) finance aussi des projets non innovants (première transformation, hébergement touristique, commerces essentiels). Dans l'Est de Montréal, l'[appui de DEC à l'Est de Montréal](/dec-est-de-montreal-aide-pme-50-pourcent/) finance généralement jusqu'à 50 % des coûts autorisés, sans intérêt. Côté fiscal, le [budget fédéral 2026](/budget-federal-2026-pme-megadeduction-productivite/) propose la déduction immédiate des biens admissibles acquis à compter du 15 septembre 2026 (mesure encore à adopter par une loi).
 
