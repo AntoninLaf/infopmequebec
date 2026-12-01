@@ -5,7 +5,7 @@ description: "Guide des programmes de Développement économique Canada (DEC) ou
 
 Développement économique Canada pour les régions du Québec (**DEC**) est l'agence fédérale de développement régional au Québec. Ce guide réunit les programmes de DEC qui acceptent en ce moment les demandes des PME et que la rédaction a analysés. Pour chacun, il indique la forme d'aide, le taux maximal, les conditions clés et l'échéance connue. Les détails et les sources officielles se trouvent dans l'article lié.
 
-*Mis à jour le 27 novembre 2026. Les taux, montants et dates proviennent des articles liés, vérifiés aux pages officielles de DEC à la date indiquée dans chacun.*
+*Mis à jour le 1er décembre 2026. Les taux, montants et dates proviennent des articles liés, vérifiés aux pages officielles de DEC à la date indiquée dans chacun.*
 
 ## Les programmes de DEC ouverts aux PME
 

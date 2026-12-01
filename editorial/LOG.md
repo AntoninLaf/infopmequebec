@@ -178,3 +178,16 @@
 - Écarté : investissements d'IQ dans trois fonds de capital de risque (communiqué MEIE du 24 nov. 2026, max. 105 M$; AQC Capital III, Antifragile I, Ascension Capital III) : pas de programme auquel une PME présente une demande. Appel à projets en innovation au bénéfice de la nature (MRIF) : terminé (page du 16 mai 2025). Rapport sur la situation financière du Québec (T1 2026-2027, 25 sept.) : rien pour les PME.
 - Veille : mise à jour économique du Québec 2026 toujours sans date officielle trouvée. CPMT économie verte : toujours aucun guide 2026 trouvé. Révision des aides aux entreprises : rien de nouveau.
 - IndexNow : workflow du 27 nov. réussi (exécution 46001459496).
+
+## 2026-12-01
+- Signalements (GitHub Issues) : aucun.
+- Mises à jour :
+  - /irrt-dec-reponse-tarifaire-pme-quebec-liquidites-2-millions/ — page DEC modifiée le 20 nov. 2026 (lue le 1er déc.). Taux, plafonds (2 M$, 1 M$, 3 M$, 20 M$), dates (31 mars 2028/2029, 22 août 2026), contacts confirmés. Corrigés (avec ligne « Correction ») : viabilité « avant l'imposition des droits de douane » (et non « avant le 21 mars 2025 » : entreprises établies après cette date examinées au cas par cas); liquidité = 50 % de la masse salariale jusqu'à 2 M$, plafonnée au besoin de trésorerie prévu sur 12 mois (et non « masse salariale mensuelle moyenne »). Ajoutés : liste complète des critères « touchée », fabricant/fournisseur/valeur ajoutée (FAQ), services publics dans les exclusions, interdiction de dividendes et maintien des emplois, exclusions valables pour tous les types de soutien, lien vers le pilier DEC. `updated`/`verified` 2026-12-01.
+  - EEC (3 déc.) et festivals (2 déc.) : vérifiés le 30 nov., non revérifiés aujourd'hui.
+  - Pages piliers /subventions-pme-quebec/ et /aides-dec-pme-quebec/ : revue mensuelle, aucune donnée changée, date de mise à jour au 1er déc.
+- Publié : aucun article (rien de nouveau et vérifiable).
+- Veille : DEC « Diversifier son économie » (modifiée 2026-01-19) et PDEQ (modifiée 2026-11-13 : évaluation du programme en cours, sondage Advanis) ouverts, sans changement de taux. CanExport PME : toujours fermé (« Toutes les demandes reçues pour la période 2026–2027 ont été traitées »), aucune réouverture annoncée. Mise à jour économique du Québec 2026 : toujours introuvable. Écarté : communiqué du 24 nov. sur les fonds de capital de risque (déjà noté le 30 nov.).
+- Pistes (à confirmer à une source officielle) : commission consultative sur la bureaucratie présidée par le ministre délégué Sébastien D'Astous, consultation en ligne le 9 déc. 2026 sur Consultation Québec (source : L'Étoile du Lac, 27 nov.); réorientation de l'aide vers les PME locales (ministre Stéphane Paquet, 98.5, 13 nov.).
+- Rapport mensuel de novembre rédigé (editorial/RAPPORTS.md). Données Search Console non reçues. Brouillons de sollicitation rédigés (editorial/OUTREACH.md).
+- IndexNow : workflow du 30 nov. réussi (exécution 46422252352).
+

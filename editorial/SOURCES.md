@@ -17,8 +17,8 @@ Format : source — ce qu'on y cherche — dernière vérification
 ## Fédéral
 - Budget fédéral 2026 (budget.canada.ca) — mesures fiscales et programmes — 2026-11-11 (PDF lu p. 1-126, 194-204, 419-454)
 - Canada.ca, Emploi et Développement social — Emplois d'été Canada, Stratégie emploi et compétences jeunesse — 2026-11-30 (guide du demandeur EEC 2027)
-- Développement économique Canada pour les régions du Québec (DEC) — initiatives régionales (IA, tarifs) — 2026-11-27 (PECN appel de projets lu : OBNL seulement, statut ambigu; Est de Montréal lu le 2026-11-26; Appui ciblé MRC vulnérables, IQR, IRICR, CERI le 2026-11-25; IRID 2026-11-24; IRRT 2026-11-12; IRIA 2026-11-09)
-- CanExport PME (deleguescommerciaux.gc.ca) — périodes de réception — 2026-11-19 (fermé, réouverture non annoncée)
+- Développement économique Canada pour les régions du Québec (DEC) — initiatives régionales (IA, tarifs) — 2026-12-01 (IRRT relue, page modifiée 2026-11-20; Diversifier son économie et PDEQ ouverts); 2026-11-27 (PECN appel de projets lu : OBNL seulement, statut ambigu; Est de Montréal lu le 2026-11-26; Appui ciblé MRC vulnérables, IQR, IRICR, CERI le 2026-11-25; IRID 2026-11-24; IRRT 2026-11-12; IRIA 2026-11-09)
+- CanExport PME (deleguescommerciaux.gc.ca) — périodes de réception — 2026-12-01 (toujours fermé, réouverture non annoncée)
 - BDC, Exportation et développement Canada — programmes PME — à faire
 
 ## Municipal et régional
@@ -30,6 +30,7 @@ Format : source — ce qu'on y cherche — dernière vérification
 - Flux de nouvelles DEC/EDSC (api.io.canada.ca, format atom) : non lisibles le 2026-11-13 (PROVENANCE_REQUIRED).
 - Productivité-Compétences : appel « Économie verte et transformation numérique » (le PDF appel-projets-economie-verte.pdf date de janvier 2022, Ambition-Compétences : chercher le guide 2026 GUI_APP_PRJ_economie_verte.pdf; en cours, épuisement des fonds; 20 M$ annoncés en février 2026; guide GUI_APP_PRJ_economie_verte.pdf sur cpmt.gouv.qc.ca) — article possible après lecture du guide.
 - Énoncé économique d'automne du gouvernement du Québec (mentionné par infobref, novembre 2026) : date à confirmer sur finances.gouv.qc.ca.
+- Commission consultative sur la bureaucratie (ministre délégué S. D'Astous) : consultation en ligne annoncée pour le 9 déc. 2026 sur Consultation Québec (média régional, 27 nov.) — chercher le communiqué officiel.
 - Révision des outils d'aide aux entreprises annoncée le 9 nov. 2026 (nouveau gouvernement) : surveiller les changements à ESSOR, PACTE, FDE.
 
 ## Couverts

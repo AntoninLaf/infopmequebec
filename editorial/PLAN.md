@@ -25,7 +25,8 @@ Le site francophone le plus fiable et le plus rapide pour savoir quelles aides f
 
 11. IRID (défense, DEC) publié le 2026-11-24, Appui ciblé MRC vulnérables le 2026-11-25, Est de Montréal le 2026-11-26. Pilier « Aides de DEC pour les PME » publié le 2026-11-27 (/aides-dec-pme-quebec/) : le mettre à jour à chaque nouvel article DEC et au 1er de chaque mois. Piste : ajouter un lien vers ce pilier dans les 5 articles DEC à leur prochaine mise à jour.
 
-12. Rapport mensuel le 1er décembre (RAPPORTS.md + notification à Antonin; données GSC dans editorial/gsc/ si arrivées).
+12. Rapport mensuel : novembre fait le 2026-12-01 (RAPPORTS.md). Prochain le 4 janvier 2027 (premier passage du mois). Brouillons de sollicitation dans OUTREACH.md (2026-12-01).
+13. Pistes de décembre : article « autorisation avant le 31 mars 2027 » (ESSOR, DÉPART) en janvier; catégories minces (appels d'offres/SEAO, fiscalité/Revenu Québec, subventions salariales de Services Québec).
 
 ## Fréquence
 1 à 3 articles par jour ouvrable quand il y a des nouvelles vérifiables. Mises à jour avant nouveaux articles.
