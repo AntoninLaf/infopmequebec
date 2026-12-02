@@ -191,3 +191,17 @@
 - Rapport mensuel de novembre rédigé (editorial/RAPPORTS.md). Données Search Console non reçues. Brouillons de sollicitation rédigés (editorial/OUTREACH.md).
 - IndexNow : workflow du 30 nov. réussi (exécution 46422252352).
 
+
+## 2026-12-02
+- Signalements (GitHub Issues) : aucun.
+- Mises à jour (vérification seulement, `verified` 2026-12-02, contenu inchangé) :
+  - /emplois-ete-canada-2027-date-limite/ — guide du demandeur EDSC (modifié 2026-10-27) : « Du 27 octobre 2026 au 3 décembre 2026 à 23 h 59 (heure du Pacifique) », « Ouvert », aucune prolongation.
+  - /festivals-evenements-touristiques-2027-aide-financiere/ — page du programme : 2 décembre 2026 à 15 h 59 (volets 1 et 2), aucune prolongation; prochaine période « sur un mois au cours du printemps 2027 », sans date.
+- Publié : /subvention-salariale-services-quebec-embauche-pme/ (Subvention salariale, volet insertion en emploi) — sources : guide des mesures 5.3 Subvention salariale de Services Québec (version 2026-03-03, sections 1.1, 2.3, 2.4) + page Québec.ca « Aider une personne à intégrer un emploi de manière durable » (mise à jour 2026-07-15) + formulaire EQ-6444-01.
+  - Vérification : relecture indépendante, 14 énoncés confirmés (50 % du salaire brut plafonné au salaire minimum, 40 h/sem.; 30/52/60 semaines; accompagnement 1 500 $; formation 80 h et 3 600 $; temps plein ≥ 30 h, partiel 15-29 h; poste vacant ou additionnel; exclusions d'employeurs; mises à pied < 3 mois; 20 % des postes réguliers; lettre valide 3 mois; demande ≤ 10 jours ouvrables après le 1er jour de travail; formulaire et dépôt). Corrigé avant publication : la limite de 20 % porte sur les postes réguliers subventionnés (pas le « nombre de participants »).
+  - Notes : la couverture des semaines travaillées avant l'entente n'est pas précisée par les sources (dit tel quel). Fiche F-2434 (2015) écartée : ancienne, contredit le guide (« être sans emploi », volet 55 ans et plus non confirmé). Sections 3 à 5 du guide (expérience de travail, PAMT, construction) non lues mot à mot : non reprises.
+- Page pilier /subventions-pme-quebec/ mise à jour (ligne Subvention salariale, conseil « embauche »). Catégorie emploi : 3 articles.
+- Veille : Finances Québec, bulletin 2026-7 (5 nov. 2026) : harmonisation TVQ seulement (massothérapie, appareils de thérapie); décisions sur les autres mesures du budget fédéral 2026 (dont la Mégadéduction) « annoncées ultérieurement ». Communiqués 72199/72204 (12 août 2026) : TVQ et Sceau rouge, rien pour les PME. Communiqué « Réduction de la paperasse » (6 juill. 2026, politique d'allègement réglementaire) : ancien, aucune mesure datée ni chiffrée pour une PME, écarté. Consultation du 9 déc. sur la bureaucratie : toujours aucune source officielle trouvée. Mise à jour économique du Québec 2026 : toujours introuvable.
+- Accès : téléchargement direct des PDF depuis le terminal refusé (proxy 403); lecture via l'outil de lecture web.
+- IndexNow : workflow du 1er déc. réussi (exécution 46649667730).
+- À faire le 4 déc. : EEC et festivals passés en périodes terminées (articles, calendrier, pilier).

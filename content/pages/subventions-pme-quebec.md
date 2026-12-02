@@ -5,7 +5,7 @@ description: "Guide des subventions, prêts et garanties offerts aux PME du Qué
 
 Ce guide réunit les principaux programmes d'aide financière que les PME du Québec peuvent demander en ce moment, selon les articles d'InfoPME Québec. Pour chaque programme, il indique la forme d'aide, le montant maximal, à qui il s'adresse et l'échéance à surveiller. Les détails et les sources officielles se trouvent dans l'article lié.
 
-*Mis à jour le 1er décembre 2026. Les montants et les dates proviennent des articles liés, vérifiés aux sources officielles à la date indiquée dans chacun.*
+*Mis à jour le 2 décembre 2026. Les montants et les dates proviennent des articles liés, vérifiés aux sources officielles à la date indiquée dans chacun.*
 
 ## Les dates limites à ne pas manquer
 
@@ -34,6 +34,7 @@ Plusieurs programmes québécois acceptent les demandes en continu, mais leur ca
 | [Initiative régionale de réponse tarifaire (DEC)](/irrt-dec-reponse-tarifaire-pme-quebec-liquidites-2-millions/) | Soutien de la liquidité non remboursable; projets de réorientation | Jusqu'à 2 M$ en liquidités (50 % des coûts admissibles) | Entreprises constituées en société au Québec, chiffre d'affaires d'au moins 1 M$, touchées par les droits de douane | Soutien de la liquidité au plus tard le 31 mars 2028 |
 | [PAUPME – Tarifs douaniers](/paupme-tarifs-douaniers-pret-150000-admissibilite/) | Prêt pour le fonds de roulement, 0 % d'intérêt pendant 12 mois | Au plus 150 000 $ | PME de 200 000 $ à 2 M$ de chiffre d'affaires, avec au moins 25 % du chiffre d'affaires de 2024 tiré d'exportations vers les États-Unis | Modalités en vigueur jusqu'au 31 mars 2028 |
 | [Initiative régionale en matière d'intelligence artificielle (DEC)](/iria-dec-intelligence-artificielle-pme-quebec/) | Aide remboursable pour les PME | Jusqu'à 50 % des coûts autorisés | PME qui adoptent l'IA ou développent des solutions d'IA | Aucune date limite annoncée |
+| [Subvention salariale de Services Québec (insertion en emploi)](/subvention-salariale-services-quebec-embauche-pme/) | Remboursement d'une partie du salaire, plus accompagnement et formation d'appoint | Jusqu'à 50 % du salaire brut (plafonné au salaire minimum par heure), 30 semaines en général | Employeurs, dont les entreprises privées, qui embauchent une personne jugée admissible par Services Québec | En continu; demande au plus tard 10 jours ouvrables après le premier jour de travail |
 | [Productivité-Compétences, formation des gestionnaires](/productivite-competences-formation-gestionnaires-pme/) | Subvention à un promoteur collectif (100 % de l'élaboration, 85 % de la diffusion, salaires des participants compris) | Au plus 500 000 $ par promoteur | Gestionnaires d'entreprises de moins de 100 employés, au moins deux employeurs par projet | Jusqu'à l'épuisement des fonds |
 | [Initiative régionale d'investissement dans la défense (DEC)](/irid-dec-defense-pme-quebec-contribution-remboursable/) | Contribution remboursable pour les PME | Jusqu'à 75 % des coûts autorisés | PME actives ou qui veulent se positionner dans la chaîne d'approvisionnement de la défense | Aucune date limite publiée (initiative de trois ans) |
 | [Appui ciblé aux MRC économiquement vulnérables (DEC)](/dec-mrc-economiquement-vulnerables-aide-pme/) | Aide généralement remboursable, sans intérêt et sans garantie, pour les PME | Jusqu'à 75 % des coûts autorisés | PME de 8 territoires (Golfe-du-Saint-Laurent, Avignon, La Haute-Gaspésie, Rocher-Percé, La Tuque, Kativik, Pontiac, La Vallée-de-la-Gatineau) | Aucune date limite publiée (initiative de trois ans, 2024-2027) |
@@ -65,6 +66,8 @@ Plusieurs programmes québécois acceptent les demandes en continu, mais leur ca
 **Vous voulez former vos gestionnaires?** L'appel [Productivité-Compétences pour la formation des gestionnaires](/productivite-competences-formation-gestionnaires-pme/) paie la plus grande partie de la formation, mais la demande doit être déposée par un regroupement (association, comité sectoriel, mutuelle de formation) : adressez-vous au vôtre.
 
 **Vous préparez un projet commun avec d'autres entreprises (mission, salon, étude de filière)?** Le [PAPDE](/papde-subvention-projets-collectifs-developpement-economique/) finance ce type de projet, idéalement porté par une association ou un organisme de développement économique.
+
+**Vous embauchez une personne qui a du mal à intégrer le marché du travail?** La [subvention salariale de Services Québec](/subvention-salariale-services-quebec-embauche-pme/) peut rembourser jusqu'à 50 % de son salaire pendant 30 semaines en général. Communiquez avec Services Québec avant l'embauche : la demande doit être faite dans les 10 jours ouvrables suivant le premier jour de travail.
 
 **Vous embauchez des étudiants l'été prochain?** La date limite d'[Emplois d'été Canada 2027](/emplois-ete-canada-2027-date-limite/) est le 3 décembre 2026.
 
