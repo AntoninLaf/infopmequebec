@@ -1,16 +1,19 @@
 ---
-title: "Est de Montréal : DEC finance jusqu'à 50 % des projets des PME, sans intérêt, avec une enveloppe de 30 M$"
-description: "Appui au développement économique de l'Est de Montréal (DEC) : aide remboursable sans intérêt jusqu'à 50 % des coûts pour les PME à l'est de l'avenue Papineau."
+title: "Est de Montréal : DEC ajoute 30 M$ jusqu'en 2029 et finance jusqu'à 50 % des projets des PME, sans intérêt"
+description: "Est de Montréal (DEC) : 30 M$ de plus jusqu'au 31 mars 2029. Aide remboursable sans intérêt jusqu'à 50 % des coûts pour les PME à l'est de l'avenue Papineau."
 date: 2026-11-26
+updated: 2026-12-03
 category: subventions
-verified: 2026-11-26
+verified: 2026-12-03
 retenir:
   - "L'**Appui au développement économique de l'Est de Montréal** de DEC est **ouvert** : la page du programme (modifiée le 13 novembre 2026) indique « Accepte les demandes », sans date limite publiée."
   - "Territoire : l'Est de Montréal, à l'est d'une frontière qui longe l'**avenue Papineau**, de la rivière des Prairies au fleuve Saint-Laurent."
   - "Pour une PME : aide pouvant généralement aller jusqu'à **50 % des coûts autorisés**, **remboursable sans intérêt**, avec des remboursements qui commencent généralement **deux ans après la fin du projet**."
   - "Pour un OBNL : aide **non remboursable** pouvant généralement aller jusqu'à **90 % des coûts autorisés**."
-  - "DEC s'est engagé en novembre 2023 à investir **30 M$** dans l'Est de Montréal; au 6 mars 2025, DEC comptait 21 projets soutenus dans ce programme."
+  - "Le 30 novembre 2026, DEC a annoncé **30 M$ supplémentaires** d'ici le **31 mars 2029**, en plus des 30 M$ promis en novembre 2023 : plus de 60 M$ au total à cette échéance."
 sources:
+  - name: "Développement économique Canada pour les régions du Québec — Le gouvernement du Canada prolonge et bonifie son engagement en faveur du développement économique de l'Est de Montréal (communiqué du 30 novembre 2026, CNW)"
+    url: "https://www.newswire.ca/fr/news-releases/le-gouvernement-du-canada-prolonge-et-bonifie-son-engagement-en-faveur-du-developpement-economique-de-l-est-de-montreal-857651658.html"
   - name: "Développement économique Canada pour les régions du Québec — Appui au développement économique de l'Est de Montréal (page modifiée le 13 novembre 2026)"
     url: "https://www.canada.ca/fr/developpement-economique-regions-quebec/financement-services/initiative-dappui-au-developpement-economique-de-lest-de-montreal.html"
   - name: "Développement économique Canada pour les régions du Québec — Document d'information : suivi des engagements de DEC dans l'Est de Montréal (6 mars 2025)"
@@ -19,7 +22,9 @@ sources:
     url: "https://www.canada.ca/fr/developpement-economique-regions-quebec/nouvelles/2025/03/soutenir-le-developpement-economique-de-lest-de-montreal.html"
 ---
 
-Une PME dont le projet a des retombées dans l'Est de Montréal peut obtenir de Développement économique Canada pour les régions du Québec (DEC) une aide couvrant généralement jusqu'à **50 %** des coûts autorisés, remboursable sans intérêt. L'**Appui au développement économique de l'Est de Montréal** accepte les demandes, sans date limite publiée. Il dispose d'une enveloppe de 30 M$ annoncée par DEC en novembre 2023.
+Une PME dont le projet a des retombées dans l'Est de Montréal peut obtenir de Développement économique Canada pour les régions du Québec (DEC) une aide couvrant généralement jusqu'à **50 %** des coûts autorisés, remboursable sans intérêt. L'**Appui au développement économique de l'Est de Montréal** accepte les demandes, sans date limite publiée.
+
+**Mise à jour (3 décembre 2026)** : le 30 novembre 2026, DEC a annoncé qu'elle investira **30 M$ supplémentaires** dans l'Est de Montréal d'ici le **31 mars 2029**. Avec l'engagement initial de 30 M$ pris en novembre 2023, DEC indique que plus de 60 M$ auront été investis dans l'Est de Montréal à cette échéance. Selon le communiqué, ces fonds permettront de poursuivre le soutien aux projets de croissance des PME, notamment dans le domaine de la défense. Le communiqué ne mentionne aucun changement aux taux d'aide ni à la façon de présenter une demande.
 
 ## Quel territoire est visé?
 
@@ -60,7 +65,7 @@ Le programme comporte deux volets :
 
 Des exceptions peuvent s'appliquer, notamment pour les projets d'organismes autochtones et certains projets d'immobilisations; DEC invite à communiquer avec elle. La page ne publie aucun montant maximal par projet.
 
-**L'enveloppe** : DEC s'est engagé, le 13 novembre 2023, à investir 30 M$ dans l'Est de Montréal. Selon son document d'information du 6 mars 2025, 21 projets avaient alors été appuyés dans le cadre de ce programme. Le programme fait partie des programmes **Croissance économique régionale par l'innovation (CERI)** et **Développement économique du Québec (PDEQ)** de DEC.
+**L'enveloppe** : DEC s'est engagé, le 13 novembre 2023, à investir 30 M$ dans l'Est de Montréal. Selon son document d'information du 6 mars 2025, 21 projets avaient alors été appuyés dans le cadre de ce programme. Le 30 novembre 2026, DEC a ajouté 30 M$ d'ici le 31 mars 2029. Le programme fait partie des programmes **Croissance économique régionale par l'innovation (CERI)** et **Développement économique du Québec (PDEQ)** de DEC.
 
 ## Quand?
 
@@ -80,6 +85,6 @@ La demande passe par la section « Présenter un projet » de la page du program
 
 **Les commerces de proximité ne sont pas la cible première.** Les PME à portée locale ne sont admissibles qu'à titre exceptionnel. Le volet de réindustrialisation vise d'abord les entreprises innovantes : un projet de technologie, de productivité ou d'exportation correspond mieux aux priorités décrites par DEC.
 
-**Une enveloppe limitée et sans date de fin publiée.** Ni la page ni les communiqués ne précisent la date de fin du programme ou les fonds restants : informez-vous auprès de DEC tôt dans votre démarche.
+**Plus de temps, mais pas de date limite de dépôt.** L'ajout de 30 M$ d'ici le 31 mars 2029 donne de la visibilité aux projets de 2027 et 2028. DEC ne publie toutefois ni date limite de dépôt ni fonds restants : informez-vous auprès de DEC tôt dans votre démarche. Pour comparer avec les autres programmes fédéraux, voyez notre [guide des aides de DEC](/aides-dec-pme-quebec/).
 
 **D'autres programmes de DEC peuvent convenir.** Pour un projet d'intelligence artificielle, voyez l'[IRIA](/iria-dec-intelligence-artificielle-pme-quebec/); si vous êtes touché par les droits de douane américains, l'[IRRT](/irrt-dec-reponse-tarifaire-pme-quebec-liquidites-2-millions/). Pour un portrait des programmes ouverts, consultez notre [guide des subventions pour PME au Québec](/subventions-pme-quebec/).

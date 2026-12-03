@@ -5,13 +5,13 @@ description: "Guide des subventions, prêts et garanties offerts aux PME du Qué
 
 Ce guide réunit les principaux programmes d'aide financière que les PME du Québec peuvent demander en ce moment, selon les articles d'InfoPME Québec. Pour chaque programme, il indique la forme d'aide, le montant maximal, à qui il s'adresse et l'échéance à surveiller. Les détails et les sources officielles se trouvent dans l'article lié.
 
-*Mis à jour le 2 décembre 2026. Les montants et les dates proviennent des articles liés, vérifiés aux sources officielles à la date indiquée dans chacun.*
+*Mis à jour le 3 décembre 2026. Les montants et les dates proviennent des articles liés, vérifiés aux sources officielles à la date indiquée dans chacun.*
 
 ## Les dates limites à ne pas manquer
 
 | Programme | Date limite | Pour qui |
 |---|---|---|
-| [Festivals et événements touristiques 2027](/festivals-evenements-touristiques-2027-aide-financiere/) | 2 décembre 2026, 15 h 59 | Promoteurs, y compris les entreprises privées, d'événements tenus du 1er mai au 31 octobre 2027 |
+| [Festivals et événements touristiques 2027](/festivals-evenements-touristiques-2027-aide-financiere/) | Période terminée le 2 décembre 2026; prochaine période d'un mois au printemps 2027 (dates non publiées) | Promoteurs, y compris les entreprises privées; la prochaine période vise les événements du 1er novembre 2027 au 30 avril 2028 |
 | [Emplois d'été Canada 2027](/emplois-ete-canada-2027-date-limite/) | 3 décembre 2026, 23 h 59 (heure du Pacifique) | Entreprises privées de 50 employés à temps plein ou moins, OBNL, certains employeurs publics |
 
 Toutes les dates limites suivies par la rédaction sont dans notre [calendrier des dates limites](/calendrier/).
@@ -38,7 +38,7 @@ Plusieurs programmes québécois acceptent les demandes en continu, mais leur ca
 | [Productivité-Compétences, formation des gestionnaires](/productivite-competences-formation-gestionnaires-pme/) | Subvention à un promoteur collectif (100 % de l'élaboration, 85 % de la diffusion, salaires des participants compris) | Au plus 500 000 $ par promoteur | Gestionnaires d'entreprises de moins de 100 employés, au moins deux employeurs par projet | Jusqu'à l'épuisement des fonds |
 | [Initiative régionale d'investissement dans la défense (DEC)](/irid-dec-defense-pme-quebec-contribution-remboursable/) | Contribution remboursable pour les PME | Jusqu'à 75 % des coûts autorisés | PME actives ou qui veulent se positionner dans la chaîne d'approvisionnement de la défense | Aucune date limite publiée (initiative de trois ans) |
 | [Appui ciblé aux MRC économiquement vulnérables (DEC)](/dec-mrc-economiquement-vulnerables-aide-pme/) | Aide généralement remboursable, sans intérêt et sans garantie, pour les PME | Jusqu'à 75 % des coûts autorisés | PME de 8 territoires (Golfe-du-Saint-Laurent, Avignon, La Haute-Gaspésie, Rocher-Percé, La Tuque, Kativik, Pontiac, La Vallée-de-la-Gatineau) | Aucune date limite publiée (initiative de trois ans, 2024-2027) |
-| [Appui au développement économique de l'Est de Montréal (DEC)](/dec-est-de-montreal-aide-pme-50-pourcent/) | Aide remboursable sans intérêt pour les PME | Généralement jusqu'à 50 % des coûts autorisés | PME dont le projet se situe dans l'Est de Montréal (à l'est de l'avenue Papineau) | Aucune date limite publiée (enveloppe de 30 M$) |
+| [Appui au développement économique de l'Est de Montréal (DEC)](/dec-est-de-montreal-aide-pme-50-pourcent/) | Aide remboursable sans intérêt pour les PME | Généralement jusqu'à 50 % des coûts autorisés | PME dont le projet se situe dans l'Est de Montréal (à l'est de l'avenue Papineau) | Aucune date limite publiée (30 M$ ajoutés le 30 nov. 2026, jusqu'au 31 mars 2029) |
 | [PAPDE, volet 2 (secteurs stratégiques et régions)](/papde-subvention-projets-collectifs-developpement-economique/) | Subvention non remboursable pour des projets collectifs (études, missions, salons, innovation collaborative) | Jusqu'à 1 M$ par projet par année (40 % pour une entreprise, 60 % pour un organisme) | Organismes et entreprises dont le projet profite à plusieurs entreprises | Demandes à faire autoriser au plus tard le 31 mars 2029 |
 
 ## Programmes à périodes de dépôt

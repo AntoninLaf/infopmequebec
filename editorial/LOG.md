@@ -205,3 +205,15 @@
 - Accès : téléchargement direct des PDF depuis le terminal refusé (proxy 403); lecture via l'outil de lecture web.
 - IndexNow : workflow du 1er déc. réussi (exécution 46649667730).
 - À faire le 4 déc. : EEC et festivals passés en périodes terminées (articles, calendrier, pilier).
+
+## 2026-12-03
+- Signalements (GitHub Issues) : aucun.
+- Mises à jour :
+  - /festivals-evenements-touristiques-2027-aide-financiere/ — période terminée (2 déc. 2026, 15 h 59, aucune prolongation sur la page du programme, URL canonique tourisme-loisirs-sport). Titre, description, « À retenir », lead et analyse revus; prochaine période « sur un mois au cours du printemps 2027 » (événements du 1er nov. 2027 au 30 avril 2028), sans dates. Correction ajoutée : la page dit « Pour les volets 3 et 4, les demandes peuvent être soumises en tout temps » (l'article disait que le volet 3 ne recevait pas de demandes en 2026-2027 : mention retirée). `updated`/`verified` 2026-12-03.
+  - /emplois-ete-canada-2027-date-limite/ — guide du demandeur (modifié 2026-10-27) : « Du 27 octobre 2026 au 3 décembre 2026 à 23 h 59 (heure du Pacifique) Ouvert », aucune prolongation. `verified` 2026-12-03, contenu inchangé.
+  - /dec-est-de-montreal-aide-pme-50-pourcent/ — communiqué DEC du 30 nov. 2026 (CNW, émetteur DEC) : 30 M$ supplémentaires d'ici le 31 mars 2029, plus de 60 M$ au total à cette échéance, poursuite du soutien aux projets de croissance des PME, notamment en défense. Titre, description, « À retenir », lead, enveloppe et analyse mis à jour; source ajoutée; lien vers le pilier DEC ajouté. Vérification : le corps du communiqué n'a été obtenu que par extraction (trois lectures concordantes, phrases citées : « 30 millions de dollars supplémentaires dans l'Est de Montréal d'ici le 31 mars 2029 », « plus de 60 millions de dollars qui auront été investis par DEC »); repris seulement ces faits. Non repris : 80 projets et 33,1 M$ au 30 sept. 2026 (non confirmés mot à mot), citations. Page du programme canada.ca non relue (PROVENANCE_REQUIRED) : à relire pour voir si elle mentionne 2029.
+  - Piliers /subventions-pme-quebec/ (ligne festivals : période terminée; ligne Est de Montréal) et /aides-dec-pme-quebec/ (ligne Est de Montréal) : mis à jour le 3 déc.
+- Publié : aucun article (rien de nouveau et vérifiable prêt à publier).
+- Veille : Commission D'Astous (communiqué du Cabinet du premier ministre, 26 nov. 2026, quebec.ca no 73211) : commission consultative sur la performance de l'État et la simplification des règles administratives, présidée par le ministre délégué Sébastien D'Astous; « Les entreprises, les PME et le milieu économique » font partie des milieux consultés dès la première phase; consultation publique sur Consultation Québec « à partir du 9 décembre »; modalités « communiquées prochainement ». Article possible le 9 déc. ou après, quand la plateforme et les modalités seront publiées. Mise à jour économique du Québec 2026 : toujours introuvable (résultats = 2025).
+- IndexNow : workflow du 2 déc. réussi (exécution 46884963959).
+- À faire le 4 déc. : EEC passé en période terminée (article, pilier); relire la page canada.ca de l'Est de Montréal.

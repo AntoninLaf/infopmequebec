@@ -5,7 +5,7 @@ description: "Guide des programmes de Développement économique Canada (DEC) ou
 
 Développement économique Canada pour les régions du Québec (**DEC**) est l'agence fédérale de développement régional au Québec. Ce guide réunit les programmes de DEC qui acceptent en ce moment les demandes des PME et que la rédaction a analysés. Pour chacun, il indique la forme d'aide, le taux maximal, les conditions clés et l'échéance connue. Les détails et les sources officielles se trouvent dans l'article lié.
 
-*Mis à jour le 1er décembre 2026. Les taux, montants et dates proviennent des articles liés, vérifiés aux pages officielles de DEC à la date indiquée dans chacun.*
+*Mis à jour le 3 décembre 2026. Les taux, montants et dates proviennent des articles liés, vérifiés aux pages officielles de DEC à la date indiquée dans chacun.*
 
 ## Les programmes de DEC ouverts aux PME
 
@@ -15,7 +15,7 @@ Développement économique Canada pour les régions du Québec (**DEC**) est l'a
 | [Initiative régionale en matière d'intelligence artificielle (IRIA)](/iria-dec-intelligence-artificielle-pme-quebec/) | Adoption de l'IA, ou développement et commercialisation de solutions d'IA | Remboursable | 50 % des coûts autorisés | Aucune date limite annoncée; mise en œuvre par DEC jusqu'au 31 mars 2031 |
 | [Initiative régionale d'investissement dans la défense (IRID)](/irid-dec-defense-pme-quebec-contribution-remboursable/) | Croissance et productivité des PME qui visent la chaîne d'approvisionnement de la défense | Contribution remboursable | 75 % des coûts autorisés | Aucune date limite publiée; initiative de trois ans annoncée le 8 décembre 2025 |
 | [Appui ciblé aux MRC économiquement vulnérables](/dec-mrc-economiquement-vulnerables-aide-pme/) | Projets situés dans 8 territoires désignés, y compris des projets non innovants | Généralement remboursable, sans intérêt et sans garantie | 75 % des coûts autorisés | Aucune date limite publiée; initiative temporaire de trois ans (2024-2027) |
-| [Appui au développement économique de l'Est de Montréal](/dec-est-de-montreal-aide-pme-50-pourcent/) | Revitalisation et réindustrialisation de l'Est de Montréal (à l'est de l'avenue Papineau) | Remboursable sans intérêt | Généralement 50 % des coûts autorisés | Aucune date limite publiée; enveloppe de 30 M$ annoncée en novembre 2023 |
+| [Appui au développement économique de l'Est de Montréal](/dec-est-de-montreal-aide-pme-50-pourcent/) | Revitalisation et réindustrialisation de l'Est de Montréal (à l'est de l'avenue Papineau) | Remboursable sans intérêt | Généralement 50 % des coûts autorisés | Aucune date limite publiée; 30 M$ annoncés en novembre 2023, plus 30 M$ ajoutés le 30 novembre 2026 d'ici le 31 mars 2029 |
 
 Aucune de ces cinq pages officielles ne fixe de montant maximal par projet, sauf l'IRRT (2 M$ pour les liquidités, 1 M$ pour un projet non remboursable, 20 M$ au total par entreprise).
 
