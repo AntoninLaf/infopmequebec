@@ -21,7 +21,8 @@ Le site francophone le plus fiable et le plus rapide pour savoir quelles aides f
 9. PAPDE publié le 2026-11-20 (projets collectifs). Piste : article sur les ententes sectorielles ou les créneaux d'excellence seulement si un appel de projets précis est publié.
 7. Catégorie « fiscalite » : 1 article. Catégorie « numerique » : 2 articles (IRIA, ESSOR 1B/1C).
 
-10. Festivals et événements touristiques : prochaine période (événements du 1er nov. 2027 au 30 avril 2028) « au printemps 2027 » : surveiller et publier dès l'annonce. Après le 3 déc., mettre à jour les articles EEC et festivals (période terminée) et le calendrier.
+10. Festivals et événements touristiques : article passé en « période terminée » le 2026-12-03; prochaine période (événements du 1er nov. 2027 au 30 avril 2028) « au printemps 2027 » : surveiller et publier dès l'annonce. EEC : passer en période terminée le 4 déc. (article, pilier).
+14. Commission D'Astous : consultation publique sur Consultation Québec à partir du 9 déc. 2026 (catégorie regles) : article quand les modalités de participation des PME sont publiées.
 
 11. IRID (défense, DEC) publié le 2026-11-24, Appui ciblé MRC vulnérables le 2026-11-25, Est de Montréal le 2026-11-26. Pilier « Aides de DEC pour les PME » publié le 2026-11-27 (/aides-dec-pme-quebec/) : le mettre à jour à chaque nouvel article DEC et au 1er de chaque mois. Piste : ajouter un lien vers ce pilier dans les 5 articles DEC à leur prochaine mise à jour.
 
