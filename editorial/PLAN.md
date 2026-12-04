@@ -13,7 +13,7 @@ Le site francophone le plus fiable et le plus rapide pour savoir quelles aides f
 ## Search Console — bilan du 2026-12-04 (8 nov. au 2 déc., fichiers dans editorial/gsc/2026-12-04/)
 - **1 053 impressions, 9 clics**, position moyenne d'environ 10. Impressions en forte hausse : environ 15/jour à la mi-novembre, environ 100/jour depuis le 23 novembre (pic de 158 le 30 nov.). En avance sur les attentes du mois 1.
 - **On gagne sur les noms de programmes** : papde (pos. 5,6, 2 clics), papde volet 2/3 (7,7-8,4), irrt dec (8), iria dec (5), eec 2027 / emploi été canada 2027 (8-9). Pages les plus vues : EEC (388 impressions), pilier /subventions-pme-quebec/ (160), PAPDE (150, 4 clics), festivals (85), PSCE (54).
-- **Termes génériques loin derrière** : « subvention pme », « financement pme québec », « subvention pour pme » en position 45 à 62; le pilier est en position 22,8 en moyenne. Ces termes demandent de l'autorité (liens) : envoyer les courriels d'OUTREACH.md est le principal levier. Ne pas courir après avec des pages minces.
+- **Termes génériques loin derrière** : « subvention pme », « financement pme québec », « subvention pour pme » en position 45 à 62; le pilier est en position 22,8 en moyenne. Ces termes demandent de l'autorité (liens), à gagner sans sollicitation (décision d'Antonin du 2026-12-04, voir CLAUDE.md) : pages de référence et calendrier les plus complets et à jour, ressources citables. Ne pas courir après avec des pages minces.
 - **Demande visible mais pages faibles** : ESSOR (essor volet 2 : 19,6; essor subvention : 59; essor investissement québec : 70,5), PSCE (psce : 21,7; programme psce : 23,5), subvention salariale (12 à 64,5), « priorités locales emploi été canada » (8,6).
 - Mobile : 259 impressions, 0 clic (position 7,6) contre 9 clics sur ordinateur. Petit échantillon, à surveiller.
 - Correctif appliqué le 2026-12-04 : `titre_seo` court (57 à 67 caractères, sigle du programme d'abord) sur les 18 articles et les 2 piliers.
@@ -23,7 +23,8 @@ Le site francophone le plus fiable et le plus rapide pour savoir quelles aides f
 2. **PSCE** : enrichir l'article (volets 1 et 2, admissibilité) et ajouter les dates du volet 2 dès qu'IQ les publie.
 3. **Pilier « Subventions salariales au Québec »** sans attendre 5 articles (requêtes visibles) : Services Québec, EEC, Productivité-Compétences, autres aides à l'embauche vérifiées.
 4. **EEC** : garder l'article comme page de référence du programme (plus forte page du site). Si canada.ca publie les priorités locales pour le Québec, ajouter une section. Mettre à jour pour l'édition 2028 à la même URL.
-5. Catégorie règles : hausse du salaire minimum 2027 dès l'annonce officielle (requête « salaire minimum québec 2027 » déjà vue).
+5. **Ressource citable** : « Calendrier des subventions 2027 » (page de référence, toutes les périodes de dépôt connues de l'année, mise à jour chaque mois), dès que 5 ou 6 échéances 2027 sont confirmées.
+6. Catégorie règles : hausse du salaire minimum 2027 dès l'annonce officielle (requête « salaire minimum québec 2027 » déjà vue).
 
 ## Prochains sujets
 1. ESSOR 1B/1C (2026-11-13), volet 2 (2026-11-16) et 1A (2026-11-30) publiés : volet 1 complet. Piste : page de référence ESSOR (tous les volets) quand le volet 3 sera couvert. Suivre la révision des aides (le cadre ESSOR échoit le 31 mars 2027). Piste : ESSOR volet 3 (environnement, 75 % de cumul pour énergies renouvelables/hydrogène vert) après lecture mot à mot de la section 5.
@@ -41,7 +42,7 @@ Le site francophone le plus fiable et le plus rapide pour savoir quelles aides f
 
 11. IRID (défense, DEC) publié le 2026-11-24, Appui ciblé MRC vulnérables le 2026-11-25, Est de Montréal le 2026-11-26. Pilier « Aides de DEC pour les PME » publié le 2026-11-27 (/aides-dec-pme-quebec/) : le mettre à jour à chaque nouvel article DEC et au 1er de chaque mois. Piste : ajouter un lien vers ce pilier dans les 5 articles DEC à leur prochaine mise à jour.
 
-12. Rapport mensuel : novembre fait le 2026-12-01 (RAPPORTS.md). Prochain le 4 janvier 2027 (premier passage du mois). Brouillons de sollicitation dans OUTREACH.md (2026-12-01).
+12. Rapport mensuel : novembre fait le 2026-12-01 (RAPPORTS.md). Prochain le 4 janvier 2027 (premier passage du mois). Sollicitation abandonnée (décision d'Antonin, 2026-12-04).
 13. Pistes de décembre : article « autorisation avant le 31 mars 2027 » (ESSOR, DÉPART) en janvier; catégories minces (appels d'offres/SEAO, fiscalité/Revenu Québec, subventions salariales de Services Québec).
 
 ## Fréquence

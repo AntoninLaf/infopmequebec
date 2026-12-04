@@ -231,3 +231,4 @@
 ## 2026-12-04 (avec Antonin) — Search Console et titres
 - Export Search Console reçu (8 nov. au 2 déc.) : enregistré en CSV dans editorial/gsc/2026-12-04/. Bilan et priorités révisées dans PLAN.md.
 - Nouveau champ `titre_seo` (balise `<title>` seulement, H1 inchangé) ajouté dans build.py et rempli pour les 18 articles et les 2 piliers (57 à 67 caractères). Règles ajoutées à CLAUDE.md (titre de recherche, programmes récurrents à la même URL, lecture mensuelle de Search Console).
+- Décision d'Antonin : aucune sollicitation de liens, jamais. CLAUDE.md (point 5), PLAN.md et OUTREACH.md mis à jour; stratégie d'autorité 100 % organique.
