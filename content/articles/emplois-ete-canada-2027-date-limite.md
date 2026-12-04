@@ -1,12 +1,13 @@
 ---
-title: "Emplois d'été Canada 2027 : les employeurs ont jusqu'au 3 décembre pour demander une subvention salariale"
-description: "La période de demande d'Emplois d'été Canada 2027 se termine le 3 décembre 2026. Admissibilité, montant de l'aide, conditions des emplois et pièges à éviter pour les PME du Québec."
+title: "Emplois d'été Canada 2027 : la période de demande des employeurs est terminée depuis le 3 décembre"
+description: "Emplois d'été Canada 2027 : la période de demande a pris fin le 3 décembre 2026. Ce que les PME qui ont déposé doivent savoir : montant, conditions des emplois."
 date: 2026-11-08
+updated: 2026-12-04
 category: emploi
 deadline: 2026-12-03
-verified: 2026-12-03
+verified: 2026-12-04
 retenir:
-  - "La période de demande se termine le **3 décembre 2026 à 23 h 59, heure du Pacifique**."
+  - "La période de demande a pris fin le **3 décembre 2026 à 23 h 59, heure du Pacifique**; le guide du demandeur n'annonce aucune prolongation."
   - "Les entreprises privées de **50 employés à temps plein ou moins** sont admissibles, tout comme les OBNL et certains employeurs publics."
   - "Une entreprise privée peut recevoir **jusqu'à 50 % du salaire minimum** provincial; un OBNL, jusqu'à 100 %."
   - "Les emplois financés doivent avoir lieu **entre le 19 avril et le 28 août 2027**."
@@ -19,7 +20,9 @@ sources:
     url: "https://www.canada.ca/fr/emploi-developpement-social/nouvelles/2023/11/emplois-dete-canada-2024.html"
 ---
 
-La période de demande de financement du programme fédéral **Emplois d'été Canada (EEC) 2027** est ouverte depuis le 27 octobre 2026 et se termine le **3 décembre 2026 à 23 h 59, heure normale du Pacifique**. Les PME qui veulent faire financer une partie du salaire d'un ou de plusieurs jeunes l'été prochain ont donc un peu moins de quatre semaines pour déposer leur demande.
+La période de demande de financement du programme fédéral **Emplois d'été Canada (EEC) 2027**, ouverte le 27 octobre 2026, a pris fin le **3 décembre 2026 à 23 h 59, heure du Pacifique**. Le guide du demandeur n'annonce aucune prolongation.
+
+**Mise à jour (4 décembre 2026)** : la période de demande est terminée. Les renseignements ci-dessous restent utiles aux employeurs qui ont déposé une demande, notamment sur le montant de la contribution et les conditions des emplois financés.
 
 Le programme accorde des contributions salariales aux employeurs qui créent des emplois d'été de qualité pour les jeunes de 15 à 30 ans.
 
@@ -66,8 +69,8 @@ Le jeune doit avoir **de 15 à 30 ans au début de l'emploi**, être citoyen can
 
 **Le financement n'est pas garanti.** Les places sont limitées et une demande admissible peut être refusée. Lors des éditions précédentes, Service Canada a commencé à informer les employeurs de la décision en avril : il vaut mieux ne pas bâtir son plan d'embauche estival sur la seule subvention.
 
-**N'attendez pas la dernière soirée.** L'heure limite est fixée à l'heure du Pacifique, soit au milieu de la nuit au Québec. Les questions sur la demande ne sont traitées que pendant les heures de bureau, jusqu'au 3 décembre.
+**Vous avez raté la date limite?** Le guide du demandeur ne prévoit pas de dépôt après le 3 décembre 2026. Pour un poste à pourvoir l'été prochain, d'autres aides peuvent s'appliquer selon le profil de la personne embauchée, comme la [subvention salariale de Services Québec](/subvention-salariale-services-quebec-embauche-pme/), qui a ses propres conditions.
 
-## Comment présenter une demande
+## Comment présentait-on une demande?
 
-La demande se fait en ligne. La page « Présentez votre demande maintenant » d'Emplois d'été Canada, accessible depuis le guide du demandeur, décrit le processus et donne accès au formulaire. Les employeurs qui ont besoin de mesures d'adaptation doivent communiquer avec le programme avant la date limite.
+La demande se faisait en ligne, à partir de la page « Présentez votre demande maintenant » d'Emplois d'été Canada, accessible depuis le guide du demandeur. La période de demande étant terminée, consultez ce guide pour connaître les étapes qui suivent le dépôt.

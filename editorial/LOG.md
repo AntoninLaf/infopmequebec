@@ -217,3 +217,13 @@
 - Veille : Commission D'Astous (communiqué du Cabinet du premier ministre, 26 nov. 2026, quebec.ca no 73211) : commission consultative sur la performance de l'État et la simplification des règles administratives, présidée par le ministre délégué Sébastien D'Astous; « Les entreprises, les PME et le milieu économique » font partie des milieux consultés dès la première phase; consultation publique sur Consultation Québec « à partir du 9 décembre »; modalités « communiquées prochainement ». Article possible le 9 déc. ou après, quand la plateforme et les modalités seront publiées. Mise à jour économique du Québec 2026 : toujours introuvable (résultats = 2025).
 - IndexNow : workflow du 2 déc. réussi (exécution 46884963959).
 - À faire le 4 déc. : EEC passé en période terminée (article, pilier); relire la page canada.ca de l'Est de Montréal.
+
+## 2026-12-04
+- Signalements (GitHub Issues) : aucun.
+- Mises à jour :
+  - /emplois-ete-canada-2027-date-limite/ — période terminée. Guide du demandeur EDSC (page anglaise, modifiée 2026-10-27; la page française a été refusée, PROVENANCE_REQUIRED) : « From October 27, 2026 to December 3, 2026, at 11:59 pm (Pacific Time) », aucune prolongation mentionnée (étiquette « Open » restée sur la page, mais la date de fin est passée). Titre, description, « À retenir », lead (encadré « Mise à jour »), analyse (« Vous avez raté la date limite? », lien vers la subvention salariale de Services Québec) et section demande revus. `updated`/`verified` 2026-12-04. Conditions (50 %/100 %, ≤ 50 employés, 19 avril-28 août 2027) inchangées.
+  - Pilier /subventions-pme-quebec/ : ligne EEC (période terminée) et conseil « étudiants l'été prochain » revus; mis à jour le 4 déc.
+  - /dec-est-de-montreal-aide-pme-50-pourcent/ : page du programme canada.ca toujours refusée (PROVENANCE_REQUIRED); mention de 2029 sur la page non vérifiée. Article inchangé (repose sur le communiqué DEC du 30 nov.).
+- Publié : aucun article (rien de nouveau et vérifiable).
+- Veille : mise à jour économique du Québec 2026 toujours sans date officielle (commentaire Desjardins du 27 nov. : « la prochaine mise à jour économique », aucune mesure PME; harmonisation de la Mégadéduction non décidée). Commission D'Astous : avis aux médias du 27 nov. (no 73241, début des travaux le 30 nov.), aucune modalité de participation publiée. Écartés : subvention de 500 000 $ à AluQuébec (communiqué du 2 déc., PAPDE, aide à un organisme nommé); PIEC d'IQ (immobilisation en entrepreneuriat collectif, entreprises d'économie sociale, 500 000 $, période de dépôt du 3 juin au 26 août 2026 terminée).
+- IndexNow : workflow du 3 déc. réussi (exécution 47110227021).

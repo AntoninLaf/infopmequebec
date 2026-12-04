@@ -3,8 +3,8 @@
 Format : source — ce qu'on y cherche — dernière vérification
 
 ## Québec
-- Québec.ca, nouvelles (https://www.quebec.ca/nouvelles) — communiqués des ministères (Économie, Emploi, Tourisme, Finances) — 2026-11-25 (par recherche; page de liste non lisible). Les communiqués sont aussi diffusés sur newswire.ca (CNW), source acceptable quand l'émetteur est un cabinet ou un ministère
-- Investissement Québec, produits financiers (https://www.investquebec.com) — ESSOR, PSCE et autres programmes, guides de présentation — 2026-11-30 (guide ESSOR 1A); 2026-11-18 (pages PSCE, volets 1 et 2, lisibles après recherche web; guides ESSOR 1B et 1C le 2026-11-13)
+- Québec.ca, nouvelles (https://www.quebec.ca/nouvelles) — communiqués des ministères (Économie, Emploi, Tourisme, Finances) — 2026-12-04 (AluQuébec, avis D'Astous 73241; par recherche); 2026-11-25 (par recherche; page de liste non lisible). Les communiqués sont aussi diffusés sur newswire.ca (CNW), source acceptable quand l'émetteur est un cabinet ou un ministère
+- Investissement Québec, produits financiers (https://www.investquebec.com) — ESSOR, PSCE et autres programmes, guides de présentation — 2026-12-04 (guide PIEC, juin 2026 : période terminée le 26 août 2026); 2026-11-30 (guide ESSOR 1A); 2026-11-18 (pages PSCE, volets 1 et 2, lisibles après recherche web; guides ESSOR 1B et 1C le 2026-11-13)
 - Ministère de l'Économie, de l'Innovation et de l'Énergie, cadres normatifs (cdn-contenu.quebec.ca) — nouveaux cadres normatifs — 2026-11-30 (CN ESSOR v2.0, volet 1A, lisible); 2026-11-20 (CN PAPDE 2026-2029; CN PSCE 2025-2028 le 2026-11-18; CN ESSOR 2025-2027 v2.0 le 2026-11-16)
 - Québec.ca, appels de projets en recherche et innovation (liste-partielle-aide-financiere/appels-projets-innovation) — 2026-11-23 (4 appels, tous terminés ou dates passées)
 - Finances Québec, Programme d'aide financière à l'investissement (rabais d'électricité) — 2026-11-27 : fermé aux nouvelles demandes depuis le 31 déc. 2023; tarif L seulement, non couvert
@@ -17,7 +17,7 @@ Format : source — ce qu'on y cherche — dernière vérification
 
 ## Fédéral
 - Budget fédéral 2026 (budget.canada.ca) — mesures fiscales et programmes — 2026-11-11 (PDF lu p. 1-126, 194-204, 419-454)
-- Canada.ca, Emploi et Développement social — Emplois d'été Canada, Stratégie emploi et compétences jeunesse — 2026-12-02 (guide du demandeur EEC 2027)
+- Canada.ca, Emploi et Développement social — Emplois d'été Canada, Stratégie emploi et compétences jeunesse — 2026-12-04 (guide du demandeur EEC 2027, page anglaise : période terminée le 3 déc., aucune prolongation; page française refusée)
 - Développement économique Canada pour les régions du Québec (DEC) — initiatives régionales (IA, tarifs) — 2026-12-03 (communiqué Est de Montréal du 30 nov. : +30 M$ jusqu'au 31 mars 2029, lu par extraction; page programme non relue); 2026-12-01 (IRRT relue, page modifiée 2026-11-20; Diversifier son économie et PDEQ ouverts); 2026-11-27 (PECN appel de projets lu : OBNL seulement, statut ambigu; Est de Montréal lu le 2026-11-26; Appui ciblé MRC vulnérables, IQR, IRICR, CERI le 2026-11-25; IRID 2026-11-24; IRRT 2026-11-12; IRIA 2026-11-09)
 - CanExport PME (deleguescommerciaux.gc.ca) — périodes de réception — 2026-12-01 (toujours fermé, réouverture non annoncée)
 - BDC, Exportation et développement Canada — programmes PME — à faire
