@@ -1,5 +1,6 @@
 ---
 title: "Subventions pour PME au Québec : les programmes d'aide ouverts et leurs dates limites (2026-2027)"
+titre_seo: "Subventions PME Québec 2026-2027 : programmes et dates limites"
 description: "Guide des subventions, prêts et garanties offerts aux PME du Québec en 2026-2027 : ESSOR, DÉPART, PSCE, PAUPME, IRRT, IRIA, Emplois d'été Canada. Montants et échéances."
 ---
 

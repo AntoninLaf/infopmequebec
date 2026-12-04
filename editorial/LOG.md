@@ -227,3 +227,7 @@
 - Publié : aucun article (rien de nouveau et vérifiable).
 - Veille : mise à jour économique du Québec 2026 toujours sans date officielle (commentaire Desjardins du 27 nov. : « la prochaine mise à jour économique », aucune mesure PME; harmonisation de la Mégadéduction non décidée). Commission D'Astous : avis aux médias du 27 nov. (no 73241, début des travaux le 30 nov.), aucune modalité de participation publiée. Écartés : subvention de 500 000 $ à AluQuébec (communiqué du 2 déc., PAPDE, aide à un organisme nommé); PIEC d'IQ (immobilisation en entrepreneuriat collectif, entreprises d'économie sociale, 500 000 $, période de dépôt du 3 juin au 26 août 2026 terminée).
 - IndexNow : workflow du 3 déc. réussi (exécution 47110227021).
+
+## 2026-12-04 (avec Antonin) — Search Console et titres
+- Export Search Console reçu (8 nov. au 2 déc.) : enregistré en CSV dans editorial/gsc/2026-12-04/. Bilan et priorités révisées dans PLAN.md.
+- Nouveau champ `titre_seo` (balise `<title>` seulement, H1 inchangé) ajouté dans build.py et rempli pour les 18 articles et les 2 piliers (57 à 67 caractères). Règles ajoutées à CLAUDE.md (titre de recherche, programmes récurrents à la même URL, lecture mensuelle de Search Console).

@@ -1,5 +1,6 @@
 ---
 title: "Initiative régionale de réponse tarifaire (DEC) : jusqu'à 2 M$ non remboursables en liquidités pour les PME touchées par les tarifs"
+titre_seo: "IRRT de DEC : jusqu'à 2 M$ pour les PME touchées par les tarifs"
 description: "IRRT de DEC : jusqu'à 2 M$ non remboursables en liquidités et aide aux projets pour les entreprises du Québec touchées par les tarifs. Critères et démarche."
 date: 2026-11-12
 updated: 2026-12-01

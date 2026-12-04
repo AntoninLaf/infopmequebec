@@ -1,5 +1,6 @@
 ---
 title: "Initiative régionale d'investissement dans la défense (DEC) : jusqu'à 75 % des coûts pour les PME qui visent l'industrie de la défense"
+titre_seo: "IRID de DEC : jusqu'à 75 % des coûts pour les PME de la défense"
 description: "IRID de DEC : contribution remboursable jusqu'à 75 % des coûts pour les PME du Québec qui veulent fournir la défense. Demandes acceptées. Critères et démarche."
 date: 2026-11-24
 category: subventions

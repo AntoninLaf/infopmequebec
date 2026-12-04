@@ -1,5 +1,6 @@
 ---
 title: "PAUPME – Tarifs douaniers : prêt jusqu'à 150 000 $ pour les PME de 200 000 $ à 2 M$ de chiffre d'affaires"
+titre_seo: "PAUPME – Tarifs douaniers : prêt jusqu'à 150 000 $ pour PME"
 description: "Aide d'urgence aux PME touchées par les tarifs américains : prêt jusqu'à 150 000 $, 0 % la première année. Critères, conditions et démarche jusqu'au 31 mars 2028."
 date: 2026-11-09
 category: subventions

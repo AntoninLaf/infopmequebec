@@ -1,5 +1,6 @@
 ---
 title: "PAPDE 2026-2029 : jusqu'à 1 M$ par année pour les projets collectifs de développement économique, entreprises admissibles à 40 %"
+titre_seo: "PAPDE 2026-2029 : jusqu'à 1 M$ par année pour projets collectifs"
 description: "PAPDE renouvelé jusqu'au 31 mars 2029 : subvention non remboursable jusqu'à 1 M$ par projet par année pour organismes et entreprises. Taux, critères, démarche."
 date: 2026-11-20
 category: subventions

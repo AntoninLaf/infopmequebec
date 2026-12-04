@@ -1,5 +1,6 @@
 ---
 title: "ESSOR 1A : subvention de 50 % jusqu'à 50 000 $ pour une étude de faisabilité, autorisation d'ici le 31 mars 2027"
+titre_seo: "ESSOR 1A : jusqu'à 50 000 $ pour une étude de faisabilité"
 description: "ESSOR sous-volet 1A : contribution non remboursable de 50 % (max. 50 000 $) pour une étude de faisabilité avant un projet d'investissement au Québec."
 date: 2026-11-30
 category: subventions

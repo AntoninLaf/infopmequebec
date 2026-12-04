@@ -1,5 +1,6 @@
 ---
 title: "Est de Montréal : DEC ajoute 30 M$ jusqu'en 2029 et finance jusqu'à 50 % des projets des PME, sans intérêt"
+titre_seo: "Est de Montréal : DEC finance jusqu'à 50 % des projets des PME"
 description: "Est de Montréal (DEC) : 30 M$ de plus jusqu'au 31 mars 2029. Aide remboursable sans intérêt jusqu'à 50 % des coûts pour les PME à l'est de l'avenue Papineau."
 date: 2026-11-26
 updated: 2026-12-03

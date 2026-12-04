@@ -1,5 +1,6 @@
 ---
 title: "Intelligence artificielle : l'IRIA de DEC finance jusqu'à 50 % des projets d'IA des PME du Québec"
+titre_seo: "IRIA de DEC : jusqu'à 50 % des projets d'IA des PME du Québec"
 description: "IRIA de DEC : aide remboursable jusqu'à 50 % pour les PME du Québec qui adoptent ou commercialisent l'IA. Admissibilité, projets visés, démarche, sans date limite."
 date: 2026-11-09
 category: numerique

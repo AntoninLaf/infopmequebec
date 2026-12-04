@@ -1,5 +1,6 @@
 ---
 title: "Subvention salariale de Services Québec : jusqu'à 50 % du salaire pendant 30 semaines pour embaucher une personne éloignée de l'emploi"
+titre_seo: "Subvention salariale Services Québec : jusqu'à 50 % du salaire"
 description: "Subvention salariale de Services Québec : 50 % du salaire (plafond au salaire minimum), 30 semaines, plus formation et accompagnement. Demande sous 10 jours."
 date: 2026-12-02
 category: emploi

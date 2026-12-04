@@ -1,5 +1,6 @@
 ---
 title: "PSCE : subvention jusqu'à 60 000 $ par année pour exporter, prochain dépôt du volet 2 au printemps 2027"
+titre_seo: "PSCE : subvention à l'exportation jusqu'à 60 000 $ par année"
 description: "PSCE : subvention de 50 % (jusqu'à 60 000 $ par année) pour exporter, PME de 1 M$ à 50 M$ de chiffre d'affaires. Volet 2 fermé, prochain dépôt au printemps 2027."
 date: 2026-11-18
 category: subventions

@@ -1,5 +1,6 @@
 ---
 title: "ESSOR numérique : jusqu'à 20 000 $ pour un diagnostic et 50 000 $ pour réaliser le plan, autorisation d'ici le 31 mars 2027"
+titre_seo: "ESSOR 1B et 1C : subvention pour le diagnostic et le plan numérique"
 description: "ESSOR 1B et 1C : subvention de 50 % pour le diagnostic numérique (max. 20 000 $) et la mise en œuvre du plan (max. 50 000 $). PME de 250 employés et moins."
 date: 2026-11-13
 category: numerique

@@ -1,5 +1,6 @@
 ---
 title: "Emplois d'été Canada 2027 : la période de demande des employeurs est terminée depuis le 3 décembre"
+titre_seo: "Emplois d'été Canada 2027 : période de demande terminée le 3 déc."
 description: "Emplois d'été Canada 2027 : la période de demande a pris fin le 3 décembre 2026. Ce que les PME qui ont déposé doivent savoir : montant, conditions des emplois."
 date: 2026-11-08
 updated: 2026-12-04

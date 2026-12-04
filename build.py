@@ -108,12 +108,13 @@ footer.site a{color:var(--muted)}
 """
 
 
-def layout(title, description, path, body, *, schema=None, og_type="website", noindex=False):
+def layout(title, description, path, body, *, schema=None, og_type="website", noindex=False, seo_title=None):
     url = BASE + path
     cats = "".join(
         f'<a href="/categorie/{c["slug"]}/">{esc(c.get("short", c["name"]))}</a>' for c in CONFIG["categories"] if c.get("nav")
     )
-    full_title = title if path == "/" else f"{title} | {CONFIG['name']}"
+    t = seo_title or title  # titre_seo : titre court pour <title> (Google coupe vers 60 caractères)
+    full_title = t if path == "/" else f"{t} | {CONFIG['name']}"
     schema_tag = (
         f'<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>' if schema else ""
     )
@@ -272,7 +273,7 @@ def article_page(a, arts):
             },
         ],
     }
-    write(a["path"], layout(a["title"], a["description"], a["path"], body, schema=schema, og_type="article"))
+    write(a["path"], layout(a["title"], a["description"], a["path"], body, schema=schema, og_type="article", seo_title=a.get("titre_seo")))
 
 
 def list_html(arts, h="h2"):
@@ -350,7 +351,7 @@ def build():
     for p in sorted((CONTENT / "pages").glob("*.md")):
         meta, body = read_md(p)
         path = f"/{p.stem}/"
-        write(path, layout(meta["title"], meta["description"], path, f"<h1>{esc(meta['title'])}</h1>{body}"))
+        write(path, layout(meta["title"], meta["description"], path, f"<h1>{esc(meta['title'])}</h1>{body}", seo_title=meta.get("titre_seo")))
         pages.append(path)
 
     write("/404.html", layout("Page introuvable", "Page introuvable.", "/404.html",

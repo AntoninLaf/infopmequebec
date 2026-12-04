@@ -1,5 +1,6 @@
 ---
 title: "MRC économiquement vulnérables : DEC finance jusqu'à 75 % des projets des PME, sans intérêt, dans 8 territoires du Québec"
+titre_seo: "MRC vulnérables : DEC finance jusqu'à 75 % des projets des PME"
 description: "Appui ciblé de DEC aux MRC économiquement vulnérables : aide sans intérêt jusqu'à 75 % pour les PME de 8 territoires du Québec. Demandes acceptées en continu."
 date: 2026-11-25
 category: subventions

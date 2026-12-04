@@ -1,5 +1,6 @@
 ---
 title: "Festivals et événements touristiques 2027 : période de dépôt terminée le 2 décembre, prochaine au printemps 2027"
+titre_seo: "Festivals et événements touristiques 2027 : dépôt terminé"
 description: "Aide aux festivals et événements touristiques : la période de dépôt pour l'été-automne 2027 a pris fin le 2 décembre 2026. Prochaine période au printemps 2027."
 date: 2026-11-08
 updated: 2026-12-03

@@ -1,5 +1,6 @@
 ---
 title: "ESSOR volet 2 : prêts, garanties et subventions pour les projets d'investissement de 100 000 $ et plus, autorisation d'ici le 31 mars 2027"
+titre_seo: "ESSOR volet 2 : prêt ou subvention pour investir 100 000 $ et plus"
 description: "ESSOR volet 2 : prêt, garantie ou subvention pour les investissements de 100 000 $ et plus (équipement, logiciels, bâtiments). Autorisation d'ici le 31 mars 2027."
 date: 2026-11-16
 category: subventions

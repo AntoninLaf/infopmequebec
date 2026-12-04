@@ -1,5 +1,6 @@
 ---
 title: "Aides de DEC pour les PME du Québec : les 5 programmes ouverts (IA, tarifs, défense, régions, Est de Montréal)"
+titre_seo: "Aides de DEC pour les PME du Québec : les 5 programmes ouverts"
 description: "Guide des programmes de Développement économique Canada (DEC) ouverts aux PME du Québec : IRIA, IRRT, IRID, MRC vulnérables, Est de Montréal. Taux et conditions."
 ---
 

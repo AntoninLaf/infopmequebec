@@ -1,5 +1,6 @@
 ---
 title: "Formation des gestionnaires de PME : jusqu'à 500 000 $ par promoteur avec Productivité-Compétences, appel ouvert jusqu'à épuisement des fonds"
+titre_seo: "Productivité-Compétences : formation des gestionnaires de PME"
 description: "Productivité-Compétences : formation des gestionnaires de PME de moins de 100 employés, payée à 85 % ou 100 %. Dépôt par un promoteur collectif, en continu."
 date: 2026-11-19
 category: emploi
