@@ -9,11 +9,7 @@ Chaque article repose sur une ou plusieurs **sources primaires officielles** : l
 
 ## Vérification
 
-Avant publication, chaque montant, pourcentage, date, critère d'admissibilité et nom de programme est comparé à la source. Si un détail ne peut pas être confirmé, il n'est pas publié. Chaque article indique la date à laquelle ses sources ont été vérifiées.
-
-## Utilisation de l'intelligence artificielle
-
-La recherche et la rédaction sont réalisées avec l'aide d'outils d'intelligence artificielle, encadrés par les règles de cette politique. Nous ne publions pas de citations inventées, pas de chiffres non sourcés et pas de réécritures d'articles d'autres médias.
+Avant publication, chaque montant, pourcentage, date, critère d'admissibilité et nom de programme est comparé à la source. Si un détail ne peut pas être confirmé, il n'est pas publié. Chaque article indique la date à laquelle ses sources ont été vérifiées. Nous ne publions pas de citations inventées, pas de chiffres non sourcés et pas de réécritures d'articles d'autres médias.
 
 ## Analyse
 
