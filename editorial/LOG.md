@@ -235,3 +235,4 @@
 
 ## 2026-12-05 (avec Antonin)
 - Politique éditoriale : section « Utilisation de l'intelligence artificielle » retirée à la demande d'Antonin. L'engagement (pas de citations inventées, de chiffres non sourcés ni de réécritures) est déplacé dans « Vérification ». La page À propos mentionne encore l'IA (non modifiée).
+- À propos : mention de l'IA retirée aussi, à la demande d'Antonin. Ne pas la remettre.

@@ -15,7 +15,7 @@ Notre objectif est simple : qu'un propriétaire de PME puisse savoir en quelques
 
 ## Comment les articles sont préparés
 
-Les articles d'InfoPME Québec sont rédigés par la rédaction avec l'aide d'outils d'intelligence artificielle, à partir **exclusivement de sources officielles** : sites gouvernementaux, guides de programmes, communiqués officiels et Gazette officielle. Chaque montant, date et critère est vérifié dans la source avant publication, et chaque article indique ses sources et la date de vérification. Notre [politique éditoriale](/politique-editoriale/) décrit ces règles en détail.
+Les articles d'InfoPME Québec sont rédigés par la rédaction à partir **exclusivement de sources officielles** : sites gouvernementaux, guides de programmes, communiqués officiels et Gazette officielle. Chaque montant, date et critère est vérifié dans la source avant publication, et chaque article indique ses sources et la date de vérification. Notre [politique éditoriale](/politique-editoriale/) décrit ces règles en détail.
 
 ## Qui publie le site
 
