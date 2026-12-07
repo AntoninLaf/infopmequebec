@@ -6,7 +6,7 @@ description: "Guide des subventions, prêts et garanties offerts aux PME du Qué
 
 Ce guide réunit les principaux programmes d'aide financière que les PME du Québec peuvent demander en ce moment, selon les articles d'InfoPME Québec. Pour chaque programme, il indique la forme d'aide, le montant maximal, à qui il s'adresse et l'échéance à surveiller. Les détails et les sources officielles se trouvent dans l'article lié.
 
-*Mis à jour le 4 décembre 2026. Les montants et les dates proviennent des articles liés, vérifiés aux sources officielles à la date indiquée dans chacun.*
+*Mis à jour le 7 décembre 2026. Les montants et les dates proviennent des articles liés, vérifiés aux sources officielles à la date indiquée dans chacun.*
 
 ## Les dates limites à ne pas manquer
 
@@ -27,6 +27,8 @@ Plusieurs programmes québécois acceptent les demandes en continu, mais leur ca
 | [ESSOR, sous-volet 1A (études de faisabilité)](/essor-etude-faisabilite-subvention-pme-50000/) | Contribution non remboursable, 50 % des dépenses admissibles | Au plus 50 000 $ par projet (250 000 $ pour les équipementiers et transformateurs de l'aluminium) | Entreprises à but lucratif et d'économie sociale immatriculées au Québec, sans limite de taille |
 | [ESSOR, volet 2 (projets d'investissement)](/essor-volet-2-projets-investissement-pme-pret-garantie/) | Prêt et garantie de prêt à privilégier; subvention aussi prévue | Au plus 25 % des dépenses admissibles en impact budgétaire et 10 M$ par projet | Projets d'au moins 100 000 $ de dépenses admissibles |
 | [DÉPART](/programme-depart-subvention-pme-regions-125000/) | Subvention, jusqu'à 50 % des dépenses admissibles (60 % pour les études de faisabilité) | 15 000 $ à 125 000 $ par demande | PME de 250 employés ou moins situées dans les MRC ciblées |
+
+Pour comparer les volets d'ESSOR entre eux (règles communes, cumul, délais, démarche), voyez notre [guide du programme ESSOR](/programme-essor-investissement-quebec/).
 
 ## Programmes ouverts en continu
 

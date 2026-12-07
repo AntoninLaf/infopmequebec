@@ -83,3 +83,5 @@ Information : soutien.aidefinanciere@invest-quebec.com ou 1 844 474-6367.
 **Ne dépensez rien avant le dépôt.** Les dépenses faites avant le dépôt de la demande ne sont pas admissibles, et un dépassement de coût n'est pas couvert : l'offre de service du consultant doit être précise et complète dès le départ.
 
 **Le calendrier est serré et le contexte, incertain.** Le cadre normatif prend fin le 31 mars 2027. Le 9 novembre 2026, le gouvernement a annoncé la [fin des prêts pardonnables](/fin-prets-pardonnables-entreprises-quebec/) et une révision de l'ensemble des outils d'aide aux entreprises. Rien n'indique pour l'instant de changement aux sous-volets 1B et 1C, mais il est prudent de confirmer l'état du programme auprès d'Investissement Québec avant de signer un mandat avec un consultant.
+
+Pour comparer tous les volets d'ESSOR (taux, plafonds, délais), voyez notre [guide du programme ESSOR](/programme-essor-investissement-quebec/).

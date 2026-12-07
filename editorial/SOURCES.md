@@ -3,8 +3,8 @@
 Format : source — ce qu'on y cherche — dernière vérification
 
 ## Québec
-- Québec.ca, nouvelles (https://www.quebec.ca/nouvelles) — communiqués des ministères (Économie, Emploi, Tourisme, Finances) — 2026-12-04 (AluQuébec, avis D'Astous 73241; par recherche); 2026-11-25 (par recherche; page de liste non lisible). Les communiqués sont aussi diffusés sur newswire.ca (CNW), source acceptable quand l'émetteur est un cabinet ou un ministère
-- Investissement Québec, produits financiers (https://www.investquebec.com) — ESSOR, PSCE et autres programmes, guides de présentation — 2026-12-04 (guide PIEC, juin 2026 : période terminée le 26 août 2026); 2026-11-30 (guide ESSOR 1A); 2026-11-18 (pages PSCE, volets 1 et 2, lisibles après recherche web; guides ESSOR 1B et 1C le 2026-11-13)
+- Québec.ca, nouvelles (https://www.quebec.ca/nouvelles) — communiqués des ministères (Économie, Emploi, Tourisme, Finances) — 2026-12-07 (invitation mise à jour économique du 10 déc.; avis D'Astous 73286; page de la commission du Secrétariat, mise à jour le 2 déc.); 2026-12-04 (AluQuébec, avis D'Astous 73241; par recherche); 2026-11-25 (par recherche; page de liste non lisible). Les communiqués sont aussi diffusés sur newswire.ca (CNW), source acceptable quand l'émetteur est un cabinet ou un ministère
+- Investissement Québec, produits financiers (https://www.investquebec.com) — ESSOR, PSCE et autres programmes, guides de présentation — 2026-12-07 (page PSCE volet 2 refusée, PROVENANCE_REQUIRED); 2026-12-04 (guide PIEC, juin 2026 : période terminée le 26 août 2026); 2026-11-30 (guide ESSOR 1A); 2026-11-18 (pages PSCE, volets 1 et 2, lisibles après recherche web; guides ESSOR 1B et 1C le 2026-11-13)
 - Ministère de l'Économie, de l'Innovation et de l'Énergie, cadres normatifs (cdn-contenu.quebec.ca) — nouveaux cadres normatifs — 2026-11-30 (CN ESSOR v2.0, volet 1A, lisible); 2026-11-20 (CN PAPDE 2026-2029; CN PSCE 2025-2028 le 2026-11-18; CN ESSOR 2025-2027 v2.0 le 2026-11-16)
 - Québec.ca, appels de projets en recherche et innovation (liste-partielle-aide-financiere/appels-projets-innovation) — 2026-11-23 (4 appels, tous terminés ou dates passées)
 - Finances Québec, Programme d'aide financière à l'investissement (rabais d'électricité) — 2026-11-27 : fermé aux nouvelles demandes depuis le 31 déc. 2023; tarif L seulement, non couvert
@@ -35,6 +35,7 @@ Format : source — ce qu'on y cherche — dernière vérification
 - Révision des outils d'aide aux entreprises annoncée le 9 nov. 2026 (nouveau gouvernement) : surveiller les changements à ESSOR, PACTE, FDE.
 
 ## Couverts
+- Page de référence « Programme ESSOR » (/programme-essor-investissement-quebec/) — 2026-12-07 (volets 1A, 1B, 1C, 2; volet 3 à ajouter)
 - Subvention salariale de Services Québec, volet insertion en emploi — article 2026-12-02
 - ESSOR volet 1, sous-volet 1A (études de faisabilité) — article 2026-11-30
 - Page pilier « Aides de DEC pour les PME » (/aides-dec-pme-quebec/) — 2026-11-27 (à mettre à jour à chaque nouvel article DEC)

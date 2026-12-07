@@ -96,3 +96,5 @@ La demande doit notamment comprendre les états financiers des trois dernières 
 **Le seuil de 20 % d'actifs compte pour les petits projets.** Pour une entreprise existante, le projet doit en principe faire croître d'au moins 20 % les actifs immobilisés de l'établissement. Calculez ce ratio avant de monter votre dossier.
 
 **Le délai est court.** Avec une autorisation exigée au plus tard le 31 mars 2027 et l'analyse d'un projet d'investissement qui prend du temps, un dossier déposé tard dans l'hiver risque de ne pas être traité sous les règles actuelles. Pour les entreprises touchées par les tarifs américains, le [PAUPME](/paupme-tarifs-douaniers-pret-150000-admissibilite/) et l'[IRRT de DEC](/irrt-dec-reponse-tarifaire-pme-quebec-liquidites-2-millions/) sont d'autres pistes de financement.
+
+Pour comparer tous les volets d'ESSOR (taux, plafonds, délais), voyez notre [guide du programme ESSOR](/programme-essor-investissement-quebec/).

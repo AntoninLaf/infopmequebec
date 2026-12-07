@@ -19,7 +19,7 @@ Le site francophone le plus fiable et le plus rapide pour savoir quelles aides f
 - Correctif appliqué le 2026-12-04 : `titre_seo` court (57 à 67 caractères, sigle du programme d'abord) sur les 18 articles et les 2 piliers.
 
 ## Priorités révisées (décembre 2026 – janvier 2027)
-1. **Page de référence ESSOR** (tous les volets : 1A, 1B/1C, 2, et 3 si vérifié), qui renvoie aux articles par volet. La demande existe et elle est répartie sur 3 articles mal classés.
+1. **Page de référence ESSOR** : publiée le 2026-12-07 (/programme-essor-investissement-quebec/, volets 1A, 1B, 1C, 2). À faire : ajouter le volet 3 après lecture du cadre normatif (section 5); mettre à jour dès la révision des aides ou un nouveau cadre (échéance 31 mars 2027); la revoir chaque mois.
 2. **PSCE** : enrichir l'article (volets 1 et 2, admissibilité) et ajouter les dates du volet 2 dès qu'IQ les publie.
 3. **Pilier « Subventions salariales au Québec »** sans attendre 5 articles (requêtes visibles) : Services Québec, EEC, Productivité-Compétences, autres aides à l'embauche vérifiées.
 4. **EEC** : garder l'article comme page de référence du programme (plus forte page du site). Si canada.ca publie les priorités locales pour le Québec, ajouter une section. Mettre à jour pour l'édition 2028 à la même URL.
@@ -38,7 +38,8 @@ Le site francophone le plus fiable et le plus rapide pour savoir quelles aides f
 7. Catégorie « fiscalite » : 1 article. Catégorie « numerique » : 2 articles (IRIA, ESSOR 1B/1C).
 
 10. Festivals et événements touristiques : article passé en « période terminée » le 2026-12-03; prochaine période (événements du 1er nov. 2027 au 30 avril 2028) « au printemps 2027 » : surveiller et publier dès l'annonce. EEC : article passé en période terminée le 2026-12-04; surveiller l'annonce de l'édition 2028 (automne 2027) et les décisions de financement (printemps 2027).
-14. Commission D'Astous : consultation publique sur Consultation Québec à partir du 9 déc. 2026 (catégorie regles) : article quand les modalités de participation des PME sont publiées. Vérifier le 9 déc. (travaux commencés le 30 nov.).
+15. **Mise à jour économique du Québec : jeudi 10 décembre 2026** (ministre Nicolas Marceau, invitation du Cabinet des Finances). Lire les documents de finances.gouv.qc.ca le 10 ou le 11 déc. : mesures PME, harmonisation de la Mégadéduction, révision des aides (ESSOR, DÉPART), salaire minimum si annoncé. Article si des mesures concrètes et datées touchent les PME; mettre à jour les articles concernés (budget fédéral, fin des prêts pardonnables, guide ESSOR).
+14. Commission D'Astous (travaux du 30 nov. au 17 déc.) : consultation publique sur Consultation Québec à partir du 9 déc. 2026 (catégorie regles) : article quand les modalités de participation des PME sont publiées. Vérifier le 9 déc. (travaux commencés le 30 nov.).
 
 11. IRID (défense, DEC) publié le 2026-11-24, Appui ciblé MRC vulnérables le 2026-11-25, Est de Montréal le 2026-11-26. Pilier « Aides de DEC pour les PME » publié le 2026-11-27 (/aides-dec-pme-quebec/) : le mettre à jour à chaque nouvel article DEC et au 1er de chaque mois. Piste : ajouter un lien vers ce pilier dans les 5 articles DEC à leur prochaine mise à jour.
 

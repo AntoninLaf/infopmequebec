@@ -89,3 +89,5 @@ Information : soutien.aidefinanciere@invest-quebec.com ou 1 844 474-6367.
 **En région, comparez avec DÉPART.** Pour une PME située dans une MRC ciblée, le [programme DÉPART](/programme-depart-subvention-pme-regions-125000/) finance aussi les études de faisabilité, à un taux pouvant atteindre 60 %. Les deux programmes relèvent du même ministère : vérifiez auprès d'Investissement Québec lequel convient à votre projet.
 
 **Le calendrier est court et le contexte, incertain.** Avec une autorisation requise au plus tard le 31 mars 2027 et une analyse à prévoir, un dossier déposé tard risque de ne pas être traité à temps. Le gouvernement a aussi annoncé le 9 novembre 2026 une révision de ses outils d'aide aux entreprises, après la [fin des prêts pardonnables](/fin-prets-pardonnables-entreprises-quebec/). Rien n'indique pour l'instant de changement au sous-volet 1A, mais confirmez l'état du programme auprès d'Investissement Québec avant de lancer le mandat.
+
+Pour comparer tous les volets d'ESSOR (taux, plafonds, délais), voyez notre [guide du programme ESSOR](/programme-essor-investissement-quebec/).
