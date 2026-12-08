@@ -248,3 +248,15 @@
   - Écartés : communiqué du 24 nov. (fonds de capital de risque, déjà noté); « Investissement Québec a déployé 4 G$ pour aider les PME à être plus productives » (Le Soleil, 7 déc., non lisible; aucun communiqué officiel trouvé : bilan, pas un programme). Aides à PACCAR (communiqué 73363) : entreprise nommée.
 - Accès : plusieurs URL officielles refusées aujourd'hui (investquebec.com volet 2 PSCE, PDF cdn-contenu.quebec.ca du cadre ESSOR : PROVENANCE_REQUIRED, permission non accordée en exécution automatique). Les pages quebec.ca et newswire.ca restent lisibles.
 - IndexNow : workflows du 5 déc. réussis (exécutions 47540132880 et 47540158140).
+
+## 2026-12-08
+- Signalements (GitHub Issues) : aucun.
+- Mises à jour :
+  - /psce-subvention-exportation-pme-quebec-60000/ — guide de présentation du volet 2 d'IQ (daté de septembre 2026, fichier 2026-07) lu : calendrier identique (printemps 2027 Canada et Europe, automne 2027 : « À venir », aucune date), taux 50/40/25 %, 25 000 $ à 60 000 $, 45 000 $ représentant, seuils 50 000/62 500/100 000 $, cumul 65 %, CA > 1 M$ et ≤ 50 M$, échéance 31 mars 2028 : tout concorde. Ajouté : règle de la cohorte du printemps 2027 pour les entreprises dont l'offre ou la convention (volet 2 ou 3) a été signée depuis le 1er avril 2026. Guide ajouté aux sources. `updated`/`verified` 2026-12-08.
+- Publié : aucun article (rien de nouveau et vérifiable).
+- Veille :
+  - Communiqué d'Investissement Québec du 7 déc. 2026 (quebec.ca no 73376, « 4 G$ pour propulser la productivité des entreprises ») : bilan de l'initiative **grand V** (près de 4 G$ en deux ans, 864 entreprises, 1 303 mandats d'accompagnement, cible de 4,5 G$ sur 2024-2027). Pas un nouveau programme. Piste : page de référence grand V (financement à la productivité d'IQ, ouvert à toutes les tailles d'entreprises), mais les modalités (prêt minimum de 250 000 $, moratoire jusqu'à 48 mois, banque de 100 heures d'accompagnement) ne viennent que du communiqué de lancement du 29 oct. 2024 (no 59190); grandv.ca et la fiche technique PDF refusés (PROVENANCE_REQUIRED). Ne pas publier sans une source à jour.
+  - Commission D'Astous : rien de nouveau (consultation sur Consultation Québec annoncée « à partir du 9 décembre »). Vérifier demain.
+  - Mise à jour économique du Québec : confirmée pour le jeudi 10 déc. (reprise de l'invitation, quebec.ca no 73375).
+  - Salaire minimum 2027 : aucune annonce officielle trouvée.
+- IndexNow : workflow du 7 déc. réussi (exécution 47824507460).

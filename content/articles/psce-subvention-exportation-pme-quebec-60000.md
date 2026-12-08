@@ -4,7 +4,8 @@ titre_seo: "PSCE : subvention à l'exportation jusqu'à 60 000 $ par année"
 description: "PSCE : subvention de 50 % (jusqu'à 60 000 $ par année) pour exporter, PME de 1 M$ à 50 M$ de chiffre d'affaires. Volet 2 fermé, prochain dépôt au printemps 2027."
 date: 2026-11-18
 category: subventions
-verified: 2026-11-18
+updated: 2026-12-08
+verified: 2026-12-08
 retenir:
   - "Le **Programme de soutien à la commercialisation et à l'exportation (PSCE)** accorde des **subventions** aux entreprises qui veulent développer des marchés hors Québec; il est géré par Investissement Québec et prend fin le **31 mars 2028**."
   - "Volet 2 (marchés hors Québec) : entreprises dont le **chiffre d'affaires est de plus de 1 M$ et d'au plus 50 M$**; aide de **25 000 $ à 60 000 $ par projet, par année**."
@@ -18,6 +19,8 @@ sources:
     url: "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/86847.pdf"
   - name: "Investissement Québec — PSCE, volet 2 : diversification et consolidation de marchés hors Québec (mis à jour le 1er octobre 2026)"
     url: "https://www.investquebec.com/fr/financement/programmes-gouvernementaux/programme-de-soutien-la-commercialisation-et-lexportation/psce-volet-2"
+  - name: "Investissement Québec — PSCE, volet 2 : guide de présentation des demandes (septembre 2026)"
+    url: "https://www.investquebec.com/sites/default/files/2026-07/guide-presentation-psce-volet2-investissement-quebec.pdf"
   - name: "Investissement Québec — PSCE, volet 1"
     url: "https://www.investquebec.com/fr/financement/programmes-gouvernementaux/programme-de-soutien-la-commercialisation-et-lexportation/psce-volet-1"
 ---
@@ -95,7 +98,9 @@ Le volet 2 n'accepte les demandes que pendant des périodes fixées par territoi
 | Printemps 2027 | À confirmer | Canada et Europe |
 | Automne 2027 | À confirmer | Amérique latine, Asie-Pacifique, Moyen-Orient, Océanie |
 
-Le volet 2 est donc **fermé** au 18 novembre 2026. Investissement Québec précise que le ministre peut changer ce calendrier selon les priorités gouvernementales et les enveloppes disponibles.
+Le volet 2 est donc **fermé**. Le guide de présentation de septembre 2026 reprend ce calendrier et indique « À venir » pour les dates du printemps et de l'automne 2027 (vérifié le 8 décembre 2026). Investissement Québec précise que le ministre peut changer ce calendrier selon les priorités gouvernementales et les enveloppes disponibles.
+
+Une entreprise dont l'offre ou la convention d'aide au volet 2 ou 3 a été signée depuis le 1er avril 2026 doit, selon le guide, attendre la cohorte du **printemps 2027** (année financière qui commence le 1er avril 2027) pour présenter une nouvelle demande.
 
 Pour le **volet 1**, la page d'Investissement Québec indique qu'aucun appel de projets n'est en cours. Le **volet 3** s'adresse aux entreprises dont le chiffre d'affaires atteint **10 M$ ou plus**, avec un potentiel de ventes d'au moins 1 M$ sur le marché visé, dans l'un des 20 premiers marchés de diversification du Québec et dans quatre secteurs : aéronautique et défense, construction et infrastructures, sciences de la vie, transport.
 

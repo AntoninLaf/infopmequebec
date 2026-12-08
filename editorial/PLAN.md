@@ -20,7 +20,7 @@ Le site francophone le plus fiable et le plus rapide pour savoir quelles aides f
 
 ## Priorités révisées (décembre 2026 – janvier 2027)
 1. **Page de référence ESSOR** : publiée le 2026-12-07 (/programme-essor-investissement-quebec/, volets 1A, 1B, 1C, 2). À faire : ajouter le volet 3 après lecture du cadre normatif (section 5); mettre à jour dès la révision des aides ou un nouveau cadre (échéance 31 mars 2027); la revoir chaque mois.
-2. **PSCE** : enrichir l'article (volets 1 et 2, admissibilité) et ajouter les dates du volet 2 dès qu'IQ les publie.
+2. **PSCE** : guide volet 2 de septembre 2026 relu le 2026-12-08 (dates 2027 « À venir »). Enrichir l'article (volets 1 et 2, admissibilité) et ajouter les dates du volet 2 dès qu'IQ les publie.
 3. **Pilier « Subventions salariales au Québec »** sans attendre 5 articles (requêtes visibles) : Services Québec, EEC, Productivité-Compétences, autres aides à l'embauche vérifiées.
 4. **EEC** : garder l'article comme page de référence du programme (plus forte page du site). Si canada.ca publie les priorités locales pour le Québec, ajouter une section. Mettre à jour pour l'édition 2028 à la même URL.
 5. **Ressource citable** : « Calendrier des subventions 2027 » (page de référence, toutes les périodes de dépôt connues de l'année, mise à jour chaque mois), dès que 5 ou 6 échéances 2027 sont confirmées.
