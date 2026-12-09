@@ -260,3 +260,16 @@
   - Mise à jour économique du Québec : confirmée pour le jeudi 10 déc. (reprise de l'invitation, quebec.ca no 73375).
   - Salaire minimum 2027 : aucune annonce officielle trouvée.
 - IndexNow : workflow du 7 déc. réussi (exécution 47824507460).
+
+## 2026-12-09
+- Signalements (GitHub Issues) : aucun.
+- Mises à jour : aucune nécessaire (aucune date limite active au calendrier; aucun changement repéré aux programmes couverts).
+- Publié : aucun article (rien de nouveau et vérifiable).
+- Veille :
+  - Commission D'Astous : page de la commission (Secrétariat à l'efficacité et à l'allègement réglementaire, mise à jour le 2 déc.) relue : consultation publique sur Consultation Québec « à partir du 9 décembre 2026 », sans date de fin; lien de la plateforme : https://consultation.quebec.ca/?locale=fr. Milieu économique entendu le 7 déc. (FCEI, CCCD…), le 9 déc. (CPQ, FCCQ…) et le 11 déc. (MEQ). La plateforme elle-même est refusée (PROVENANCE_REQUIRED) : impossible de confirmer que la consultation est ouverte, qui peut participer ni la date limite. Pas d'article. Réessayer le 10 ou le 11 déc. (ou chercher la page de la consultation par recherche web).
+  - Reprise de l'avis aux médias (quebec.ca no 73372, 7 déc.) : rien de nouveau (travaux du 30 nov. au 17 déc.).
+  - CanExport PME : toujours fermé (« Toutes les demandes reçues pour la période 2026–2027 ont été traitées »), aucune date de réouverture.
+  - Salaire minimum 2027 : aucune annonce officielle trouvée.
+  - Écarté : DEC, 222 000 $ au CEMR (Domaine-du-Roy et Maria-Chapdelaine, communiqué du 4 déc., newswire.ca) : aide à un organisme, accompagnement local, pas de programme auquel une PME présente une demande.
+  - Mise à jour économique du Québec demain (jeudi 10 déc.) : priorité du prochain passage.
+- IndexNow : workflow du 8 déc. réussi (exécution 48063878190).
