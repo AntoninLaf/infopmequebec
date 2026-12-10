@@ -3,7 +3,7 @@
 Format : source — ce qu'on y cherche — dernière vérification
 
 ## Québec
-- Québec.ca, nouvelles (https://www.quebec.ca/nouvelles) — communiqués des ministères (Économie, Emploi, Tourisme, Finances) — 2026-12-09 (page de la commission D'Astous relue; consultation.quebec.ca refusée, PROVENANCE_REQUIRED; avis 73372); 2026-12-07 (invitation mise à jour économique du 10 déc.; avis D'Astous 73286; page de la commission du Secrétariat, mise à jour le 2 déc.); 2026-12-04 (AluQuébec, avis D'Astous 73241; par recherche); 2026-11-25 (par recherche; page de liste non lisible). Les communiqués sont aussi diffusés sur newswire.ca (CNW), source acceptable quand l'émetteur est un cabinet ou un ministère
+- Québec.ca, nouvelles (https://www.quebec.ca/nouvelles) — communiqués des ministères (Économie, Emploi, Tourisme, Finances) — 2026-12-10 (consultation D'Astous ouverte : page « Consultations publiques sur l'efficacité de l'État » lisible, communiqué CNW du 9 déc.); 2026-12-09 (page de la commission D'Astous relue; consultation.quebec.ca refusée, PROVENANCE_REQUIRED; avis 73372); 2026-12-07 (invitation mise à jour économique du 10 déc.; avis D'Astous 73286; page de la commission du Secrétariat, mise à jour le 2 déc.); 2026-12-04 (AluQuébec, avis D'Astous 73241; par recherche); 2026-11-25 (par recherche; page de liste non lisible). Les communiqués sont aussi diffusés sur newswire.ca (CNW), source acceptable quand l'émetteur est un cabinet ou un ministère
 - Investissement Québec, produits financiers (https://www.investquebec.com) — ESSOR, PSCE et autres programmes, guides de présentation — 2026-12-08 (guide PSCE volet 2 de septembre 2026 lisible : dates 2027 « À venir »; grandv.ca et fiche technique grand V refusés, PROVENANCE_REQUIRED); 2026-12-07 (page PSCE volet 2 refusée, PROVENANCE_REQUIRED); 2026-12-04 (guide PIEC, juin 2026 : période terminée le 26 août 2026); 2026-11-30 (guide ESSOR 1A); 2026-11-18 (pages PSCE, volets 1 et 2, lisibles après recherche web; guides ESSOR 1B et 1C le 2026-11-13)
 - Ministère de l'Économie, de l'Innovation et de l'Énergie, cadres normatifs (cdn-contenu.quebec.ca) — nouveaux cadres normatifs — 2026-11-30 (CN ESSOR v2.0, volet 1A, lisible); 2026-11-20 (CN PAPDE 2026-2029; CN PSCE 2025-2028 le 2026-11-18; CN ESSOR 2025-2027 v2.0 le 2026-11-16)
 - Québec.ca, appels de projets en recherche et innovation (liste-partielle-aide-financiere/appels-projets-innovation) — 2026-11-23 (4 appels, tous terminés ou dates passées)
@@ -31,11 +31,11 @@ Format : source — ce qu'on y cherche — dernière vérification
 - Flux de nouvelles DEC/EDSC (api.io.canada.ca, format atom) : non lisibles le 2026-11-13 (PROVENANCE_REQUIRED).
 - Productivité-Compétences : appel « Économie verte et transformation numérique » (le PDF appel-projets-economie-verte.pdf date de janvier 2022, Ambition-Compétences : chercher le guide 2026 GUI_APP_PRJ_economie_verte.pdf; en cours, épuisement des fonds; 20 M$ annoncés en février 2026; guide GUI_APP_PRJ_economie_verte.pdf sur cpmt.gouv.qc.ca) — article possible après lecture du guide.
 - Énoncé économique d'automne du gouvernement du Québec (mentionné par infobref, novembre 2026) : date à confirmer sur finances.gouv.qc.ca.
-- Commission D'Astous (simplification des règles administratives) : communiqué officiel trouvé le 2026-12-03 (quebec.ca, 26 nov. 2026, no 73211); consultation publique sur Consultation Québec à partir du 9 déc. 2026, modalités à venir. Article à faire quand la plateforme est ouverte.
 - Initiative grand V d'IQ (financement de la productivité, cible 4,5 G$ 2024-2027; bilan du 7 déc. 2026, quebec.ca no 73376) : page de référence possible quand grandv.ca ou une fiche à jour sera lisible (modalités connues seulement par le communiqué du 29 oct. 2024).
 - Révision des outils d'aide aux entreprises annoncée le 9 nov. 2026 (nouveau gouvernement) : surveiller les changements à ESSOR, PACTE, FDE.
 
 ## Couverts
+- Commission D'Astous, consultation en ligne (questionnaire entreprises) — article 2026-12-10 (aucune date de fin publiée : surveiller)
 - Page de référence « Programme ESSOR » (/programme-essor-investissement-quebec/) — 2026-12-07 (volets 1A, 1B, 1C, 2; volet 3 à ajouter)
 - Subvention salariale de Services Québec, volet insertion en emploi — article 2026-12-02
 - ESSOR volet 1, sous-volet 1A (études de faisabilité) — article 2026-11-30

@@ -273,3 +273,13 @@
   - Écarté : DEC, 222 000 $ au CEMR (Domaine-du-Roy et Maria-Chapdelaine, communiqué du 4 déc., newswire.ca) : aide à un organisme, accompagnement local, pas de programme auquel une PME présente une demande.
   - Mise à jour économique du Québec demain (jeudi 10 déc.) : priorité du prochain passage.
 - IndexNow : workflow du 8 déc. réussi (exécution 48063878190).
+
+## 2026-12-10
+- Signalements (GitHub Issues) : aucun.
+- Mises à jour : aucune nécessaire (aucune date limite active au calendrier; aucun changement repéré aux programmes couverts).
+- Publié : /commission-dastous-consultation-entreprises-allegement-reglementaire/ (catégorie regles) — sources : page Québec.ca « Consultations publiques sur l'efficacité de l'État » (mise à jour le 9 déc. 2026), page « À propos » de la commission (9 déc.), communiqué du Cabinet du premier ministre du 9 déc. 2026 (CNW, 15 h 40), communiqué de lancement du 26 nov. (no 73211), plateforme consultation.quebec.ca/processes/EfficaciteEtat.
+  - Vérification : relecture indépendante, 10 énoncés confirmés (ouverture le 9 déc.; trois façons de participer et durées 5-10 min / 20 min; questionnaire pour les entreprises, lien f/1806; « totalement anonyme et confidentielle », verbatim dans la 2e moitié du communiqué CNW; aucune date de fin ni date de rapport; présidence et titre du ministre; citations du mandat et de la portée; secteurs « Les entreprises, les PME et le milieu économique »; travaux qui « se poursuivront en 2027 »).
+  - Notes : pas de champ `deadline` (aucune date de fin publiée). Retiré avant publication : phrase spéculative sur les chances d'être pris en compte. À mettre à jour dès qu'une date de fin ou de rapport est publiée.
+- Écarté : communiqué 73165 (24 nov., trois fonds de capital de risque, max. 105 M$) : déjà noté le 30 nov., pas un programme.
+- Veille : mise à jour économique (« Le point sur la situation économique et financière du Québec ») présentée aujourd'hui vers 11 h 20 : non publiée au moment du passage (7 h 45). Suivi prévu cet après-midi (rappel programmé dans cette session) ou au prochain passage.
+- IndexNow : 9 déc. sans contenu modifié (pas de workflow, normal); 8 déc. réussi (48063878190). Workflow de ce push à vérifier au prochain passage.
