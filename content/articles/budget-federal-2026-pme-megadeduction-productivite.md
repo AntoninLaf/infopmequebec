@@ -4,7 +4,8 @@ titre_seo: "Budget fédéral 2026 : Mégadéduction à la productivité et PME"
 description: "Budget fédéral du 5 novembre 2026 : déduction immédiate des biens acquis depuis le 15 septembre 2026, acomptes provisionnels, aide tarifaire. Pour les PME."
 date: 2026-11-11
 category: fiscalite
-verified: 2026-11-11
+updated: 2026-12-10
+verified: 2026-12-10
 retenir:
   - "Le budget fédéral 2026 a été déposé le **5 novembre 2026**. Ses mesures fiscales sont des **propositions** : elles doivent encore être adoptées par une loi."
   - "La **Mégadéduction à la productivité** permet la **déduction immédiate** des biens admissibles **acquis à compter du 15 septembre 2026**, pour les entreprises de toutes tailles. Le gouvernement la présente comme **permanente**."
@@ -13,6 +14,8 @@ retenir:
 sources:
   - name: "Ministère des Finances Canada — Budget de 2026 (document budgétaire complet, 5 novembre 2026)"
     url: "https://budget.canada.ca/2026/report-rapport/pdf/budget-de-2026.pdf"
+  - name: "Cabinet du ministre des Finances — Le point sur la situation économique et financière du Québec (communiqué du 10 décembre 2026)"
+    url: "https://www.quebec.ca/nouvelles/actualites/details/le-point-sur-la-situation-economique-et-financiere-du-quebec-1-73465"
 ---
 
 Le gouvernement fédéral a déposé son budget de 2026 le 5 novembre. Pour les PME, la mesure centrale est la **Mégadéduction à la productivité**, qui permet de déduire immédiatement le coût de la plupart des investissements. Le budget propose aussi d'alléger les acomptes provisionnels et ajoute des fonds pour les entreprises touchées par les droits de douane américains.
@@ -56,6 +59,10 @@ Le budget annonce aussi le transfert du Programme de financement des petites ent
 - **Incitatif canadien à la croissance** : une exonération pouvant aller jusqu'à **15 M$** de gains en capital pour les particuliers qui investissent dans des actions admissibles d'une société privée sous contrôle canadien (actifs de 100 M$ ou moins) émises à compter du 5 novembre 2026 et avant 2037. Plusieurs secteurs sont exclus, dont les services professionnels et consultatifs, la restauration, l'hébergement, l'agriculture, la foresterie et les services financiers. Le report par roulement des placements dans de petites entreprises serait aussi bonifié pour les dispositions à compter du 1er janvier 2027.
 - **Crédit pour la recherche scientifique et le développement expérimental (RS&DE)** : 930 M$ sur cinq ans pour un programme « davantage tourné vers la commercialisation ».
 - **Simplification fiscale** : le gouvernement annonce une initiative pour simplifier les règles fiscales et les exigences de déclaration, sans montant ni date dans le budget.
+
+## Et au Québec?
+
+Dans sa mise à jour économique du 10 décembre 2026, le gouvernement du Québec annonce l'**Amortissement immédiat**, présenté comme une « réponse à la Mégadéduction à la productivité du gouvernement fédéral » et comme une harmonisation avec celle-ci. Les biens visés et la date d'entrée en vigueur ne sont pas précisés dans le communiqué. Voir notre article sur la [mise à jour économique du Québec](/mise-a-jour-economique-quebec-2026-pme/).
 
 ## Notre analyse : ce que les PME doivent savoir
 

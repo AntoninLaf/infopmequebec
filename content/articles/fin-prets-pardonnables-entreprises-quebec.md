@@ -4,8 +4,8 @@ titre_seo: "Fin des prêts pardonnables aux entreprises au Québec (9 nov. 2026)
 description: "Depuis le 9 novembre 2026, Québec n'accorde plus de prêts pardonnables aux entreprises et révise ses outils d'aide. Ce qui change pour les PME."
 date: 2026-11-10
 category: regles
-updated: 2026-11-12
-verified: 2026-11-12
+updated: 2026-12-10
+verified: 2026-12-10
 retenir:
   - "Depuis le **9 novembre 2026**, le gouvernement du Québec **ne consent plus de prêts pardonnables** aux entreprises."
   - "Selon le gouvernement, **88 prêts** comportant une portion pardonnable ont été autorisés en 8 ans, pour **plus de 2 G$**, dont **1,1 G$ (57 %)** en portion pardonnable."
@@ -16,6 +16,8 @@ sources:
     url: "https://www.quebec.ca/nouvelles/actualites/details/le-ministre-du-developpement-economique-de-linnovation-et-de-lenergie-m-stephane-paquet-annonce-la-fin-des-prets-pardonnables-aux-entreprises-72960"
   - name: "Cabinet du premier ministre — Québec met fin aux prêts pardonnables (communiqué du 9 novembre 2026)"
     url: "https://www.newswire.ca/fr/news-releases/quebec-met-fin-aux-prets-pardonnables-le-premier-ministre-salue-la-decision-du-ministre-stephane-paquet-884057759.html"
+  - name: "Cabinet du ministre des Finances — Le point sur la situation économique et financière du Québec (communiqué du 10 décembre 2026)"
+    url: "https://www.quebec.ca/nouvelles/actualites/details/le-point-sur-la-situation-economique-et-financiere-du-quebec-1-73465"
 ---
 
 Le gouvernement du Québec a annoncé le 9 novembre 2026 qu'il **n'accorde plus de prêts pardonnables** aux entreprises, avec effet immédiat. Le ministre du Développement économique, de l'Innovation et de l'Énergie, Stéphane Paquet, indique aussi qu'il analyse l'ensemble des outils d'aide aux entreprises. Pour les PME, la question est maintenant de savoir quels programmes seront modifiés.
@@ -42,6 +44,10 @@ Le communiqué **ne nomme aucun programme**. Il ne précise pas non plus :
 - quel outil, le cas échéant, remplacera le pardon de prêt.
 
 Le gouvernement affirme qu'il « entend néanmoins continuer de jouer pleinement son rôle d'appui auprès des PME et des entrepreneurs », notamment dans le contexte de la guerre commerciale avec les États-Unis. Le ministre analyse l'ensemble des outils d'aide aux entreprises afin, selon le communiqué, de réduire les risques pour les fonds publics, d'accroître la transparence et d'assurer la complémentarité avec l'aide fiscale.
+
+## Mise à jour du 10 décembre 2026 : abolition du FDE
+
+Dans sa mise à jour économique du 10 décembre 2026, le gouvernement annonce qu'il va « abolir le Fonds de développement économique (FDE) » par étapes et qu'il « resserre immédiatement les interventions discrétionnaires de ce fonds ». Il « procède à la révision de l'offre de subventions aux entreprises » et entend « réduire de manière importante les sommes accordées en subventions » ainsi que « réduire le nombre de programmes ». Aucun programme n'est nommé. Détails dans notre article sur la [mise à jour économique du Québec](/mise-a-jour-economique-quebec-2026-pme/).
 
 ## Notre analyse : ce que les PME doivent savoir
 
