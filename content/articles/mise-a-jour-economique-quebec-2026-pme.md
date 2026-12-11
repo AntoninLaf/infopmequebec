@@ -1,43 +1,54 @@
 ---
 title: "Mise à jour économique du Québec (10 décembre 2026) : Amortissement immédiat, fin du C3i en 2027 et abolition du FDE"
 titre_seo: "Mise à jour économique Québec 2026 : ce qui change pour les PME"
-description: "Mise à jour du 10 décembre 2026 : Amortissement immédiat, C3i devancé au 31 décembre 2027, abolition du FDE, baisse de la taxe sur l'essence. Pour les PME."
+description: "Mise à jour du 10 décembre 2026 : Amortissement immédiat des biens acquis depuis le 15 septembre 2026, fin du C3i en 2027, abolition du FDE. Pour les PME."
 date: 2026-12-10
+updated: 2026-12-11
 category: fiscalite
-verified: 2026-12-10
+verified: 2026-12-11
 retenir:
-  - "Québec crée l'**Amortissement immédiat**, sa réponse à la **Mégadéduction à la productivité** fédérale : un allègement fiscal de **4,4 G$ sur cinq ans**, pour près de **100 000 entreprises** par année, selon le gouvernement."
-  - "La fin du **crédit d'impôt à l'investissement et à l'innovation (C3i)** et du **congé fiscal pour grands projets d'investissement** est devancée de deux ans, au **31 décembre 2027**."
+  - "L'**Amortissement immédiat** harmonise l'impôt du Québec avec la **Mégadéduction à la productivité** fédérale : passation en charges immédiate de la plupart des biens amortissables **acquis à compter du 15 septembre 2026** (4,4 G$ sur cinq ans selon le gouvernement)."
+  - "**C3i** : le bien doit être acquis **avant le 1er janvier 2028** (au lieu du 1er janvier 2030). **Congé fiscal pour grands projets** : demande de certificat initial au plus tard le **31 décembre 2027** (au lieu de 2029)."
   - "Le **Fonds de développement économique (FDE)** sera aboli par étapes et Québec veut **réduire de manière importante** les subventions aux entreprises; aucun programme n'est nommé."
-  - "La **taxe sur les carburants** baisse temporairement de **7,0 ¢/L** (essence et diesel) du **21 décembre 2026 au 31 décembre 2027**."
+  - "La **taxe sur les carburants** baisse de **7 ¢/L** du **21 décembre 2026 au 31 décembre 2027** : 12,2 ¢/L pour l'essence et 13,2 ¢/L pour le diesel."
   - "Québec a l'intention de réduire graduellement le taux général d'imposition des sociétés de **11,5 % à 9,5 %**; le plan sera présenté au **budget 2027-2028**."
 sources:
   - name: "Cabinet du ministre des Finances — Le point sur la situation économique et financière du Québec (communiqué du 10 décembre 2026)"
     url: "https://www.quebec.ca/nouvelles/actualites/details/le-point-sur-la-situation-economique-et-financiere-du-quebec-1-73465"
+  - name: "Ministère des Finances du Québec — Bulletin d'information 2026-9 : mesures fiscales annoncées dans Le point sur la situation économique et financière du Québec (10 décembre 2026)"
+    url: "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/FR/BULFR_2026-9.pdf"
 ---
 
-Le ministre des Finances, Nicolas Marceau, a présenté le 10 décembre 2026 « Le point sur la situation économique et financière du Québec ». Pour les PME, quatre annonces comptent : une version québécoise de la déduction immédiate des investissements, la fin anticipée de deux mesures fiscales, l'abolition du Fonds de développement économique (FDE) et une baisse temporaire de la taxe sur les carburants. Les règles détaillées de plusieurs mesures ne figurent pas dans le communiqué.
+Le ministre des Finances, Nicolas Marceau, a présenté le 10 décembre 2026 « Le point sur la situation économique et financière du Québec ». Pour les PME, quatre annonces comptent : une version québécoise de la déduction immédiate des investissements, la fin anticipée de deux mesures fiscales, l'abolition du Fonds de développement économique (FDE) et une baisse temporaire de la taxe sur les carburants. Le ministère des Finances a précisé les règles fiscales le même jour dans son bulletin d'information 2026-9.
+
+> **Mise à jour (11 décembre 2026)** : ajout des règles du bulletin 2026-9 (biens visés par l'Amortissement immédiat, date du 15 septembre 2026, nouvelles échéances du C3i et du congé fiscal, taux de la taxe sur les carburants).
 
 ## Qu'est-ce que l'Amortissement immédiat?
 
 Le gouvernement présente l'**Amortissement immédiat** comme un « nouvel incitatif à l'investissement, qui constitue une réponse à la Mégadéduction à la productivité du gouvernement fédéral », annoncée dans le [budget fédéral 2026](/budget-federal-2026-pme-megadeduction-productivite/). Selon le communiqué, il « représente un allègement fiscal de 4,4 milliards de dollars sur cinq ans » et profitera chaque année à « près de 100 000 entreprises investissant au Québec ».
 
-Le communiqué ne précise pas :
+Le bulletin 2026-9 précise que les « modifications sont présentées sous le nom d'Amortissement immédiat ». Concrètement, le Québec modifiera sa législation pour s'harmoniser à la mesure fédérale, qui permet la passation en charges immédiate, « de façon permanente », du coût en capital de « la plupart des biens amortissables » acquis à compter du **15 septembre 2026**.
 
-- quels biens sont admissibles;
-- à partir de quelle date un bien acquis est visé;
-- en quoi ses règles correspondent à celles de la mesure fédérale : le gouvernement parle d'« harmonisation avec la Mégadéduction à la productivité », sans plus de détails.
+| Question | Ce que dit le bulletin 2026-9 |
+|---|---|
+| Biens visés | Les immobilisations assujetties aux règles de déduction pour amortissement, acquises à compter du 15 septembre 2026, qui satisfont à certaines conditions |
+| Biens exclus (notamment) | Bâtiments des catégories 1 et 3; biens des catégories 14, 14.1 et 51; certains véhicules des catégories 10 et 10.1 |
+| Biens exclus : autre traitement | Ils demeurent admissibles à l'Incitatif à l'investissement accéléré |
+| Date d'application | La même que celle retenue pour la mesure fédérale |
+| Taille d'entreprise, plafond, date de fin | Le bulletin n'en mentionne aucun |
 
-Ces précisions devraient se trouver dans les documents techniques du ministère des Finances. Nous mettrons l'article à jour quand nous aurons pu les lire.
+Ces modifications ne seront adoptées qu'après la sanction de la loi fédérale ou l'adoption du règlement fédéral correspondant. La mesure fédérale en est encore au stade des propositions législatives.
 
 ## Quelles mesures fiscales prennent fin plus tôt?
 
-Le gouvernement « devance de deux ans, soit au 31 décembre 2027, la date d'échéance » de deux mesures :
+Le gouvernement « devance de deux ans, soit au 31 décembre 2027, la date d'échéance » de deux mesures. Le bulletin 2026-9 donne les nouvelles règles :
 
-| Mesure | Nouvelle date de fin |
-|---|---|
-| Crédit d'impôt à l'investissement et à l'innovation (C3i) | 31 décembre 2027 |
-| Congé fiscal pour grands projets d'investissement | 31 décembre 2027 |
+| Mesure | Avant | Maintenant |
+|---|---|---|
+| Crédit d'impôt relatif à l'investissement et à l'innovation (C3i) | Bien acquis avant le 1er janvier 2030 | Bien acquis (ou frais engagés) avant le 1er janvier 2028 |
+| Congé fiscal pour grands projets d'investissement | Demande de certificat initial au plus tard le 31 décembre 2029 | Demande de certificat initial au plus tard le 31 décembre 2027 |
+
+Pour le congé fiscal, une société qui détiendra un certificat initial obtenu sur une demande présentée au plus tard le 31 décembre 2027 pourra en bénéficier jusqu'à la fin de sa période d'exemption.
 
 Selon le communiqué, les entreprises pourront utiliser ces deux mesures jusqu'à la fin de 2027, en plus de profiter de l'Amortissement immédiat.
 
@@ -51,7 +62,7 @@ Il « procède à la révision de l'offre de subventions aux entreprises » et e
 
 | Mesure | Ce que dit le communiqué | Date |
 |---|---|---|
-| Taxe spécifique sur les carburants | Réduction temporaire de 7,0 ¢/L, sur l'essence et le diesel | Du 21 décembre 2026 au 31 décembre 2027 |
+| Taxe spécifique sur les carburants | Réduction de 7 ¢/L : 12,2 ¢/L pour l'essence et 13,2 ¢/L pour le mazout, qui inclut le diesel (retour à 19,2 ¢ et 20,2 ¢ le 1er janvier 2028) | Du 21 décembre 2026 au 31 décembre 2027 |
 | Taux général d'imposition des sociétés | Intention de réduire graduellement le taux de 11,5 % à 9,5 % | Plan présenté au budget 2027-2028 |
 | Prime à l'entrepreneuriat québécois (en voie d'être mise en place) | Exemption d'impôt sur le gain en capital, jusqu'à 15 M$, pour l'investisseur qui vend des actions d'une société admissible (PME de secteurs comme les technologies de l'information, l'intelligence artificielle, l'aérospatiale et les biotechnologies) | Non précisée |
 | TVQ sur les biens et véhicules usagés | Travaux en cours pour élaborer les règles de l'abolition; plan de mise en œuvre annoncé | Dès janvier 2027 |
@@ -61,10 +72,12 @@ Le communiqué ne mentionne pas de changement au taux d'imposition réduit des P
 
 ## Notre analyse : ce que les PME doivent savoir
 
-**Un projet d'investissement prévu en 2027 est à revoir avec votre comptable.** Le C3i et le congé fiscal pour grands projets prennent fin au 31 décembre 2027, deux ans plus tôt que prévu. Si votre plan d'investissement s'appuyait sur le C3i, le calendrier compte maintenant davantage. Les règles de l'Amortissement immédiat (biens visés, date d'entrée en vigueur) ne sont pas encore connues : attendez-les avant de modifier vos prévisions.
+**Un projet d'investissement prévu en 2027 est à revoir avec votre comptable.** Le C3i et le congé fiscal pour grands projets prennent fin au 31 décembre 2027, deux ans plus tôt que prévu. Si votre plan d'investissement s'appuyait sur le C3i, le calendrier compte maintenant davantage. Pour le C3i, le bien devra être acquis avant le 1er janvier 2028.
+
+**Les achats faits depuis le 15 septembre 2026 comptent.** Conservez les factures et les dates d'acquisition de vos équipements, logiciels et véhicules acquis depuis cette date. Les bâtiments et certains véhicules sont exclus. Comme au fédéral, la mesure n'est pas encore adoptée : faites valider le traitement de chaque achat par votre comptable.
 
 **Les demandes de subvention en cours méritent un suivi.** L'abolition du FDE et la révision des subventions s'ajoutent à la [fin des prêts pardonnables](/fin-prets-pardonnables-entreprises-quebec/) annoncée le 9 novembre. Aucun programme n'est nommé, mais si votre projet dépend d'une aide du ministère ou d'Investissement Québec, par exemple du [programme ESSOR](/programme-essor-investissement-quebec/), vérifiez auprès de votre conseiller où en est votre dossier. Plusieurs cadres normatifs, dont celui d'ESSOR, prévoient déjà que les aides doivent être autorisées au plus tard le 31 mars 2027.
 
-**La baisse de la taxe sur les carburants ne demande aucune démarche.** Elle porte sur la taxe perçue sur l'essence et le diesel, du 21 décembre 2026 au 31 décembre 2027; le communiqué ne prévoit aucune demande de la part des entreprises.
+**La baisse de la taxe sur les carburants ne demande aucune démarche à l'entreprise qui achète du carburant.** Elle s'applique du 21 décembre 2026 au 31 décembre 2027. Le bulletin prévoit aussi des déclarations d'inventaire à Revenu Québec au début et à la fin de la période : si vous vendez du carburant, lisez ces consignes.
 
-**Ce sont des annonces.** Les mesures fiscales doivent encore être précisées par le ministère des Finances. Le communiqué ne donne pas les détails techniques : nous mettrons cet article à jour dès que les documents du ministère des Finances seront accessibles.
+**Ce sont des annonces.** Les modifications fiscales doivent encore être adoptées. La baisse du taux général d'imposition, la Prime à l'entrepreneuriat québécois et l'abolition de la TVQ sur les biens usagés ne figurent pas dans le bulletin 2026-9 : leurs règles restent à venir. Nous mettrons cet article à jour à leur publication.

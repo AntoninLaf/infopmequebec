@@ -4,8 +4,8 @@ titre_seo: "Budget fédéral 2026 : Mégadéduction à la productivité et PME"
 description: "Budget fédéral du 5 novembre 2026 : déduction immédiate des biens acquis depuis le 15 septembre 2026, acomptes provisionnels, aide tarifaire. Pour les PME."
 date: 2026-11-11
 category: fiscalite
-updated: 2026-12-10
-verified: 2026-12-10
+updated: 2026-12-11
+verified: 2026-12-11
 retenir:
   - "Le budget fédéral 2026 a été déposé le **5 novembre 2026**. Ses mesures fiscales sont des **propositions** : elles doivent encore être adoptées par une loi."
   - "La **Mégadéduction à la productivité** permet la **déduction immédiate** des biens admissibles **acquis à compter du 15 septembre 2026**, pour les entreprises de toutes tailles. Le gouvernement la présente comme **permanente**."
@@ -16,6 +16,8 @@ sources:
     url: "https://budget.canada.ca/2026/report-rapport/pdf/budget-de-2026.pdf"
   - name: "Cabinet du ministre des Finances — Le point sur la situation économique et financière du Québec (communiqué du 10 décembre 2026)"
     url: "https://www.quebec.ca/nouvelles/actualites/details/le-point-sur-la-situation-economique-et-financiere-du-quebec-1-73465"
+  - name: "Ministère des Finances du Québec — Bulletin d'information 2026-9 (10 décembre 2026)"
+    url: "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/FR/BULFR_2026-9.pdf"
 ---
 
 Le gouvernement fédéral a déposé son budget de 2026 le 5 novembre. Pour les PME, la mesure centrale est la **Mégadéduction à la productivité**, qui permet de déduire immédiatement le coût de la plupart des investissements. Le budget propose aussi d'alléger les acomptes provisionnels et ajoute des fonds pour les entreprises touchées par les droits de douane américains.
@@ -62,7 +64,7 @@ Le budget annonce aussi le transfert du Programme de financement des petites ent
 
 ## Et au Québec?
 
-Dans sa mise à jour économique du 10 décembre 2026, le gouvernement du Québec annonce l'**Amortissement immédiat**, présenté comme une « réponse à la Mégadéduction à la productivité du gouvernement fédéral » et comme une harmonisation avec celle-ci. Les biens visés et la date d'entrée en vigueur ne sont pas précisés dans le communiqué. Voir notre article sur la [mise à jour économique du Québec](/mise-a-jour-economique-quebec-2026-pme/).
+Dans sa mise à jour économique du 10 décembre 2026, le gouvernement du Québec annonce l'**Amortissement immédiat**, présenté comme une « réponse à la Mégadéduction à la productivité du gouvernement fédéral » et comme une harmonisation avec celle-ci. Selon le bulletin d'information 2026-9 du ministère des Finances (10 décembre 2026), le Québec modifiera sa législation pour permettre, lui aussi, la passation en charges immédiate de la plupart des biens amortissables acquis à compter du 15 septembre 2026, à la même date que la mesure fédérale; ces modifications ne seront adoptées qu'après la loi ou le règlement fédéral. Voir notre article sur la [mise à jour économique du Québec](/mise-a-jour-economique-quebec-2026-pme/).
 
 ## Notre analyse : ce que les PME doivent savoir
 
