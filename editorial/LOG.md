@@ -299,3 +299,9 @@
 - Publié : aucun article (rien de nouveau et vérifiable).
 - Veille : DEC et IQ par recherche : rien de nouveau (CEMR, Mikuniss, Est de Montréal déjà vus ou écartés). Salaire minimum 2027 : aucune annonce officielle trouvée. Document complet AUTFR_lepointDec2026.pdf repéré (finances.gouv.qc.ca), non lu.
 - IndexNow : workflow du 10 déc. après-midi réussi (48629591742).
+
+## 2026-12-11 (avec Antonin) — SEO au-delà des nouvelles
+- Demande d'Antonin : « pousse ton SEO, sois plus créatif que juste des nouvelles ». Règle ajoutée à CLAUDE.md (une ressource de référence par semaine) et file « Occasions SEO » dans PLAN.md.
+- Publié : /calendrier-fiscal-pme-quebec/ (page de référence) — sources : Revenu Québec (délai de transmission des relevés, mis à jour le 4 déc. 2026 : dimanche 28 févr. 2027 → lundi 1er mars 2027; fréquences de paiement des retenues; aide-mémoire travailleurs autonomes), ARC (T4, T2, paiements des sociétés), Service Canada (dates limites 2027 : 15 juin, 30 avril, acomptes 15 mars/juin/sept./déc. 2027), CNESST (guide 2025 : avant le 15 mars 2026), bulletin 2026-9. Vérification indépendante : 20 énoncés confirmés; nuances appliquées (report RQ : samedi ou dimanche seulement; conditions trimestrielles; SPCC qui a respecté la loi). Non repris faute de vérification : CO-17 (page RQ anglaise vide), date CNESST 2027, acomptes/TVQ côté RQ.
+- Publié : /sigles-programmes-aide-pme-quebec/ (lexique de 23 sigles et termes), tiré des articles déjà vérifiés et du bulletin 2026-9; formulations non sourcées retirées avant publication (définition du FDE, rôle de la CPMT).
+- Maillage : liens vers les deux pages depuis le pilier /subventions-pme-quebec/ (mis à jour le 11 déc.), l'article de la mise à jour économique et la page /calendrier/ (phrase ajoutée dans build.py).

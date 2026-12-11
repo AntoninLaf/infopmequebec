@@ -26,6 +26,21 @@ Le site francophone le plus fiable et le plus rapide pour savoir quelles aides f
 5. **Ressource citable** : « Calendrier des subventions 2027 » (page de référence, toutes les périodes de dépôt connues de l'année, mise à jour chaque mois), dès que 5 ou 6 échéances 2027 sont confirmées.
 6. Catégorie règles : hausse du salaire minimum 2027 dès l'annonce officielle (requête « salaire minimum québec 2027 » déjà vue).
 
+## Occasions SEO au-delà des nouvelles (file, ajoutée le 2026-12-11 à la demande d'Antonin)
+Une ressource de référence par semaine minimum (voir CLAUDE.md). Constat Search Console : on gagne sur les sigles et noms de programmes (positions 5 à 9), on perd sur les termes génériques (45 à 60). Les pages de référence permanentes et citables bâtissent l'autorité sans sollicitation.
+Publiées :
+- /calendrier-fiscal-pme-quebec/ (2026-12-11) : T4/RL-1 (1er mars 2027), retenues RQ, travailleurs autonomes (30 avril / 15 juin), T2, CNESST, échéances des aides. À compléter : CO-17 (page RQ en français), date CNESST 2027 (guide 2026), acomptes et TVQ côté Revenu Québec, salaire minimum 2027 dès l'annonce. Mettre à jour chaque mois; édition 2028 en décembre 2027 à la même URL.
+- /sigles-programmes-aide-pme-quebec/ (2026-12-11) : lexique de 23 sigles/termes, lien vers chaque article. Ajouter chaque nouveau programme couvert.
+File (par ordre de valeur estimée) :
+1. **Taux de cotisations de l'employeur 2027 au Québec** (RRQ, RQAP, AE, FSS, CNT, FDRCMO; maximums) : requête annuelle forte, taux publiés par Revenu Québec, Retraite Québec et le fédéral en fin d'année. Même URL chaque année.
+2. **Salaire minimum au Québec** (page permanente) : taux actuel 16,60 $ depuis le 1er mai 2026 (communiqué quebec.ca no 68123 du 22 janv. 2026, vérifié le 2026-12-11), hausse de 2027 dès l'annonce (habituellement en janvier). Requête vue dans Search Console.
+3. **Suivi de la révision des aides aux entreprises du Québec** (tracker daté : prêts pardonnables, FDE, programmes abolis ou modifiés, échéance du 31 mars 2027) : ressource citable que personne ne tient.
+4. **Aides pour démarrer une entreprise au Québec** (Soutien au travail autonome, Futurpreneur, PME MTL, fonds locaux, BDC) : forte demande permanente; seulement les programmes vérifiés.
+5. **Pilier Subventions salariales et aide à l'embauche** (Services Québec, EEC, Productivité-Compétences, aides ciblées) : requêtes visibles (subvention salariale 12-64).
+6. **Comparatif des aides à l'exportation et aux entreprises touchées par les tarifs** (PSCE, CanExport, IRRT, PAUPME) : tableau unique.
+7. **Ce qui change pour les PME au 1er janvier 2027** (taux, seuils, mesures en vigueur) : publié fin décembre, sources officielles seulement.
+8. **Amortissement immédiat / Mégadéduction : guide pratique** quand la loi fédérale est adoptée (biens, catégories, exemples officiels), sans cannibaliser l'article de la mise à jour.
+
 ## Prochains sujets
 1. ESSOR 1B/1C (2026-11-13), volet 2 (2026-11-16) et 1A (2026-11-30) publiés : volet 1 complet. Piste : page de référence ESSOR (tous les volets) quand le volet 3 sera couvert. Suivre la révision des aides (le cadre ESSOR échoit le 31 mars 2027). Piste : ESSOR volet 3 (environnement, 75 % de cumul pour énergies renouvelables/hydrogène vert) après lecture mot à mot de la section 5.
 2. Suivi de la révision des aides aux entreprises (fin des prêts pardonnables, 9 nov. 2026) : mettre à jour l'article dès que des modalités officielles sont publiées.

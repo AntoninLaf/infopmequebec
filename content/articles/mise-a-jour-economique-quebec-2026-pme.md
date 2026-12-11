@@ -81,3 +81,5 @@ Le communiqué ne mentionne pas de changement au taux d'imposition réduit des P
 **La baisse de la taxe sur les carburants ne demande aucune démarche à l'entreprise qui achète du carburant.** Elle s'applique du 21 décembre 2026 au 31 décembre 2027. Le bulletin prévoit aussi des déclarations d'inventaire à Revenu Québec au début et à la fin de la période : si vous vendez du carburant, lisez ces consignes.
 
 **Ce sont des annonces.** Les modifications fiscales doivent encore être adoptées. La baisse du taux général d'imposition, la Prime à l'entrepreneuriat québécois et l'abolition de la TVQ sur les biens usagés ne figurent pas dans le bulletin 2026-9 : leurs règles restent à venir. Nous mettrons cet article à jour à leur publication.
+
+Pour toutes les échéances fiscales de 2027 (T4 et relevés 1, solde d'impôt, CNESST), voir notre [calendrier fiscal 2027 des PME du Québec](/calendrier-fiscal-pme-quebec/).

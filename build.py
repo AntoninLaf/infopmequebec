@@ -341,7 +341,8 @@ def build():
            f"de la plus proche à la plus lointaine. Mis à jour le {fr_date(today)}.</p>"
            + (f'<table class="cal"><thead><tr><th>Date limite</th><th>Programme</th></tr></thead><tbody>{rows(future)}</tbody></table>'
               if future else "<p>Aucune date limite à venir pour le moment.</p>")
-           + (f'<h2>Dates limites passées</h2><table class="cal"><tbody>{rows(past)}</tbody></table>' if past else ""))
+           + (f'<h2>Dates limites passées</h2><table class="cal"><tbody>{rows(past)}</tbody></table>' if past else "")
+           + '<p>Pour les échéances fiscales et administratives de l\'année (T4 et relevés 1, impôt, CNESST), voir le <a href="/calendrier-fiscal-pme-quebec/">calendrier fiscal 2027 des PME du Québec</a>.</p>')
     write("/calendrier/", layout("Calendrier des dates limites — subventions PME Québec",
                                  "Toutes les prochaines dates limites des subventions et programmes d'aide pour les PME du Québec, en un seul calendrier.",
                                  "/calendrier/", cal))

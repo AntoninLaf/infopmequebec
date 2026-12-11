@@ -6,7 +6,7 @@ description: "Guide des subventions, prêts et garanties offerts aux PME du Qué
 
 Ce guide réunit les principaux programmes d'aide financière que les PME du Québec peuvent demander en ce moment, selon les articles d'InfoPME Québec. Pour chaque programme, il indique la forme d'aide, le montant maximal, à qui il s'adresse et l'échéance à surveiller. Les détails et les sources officielles se trouvent dans l'article lié.
 
-*Mis à jour le 7 décembre 2026. Les montants et les dates proviennent des articles liés, vérifiés aux sources officielles à la date indiquée dans chacun.*
+*Mis à jour le 11 décembre 2026. Les montants et les dates proviennent des articles liés, vérifiés aux sources officielles à la date indiquée dans chacun.*
 
 ## Les dates limites à ne pas manquer
 
@@ -15,7 +15,7 @@ Ce guide réunit les principaux programmes d'aide financière que les PME du Qu�
 | [Festivals et événements touristiques 2027](/festivals-evenements-touristiques-2027-aide-financiere/) | Période terminée le 2 décembre 2026; prochaine période d'un mois au printemps 2027 (dates non publiées) | Promoteurs, y compris les entreprises privées; la prochaine période vise les événements du 1er novembre 2027 au 30 avril 2028 |
 | [Emplois d'été Canada 2027](/emplois-ete-canada-2027-date-limite/) | Période terminée le 3 décembre 2026, 23 h 59 (heure du Pacifique); aucune prolongation annoncée | Entreprises privées de 50 employés à temps plein ou moins, OBNL, certains employeurs publics |
 
-Toutes les dates limites suivies par la rédaction sont dans notre [calendrier des dates limites](/calendrier/).
+Toutes les dates limites suivies par la rédaction sont dans notre [calendrier des dates limites](/calendrier/). Pour les échéances fiscales de l'année (T4 et relevés 1, impôt, CNESST), voir le [calendrier fiscal 2027 des PME](/calendrier-fiscal-pme-quebec/); pour le sens des sigles (ESSOR, PSCE, IRIA, C3i…), notre [lexique des sigles](/sigles-programmes-aide-pme-quebec/).
 
 ## Programmes à faire autoriser avant le 31 mars 2027
 
