@@ -289,3 +289,13 @@
   - Documents détaillés (quebec.ca/lepoint, PDF de finances.gouv.qc.ca) non lus : quebec.ca/lepoint refusé (ROBOTS_UNREACHABLE), PDF introuvable par recherche. À lire au prochain passage pour l'Amortissement immédiat (biens admissibles, date d'entrée en vigueur) et l'ancienne échéance du C3i.
   - Mis à jour : /budget-federal-2026-pme-megadeduction-productivite/ (section « Et au Québec? ») et /fin-prets-pardonnables-entreprises-quebec/ (section abolition du FDE); `updated`/`verified` 2026-12-10.
   - IndexNow : workflow du push de ce matin réussi (48549210480).
+
+## 2026-12-11
+- Signalements (GitHub Issues) : aucun.
+- Mises à jour :
+  - /mise-a-jour-economique-quebec-2026-pme/ — bulletin d'information 2026-9 du ministère des Finances (10 déc. 2026, cdn-contenu.quebec.ca BULFR_2026-9.pdf) lu en entier, deux lectures indépendantes concordantes. Ajouté : Amortissement immédiat = harmonisation avec la Mégadéduction (passation en charges immédiate, biens amortissables acquis à compter du 15 sept. 2026; exclus notamment cat. 1 et 3, 14, 14.1, 51, certains véhicules cat. 10/10.1; biens exclus restent admissibles à l'Incitatif à l'investissement accéléré; même date d'application que le fédéral; adoption après la loi ou le règlement fédéral; aucun plafond, taille ni date de fin mentionnés). C3i : bien acquis / frais engagés avant le 1er janv. 2028 (au lieu de 2030). Congé fiscal grands projets : demande de certificat initial au plus tard le 31 déc. 2027 (au lieu de 2029), titulaires protégés jusqu'à la fin de la période d'exemption. Taxe carburants : 12,2 ¢/L essence, 13,2 ¢/L mazout (inclut le diesel), retour à 19,2/20,2 ¢ le 1er janv. 2028. Titre conservé, description, « À retenir », sections et analyse revus; encadré « Mise à jour »; source ajoutée. `updated`/`verified` 2026-12-11.
+  - /budget-federal-2026-pme-megadeduction-productivite/ — section « Et au Québec? » complétée (bulletin 2026-9), source ajoutée; `updated`/`verified` 2026-12-11.
+  - Non repris (absents du bulletin) : baisse du taux général, Prime à l'entrepreneuriat québécois, TVQ biens usagés. Autres mesures du bulletin non reprises : fonds de travailleurs (report au 1er janv. 2028), harmonisation R-D/intérêts (sans détail).
+- Publié : aucun article (rien de nouveau et vérifiable).
+- Veille : DEC et IQ par recherche : rien de nouveau (CEMR, Mikuniss, Est de Montréal déjà vus ou écartés). Salaire minimum 2027 : aucune annonce officielle trouvée. Document complet AUTFR_lepointDec2026.pdf repéré (finances.gouv.qc.ca), non lu.
+- IndexNow : workflow du 10 déc. après-midi réussi (48629591742).

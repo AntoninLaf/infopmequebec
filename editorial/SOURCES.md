@@ -11,7 +11,7 @@ Format : source — ce qu'on y cherche — dernière vérification
 - Services Québec / Emploi-Québec — subventions salariales, formation — 2026-12-02 (guide 5.3 Subvention salariale, version 2026-03-03, sections 1-2 lues; aides ciblées immigrants/Premières Nations/handicap non lues)
 - CPMT (cpmt.gouv.qc.ca) — appels de projets Productivité-Compétences (FDRCMO) — 2026-11-19 (page « Appels de projets en cours » lisible, mise à jour 2026-10-23; guide Formation aux gestionnaires lu)
 - Revenu Québec, nouvelles — crédits d'impôt, échéances — à faire
-- Finances Québec, bulletins d'information — harmonisation fiscale — 2026-12-10 (communiqué de la mise à jour économique lu; quebec.ca/lepoint refusé, ROBOTS_UNREACHABLE; PDF non trouvé); 2026-12-02 (bulletin 2026-7 du 5 nov. : TVQ seulement; harmonisation de la Mégadéduction à venir)
+- Finances Québec, bulletins d'information — harmonisation fiscale — 2026-12-11 (bulletin 2026-9 du 10 déc. lu en entier : Amortissement immédiat, C3i, congé fiscal, carburants; document complet AUTFR_lepointDec2026.pdf repéré, non lu); 2026-12-10 (communiqué de la mise à jour économique lu; quebec.ca/lepoint refusé, ROBOTS_UNREACHABLE; PDF non trouvé); 2026-12-02 (bulletin 2026-7 du 5 nov. : TVQ seulement; harmonisation de la Mégadéduction à venir)
 - Gazette officielle du Québec (publicationsduquebec.gouv.qc.ca) — décrets de programmes — 2026-11-18 (décret 1416-2025, PSCE)
 - SEAO (seao.gouv.qc.ca) — appels d'offres publics — à faire
 
@@ -35,7 +35,7 @@ Format : source — ce qu'on y cherche — dernière vérification
 - Révision des outils d'aide aux entreprises annoncée le 9 nov. 2026 (nouveau gouvernement) : surveiller les changements à ESSOR, PACTE, FDE.
 
 ## Couverts
-- Mise à jour économique du Québec (10 déc. 2026) — article 2026-12-10 (détails techniques à lire)
+- Mise à jour économique du Québec (10 déc. 2026) — article 2026-12-10, règles du bulletin 2026-9 ajoutées le 2026-12-11
 - Commission D'Astous, consultation en ligne (questionnaire entreprises) — article 2026-12-10 (aucune date de fin publiée : surveiller)
 - Page de référence « Programme ESSOR » (/programme-essor-investissement-quebec/) — 2026-12-07 (volets 1A, 1B, 1C, 2; volet 3 à ajouter)
 - Subvention salariale de Services Québec, volet insertion en emploi — article 2026-12-02
