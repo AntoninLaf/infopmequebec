@@ -31,8 +31,8 @@ Une ressource de référence par semaine minimum (voir CLAUDE.md). Constat Searc
 Publiées :
 - /calendrier-fiscal-pme-quebec/ (2026-12-11) : T4/RL-1 (1er mars 2027), retenues RQ, travailleurs autonomes (30 avril / 15 juin), T2, CNESST, échéances des aides. À compléter : CO-17 (page RQ en français), date CNESST 2027 (guide 2026), acomptes et TVQ côté Revenu Québec, salaire minimum 2027 dès l'annonce. Mettre à jour chaque mois; édition 2028 en décembre 2027 à la même URL.
 - /sigles-programmes-aide-pme-quebec/ (2026-12-11) : lexique de 23 sigles/termes, lien vers chaque article. Ajouter chaque nouveau programme couvert.
+- /cotisations-employeur-quebec/ (2026-12-14) : taux et maximums 2027 RRQ, RQAP, AE, FSS, CNT, FDRCMO. À revoir en janvier (mesures annoncées après le 11 déc. 2026); édition 2028 en novembre-décembre 2027 à la même URL. Ajouter le salaire minimum dès l'annonce.
 File (par ordre de valeur estimée) :
-1. **Taux de cotisations de l'employeur 2027 au Québec** (RRQ, RQAP, AE, FSS, CNT, FDRCMO; maximums) : requête annuelle forte, taux publiés par Revenu Québec, Retraite Québec et le fédéral en fin d'année. Même URL chaque année.
 2. **Salaire minimum au Québec** (page permanente) : taux actuel 16,60 $ depuis le 1er mai 2026 (communiqué quebec.ca no 68123 du 22 janv. 2026, vérifié le 2026-12-11), hausse de 2027 dès l'annonce (habituellement en janvier). Requête vue dans Search Console.
 3. **Suivi de la révision des aides aux entreprises du Québec** (tracker daté : prêts pardonnables, FDE, programmes abolis ou modifiés, échéance du 31 mars 2027) : ressource citable que personne ne tient.
 4. **Aides pour démarrer une entreprise au Québec** (Soutien au travail autonome, Futurpreneur, PME MTL, fonds locaux, BDC) : forte demande permanente; seulement les programmes vérifiés.

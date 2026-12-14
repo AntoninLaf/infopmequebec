@@ -10,12 +10,14 @@ Format : source — ce qu'on y cherche — dernière vérification
 - Finances Québec, Programme d'aide financière à l'investissement (rabais d'électricité) — 2026-11-27 : fermé aux nouvelles demandes depuis le 31 déc. 2023; tarif L seulement, non couvert
 - Services Québec / Emploi-Québec — subventions salariales, formation — 2026-12-02 (guide 5.3 Subvention salariale, version 2026-03-03, sections 1-2 lues; aides ciblées immigrants/Premières Nations/handicap non lues)
 - CPMT (cpmt.gouv.qc.ca) — appels de projets Productivité-Compétences (FDRCMO) — 2026-11-19 (page « Appels de projets en cours » lisible, mise à jour 2026-10-23; guide Formation aux gestionnaires lu)
+- Revenu Québec, retenues et cotisations de l'employeur — taux et maximums annuels — 2026-12-14 (« Principaux changements pour 2027 », mise à jour 25-11-2026; pages CNT et FDRCMO lisibles; page RQAP « maximum de revenus assurables » refusée)
 - Revenu Québec, nouvelles — crédits d'impôt, échéances — à faire
 - Finances Québec, bulletins d'information — harmonisation fiscale — 2026-12-11 (bulletin 2026-9 du 10 déc. lu en entier : Amortissement immédiat, C3i, congé fiscal, carburants; document complet AUTFR_lepointDec2026.pdf repéré, non lu); 2026-12-10 (communiqué de la mise à jour économique lu; quebec.ca/lepoint refusé, ROBOTS_UNREACHABLE; PDF non trouvé); 2026-12-02 (bulletin 2026-7 du 5 nov. : TVQ seulement; harmonisation de la Mégadéduction à venir)
 - Gazette officielle du Québec (publicationsduquebec.gouv.qc.ca) — décrets de programmes — 2026-11-18 (décret 1416-2025, PSCE)
 - SEAO (seao.gouv.qc.ca) — appels d'offres publics — à faire
 
 ## Fédéral
+- ARC / EDSC, assurance-emploi et T4127 — taux annuels — 2026-12-14 (communiqué AE 2027 du 14 sept. 2026, tableau ARC et T4127 124e édition lisibles)
 - Budget fédéral 2026 (budget.canada.ca) — mesures fiscales et programmes — 2026-11-11 (PDF lu p. 1-126, 194-204, 419-454)
 - Canada.ca, Emploi et Développement social — Emplois d'été Canada, Stratégie emploi et compétences jeunesse — 2026-12-04 (guide du demandeur EEC 2027, page anglaise : période terminée le 3 déc., aucune prolongation; page française refusée)
 - Développement économique Canada pour les régions du Québec (DEC) — initiatives régionales (IA, tarifs) — 2026-12-03 (communiqué Est de Montréal du 30 nov. : +30 M$ jusqu'au 31 mars 2029, lu par extraction; page programme non relue); 2026-12-01 (IRRT relue, page modifiée 2026-11-20; Diversifier son économie et PDEQ ouverts); 2026-11-27 (PECN appel de projets lu : OBNL seulement, statut ambigu; Est de Montréal lu le 2026-11-26; Appui ciblé MRC vulnérables, IQR, IRICR, CERI le 2026-11-25; IRID 2026-11-24; IRRT 2026-11-12; IRIA 2026-11-09)
