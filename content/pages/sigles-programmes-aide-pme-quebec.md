@@ -6,7 +6,7 @@ description: "Que veulent dire ESSOR, PSCE, IRIA, IRRT, PAUPME, DÉPART, PAPDE, 
 
 Les programmes d'aide aux entreprises se cherchent souvent par leur sigle. Ce lexique donne, pour chacun, le nom complet, l'organisme responsable et ce qu'il faut en retenir en une ligne. Quand nous avons analysé le programme, le sigle renvoie à notre article, qui contient les conditions détaillées et les sources officielles.
 
-*Mis à jour le 11 décembre 2026. Les descriptions résument nos articles, vérifiés aux sources officielles à la date indiquée dans chacun.*
+*Mis à jour le 14 décembre 2026. Les descriptions résument nos articles, vérifiés aux sources officielles à la date indiquée dans chacun.*
 
 ## Programmes d'aide du Québec
 
@@ -43,7 +43,10 @@ Les programmes d'aide aux entreprises se cherchent souvent par leur sigle. Ce le
 | SPCC | Société privée sous contrôle canadien | ARC | Statut qui donne accès, sous conditions, à la déduction pour petites entreprises et à des [délais de paiement plus longs](/calendrier-fiscal-pme-quebec/) |
 | ARC | Agence du revenu du Canada | Gouvernement du Canada | Impôt fédéral, TPS/TVH et feuillets T4 |
 | T4 et RL-1 | Feuillet T4 (fédéral) et relevé 1 (Québec) | ARC et Revenu Québec | Revenus d'emploi à déclarer pour chaque employé; pour 2026, au plus tard le [1er mars 2027](/calendrier-fiscal-pme-quebec/) |
-| FDRCMO | Fonds de développement et de reconnaissance des compétences de la main-d'œuvre | Revenu Québec (cotisation) | Cotisation des employeurs visés, versée avec le sommaire 1; le fonds finance notamment Productivité-Compétences |
+| [RRQ](/cotisations-employeur-quebec/) | Régime de rentes du Québec | Retraite Québec | Cotisation de l'employé et de l'employeur sur la paie : 6,30 % chacun jusqu'à 76 700 $ en 2027, plus une deuxième cotisation supplémentaire |
+| [RQAP](/cotisations-employeur-quebec/) | Régime québécois d'assurance parentale | Gouvernement du Québec | Cotisation sur la paie; maximum de revenus assurables de 106 000 $ en 2027 |
+| [FSS](/cotisations-employeur-quebec/) | Fonds des services de santé | Revenu Québec | Cotisation de l'employeur seulement, de 1,25 % à 4,26 % selon la masse salariale totale |
+| [FDRCMO](/cotisations-employeur-quebec/) | Fonds de développement et de reconnaissance des compétences de la main-d'œuvre | Revenu Québec (cotisation) | Cotisation des employeurs visés, versée avec le sommaire 1; le fonds finance notamment Productivité-Compétences |
 | CNESST | Commission des normes, de l'équité, de la santé et de la sécurité du travail | Gouvernement du Québec | Reçoit chaque année la [déclaration des salaires](/calendrier-fiscal-pme-quebec/) des employeurs |
 
 Un sigle manque? Les autres programmes que nous suivons sont réunis dans notre guide des [subventions pour PME au Québec](/subventions-pme-quebec/) et dans le [calendrier des dates limites](/calendrier/).

@@ -32,7 +32,7 @@ La règle est la même à Ottawa et à Québec : les feuillets et relevés d'une
 - **Revenu Québec** le dit noir sur blanc : pour l'année d'imposition 2026, la date « tombe le dimanche 28 février 2027 », et les relevés « pourront être transmis au plus tard le lundi 1er mars 2027 ». Les relevés doivent aussi être remis aux personnes concernées dans le même délai.
 - **L'ARC** applique la même logique aux déclarations T4 et T4A : quand la date limite tombe un samedi, un dimanche ou un jour férié, la déclaration est considérée comme reçue à temps si l'ARC la reçoit le jour ouvrable suivant, soit le lundi 1er mars 2027.
 
-Les cotisations aux normes du travail et, s'il y a lieu, au Fonds de développement et de reconnaissance des compétences de la main-d'œuvre (FDRCMO) se versent aussi au plus tard le dernier jour de février, avec le bordereau du sommaire 1.
+Les cotisations aux normes du travail et, s'il y a lieu, au Fonds de développement et de reconnaissance des compétences de la main-d'œuvre (FDRCMO) se versent aussi au plus tard le dernier jour de février, avec le bordereau du sommaire 1. Les taux et maximums de 2027 (RRQ, RQAP, assurance-emploi, FSS, normes du travail) sont dans notre page [cotisations de l'employeur au Québec](/cotisations-employeur-quebec/).
 
 ## Retenues à la source : quand verser à Revenu Québec?
 
