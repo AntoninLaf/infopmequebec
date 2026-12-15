@@ -6,7 +6,7 @@ description: "Que veulent dire ESSOR, PSCE, IRIA, IRRT, PAUPME, DÉPART, PAPDE, 
 
 Les programmes d'aide aux entreprises se cherchent souvent par leur sigle. Ce lexique donne, pour chacun, le nom complet, l'organisme responsable et ce qu'il faut en retenir en une ligne. Quand nous avons analysé le programme, le sigle renvoie à notre article, qui contient les conditions détaillées et les sources officielles.
 
-*Mis à jour le 14 décembre 2026. Les descriptions résument nos articles, vérifiés aux sources officielles à la date indiquée dans chacun.*
+*Mis à jour le 15 décembre 2026. Les descriptions résument nos articles, vérifiés aux sources officielles à la date indiquée dans chacun.*
 
 ## Programmes d'aide du Québec
 
@@ -18,6 +18,7 @@ Les programmes d'aide aux entreprises se cherchent souvent par leur sigle. Ce le
 | [PAUPME](/paupme-tarifs-douaniers-pret-150000-admissibilite/) | Programme d'aide d'urgence aux petites et moyennes entreprises – Tarifs douaniers | Gouvernement du Québec, par les MRC | Prêt d'au plus 150 000 $ pour les PME exportatrices touchées par les tarifs américains |
 | [PAPDE](/papde-subvention-projets-collectifs-developpement-economique/) | Programme d'appui aux projets de développement économique | Ministère de l'Économie | Subventions jusqu'à 1 M$ par année pour des projets collectifs, surtout menés par des organismes; en vigueur jusqu'au 31 mars 2029 |
 | [FDE](/mise-a-jour-economique-quebec-2026-pme/) | Fonds de développement économique | Gouvernement du Québec | Abolition par étapes annoncée le 10 décembre 2026, en commençant par le resserrement de ses interventions discrétionnaires |
+| [PDTS](/programme-developpement-territorial-sectoriel-mapaq-subvention/) | Programme de développement territorial et sectoriel | Ministère de l'Agriculture, des Pêcheries et de l'Alimentation (MAPAQ) | Projets bioalimentaires; jusqu'à 50 000 $ par projet pour une entreprise privée au sous-volet 2.2; appel ouvert jusqu'au 11 janvier 2027 |
 | CPMT | Commission des partenaires du marché du travail | Gouvernement du Québec | Publie les appels de projets de [Productivité-Compétences](/productivite-competences-formation-gestionnaires-pme/), dont la formation des gestionnaires de PME |
 | IQ | Investissement Québec | Gouvernement du Québec | Administre notamment ESSOR, DÉPART et le PSCE |
 | MRC | Municipalité régionale de comté | Instance régionale | Porte d'entrée de certaines aides, dont le PAUPME; DÉPART et l'appui ciblé de DEC visent des MRC précises |

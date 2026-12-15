@@ -3,7 +3,7 @@
 Format : source — ce qu'on y cherche — dernière vérification
 
 ## Québec
-- Québec.ca, nouvelles (https://www.quebec.ca/nouvelles) — communiqués des ministères (Économie, Emploi, Tourisme, Finances) — 2026-12-10 (consultation D'Astous ouverte : page « Consultations publiques sur l'efficacité de l'État » lisible, communiqué CNW du 9 déc.); 2026-12-09 (page de la commission D'Astous relue; consultation.quebec.ca refusée, PROVENANCE_REQUIRED; avis 73372); 2026-12-07 (invitation mise à jour économique du 10 déc.; avis D'Astous 73286; page de la commission du Secrétariat, mise à jour le 2 déc.); 2026-12-04 (AluQuébec, avis D'Astous 73241; par recherche); 2026-11-25 (par recherche; page de liste non lisible). Les communiqués sont aussi diffusés sur newswire.ca (CNW), source acceptable quand l'émetteur est un cabinet ou un ministère
+- Québec.ca, nouvelles (https://www.quebec.ca/nouvelles) — communiqués des ministères (Économie, Emploi, Tourisme, Finances) — 2026-12-15 (page de liste lisible, dix derniers titres seulement); 2026-12-10 (consultation D'Astous ouverte : page « Consultations publiques sur l'efficacité de l'État » lisible, communiqué CNW du 9 déc.); 2026-12-09 (page de la commission D'Astous relue; consultation.quebec.ca refusée, PROVENANCE_REQUIRED; avis 73372); 2026-12-07 (invitation mise à jour économique du 10 déc.; avis D'Astous 73286; page de la commission du Secrétariat, mise à jour le 2 déc.); 2026-12-04 (AluQuébec, avis D'Astous 73241; par recherche); 2026-11-25 (par recherche; page de liste non lisible). Les communiqués sont aussi diffusés sur newswire.ca (CNW), source acceptable quand l'émetteur est un cabinet ou un ministère
 - Investissement Québec, produits financiers (https://www.investquebec.com) — ESSOR, PSCE et autres programmes, guides de présentation — 2026-12-08 (guide PSCE volet 2 de septembre 2026 lisible : dates 2027 « À venir »; grandv.ca et fiche technique grand V refusés, PROVENANCE_REQUIRED); 2026-12-07 (page PSCE volet 2 refusée, PROVENANCE_REQUIRED); 2026-12-04 (guide PIEC, juin 2026 : période terminée le 26 août 2026); 2026-11-30 (guide ESSOR 1A); 2026-11-18 (pages PSCE, volets 1 et 2, lisibles après recherche web; guides ESSOR 1B et 1C le 2026-11-13)
 - Ministère de l'Économie, de l'Innovation et de l'Énergie, cadres normatifs (cdn-contenu.quebec.ca) — nouveaux cadres normatifs — 2026-11-30 (CN ESSOR v2.0, volet 1A, lisible); 2026-11-20 (CN PAPDE 2026-2029; CN PSCE 2025-2028 le 2026-11-18; CN ESSOR 2025-2027 v2.0 le 2026-11-16)
 - Québec.ca, appels de projets en recherche et innovation (liste-partielle-aide-financiere/appels-projets-innovation) — 2026-11-23 (4 appels, tous terminés ou dates passées)
@@ -15,6 +15,10 @@ Format : source — ce qu'on y cherche — dernière vérification
 - Finances Québec, bulletins d'information — harmonisation fiscale — 2026-12-11 (bulletin 2026-9 du 10 déc. lu en entier : Amortissement immédiat, C3i, congé fiscal, carburants; document complet AUTFR_lepointDec2026.pdf repéré, non lu); 2026-12-10 (communiqué de la mise à jour économique lu; quebec.ca/lepoint refusé, ROBOTS_UNREACHABLE; PDF non trouvé); 2026-12-02 (bulletin 2026-7 du 5 nov. : TVQ seulement; harmonisation de la Mégadéduction à venir)
 - Gazette officielle du Québec (publicationsduquebec.gouv.qc.ca) — décrets de programmes — 2026-11-18 (décret 1416-2025, PSCE)
 - SEAO (seao.gouv.qc.ca) — appels d'offres publics — à faire
+
+- MAPAQ, programmes d'aide (quebec.ca, agriculture / aide financière) — appels de projets bioalimentaires — 2026-12-15 (PDTS : page, programme, formulaire et instructions 2.2 lus; appel 2.2 ouvert jusqu'au 11 janv. 2027). À parcourir régulièrement : filon peu couvert
+- CNESST — salaire minimum, normes — 2026-12-15 (pages « Salaire » et « Salaire minimum » lisibles; sous-pages uniforme, présence, repas refusées, PROVENANCE_REQUIRED)
+- Regroupements sectoriels de recherche (CRITM, PRIMA…) — appels de projets — 2026-12-15 (guide CRITM : 35e appel, 19 février 2027)
 
 ## Fédéral
 - ARC / EDSC, assurance-emploi et T4127 — taux annuels — 2026-12-14 (communiqué AE 2027 du 14 sept. 2026, tableau ARC et T4127 124e édition lisibles)
@@ -37,6 +41,8 @@ Format : source — ce qu'on y cherche — dernière vérification
 - Révision des outils d'aide aux entreprises annoncée le 9 nov. 2026 (nouveau gouvernement) : surveiller les changements à ESSOR, PACTE, FDE.
 
 ## Couverts
+- PDTS du MAPAQ, sous-volet 2.2 (bioalimentaire, 5 régions) — article 2026-12-15 (date limite 11 janvier 2027)
+- Page de référence « Salaire minimum au Québec » (/salaire-minimum-quebec/) — 2026-12-15
 - Mise à jour économique du Québec (10 déc. 2026) — article 2026-12-10, règles du bulletin 2026-9 ajoutées le 2026-12-11
 - Commission D'Astous, consultation en ligne (questionnaire entreprises) — article 2026-12-10 (aucune date de fin publiée : surveiller)
 - Page de référence « Programme ESSOR » (/programme-essor-investissement-quebec/) — 2026-12-07 (volets 1A, 1B, 1C, 2; volet 3 à ajouter)

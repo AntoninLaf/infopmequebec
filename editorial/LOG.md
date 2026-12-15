@@ -314,3 +314,12 @@
   - Maillage : lexique des sigles (lignes RRQ, RQAP, FSS ajoutées; FDRCMO lié; mis à jour le 14 déc.), calendrier fiscal (section T4/RL-1) et pilier /subventions-pme-quebec/.
 - Veille : salaire minimum 2027 : aucune annonce officielle trouvée (seulement des sites tiers). Recherche DEC/IQ/Québec.ca : rien de nouveau depuis le 11 déc. (Est de Montréal, mise à jour économique déjà couverts).
 - IndexNow : workflow du 11 déc. réussi (48855416170); celui de ce push (49289700655) en cours au moment du journal.
+
+## 2026-12-15
+- Signalements (GitHub Issues) : aucun.
+- Mises à jour : aucun article à corriger. Pages complétées : pilier /subventions-pme-quebec/, calendrier fiscal, lexique (ligne PDTS) et cotisations de l'employeur (liens vers les deux nouveautés).
+- Publié : /programme-developpement-territorial-sectoriel-mapaq-subvention/ (subventions, `deadline` 2027-01-11) — Programme de développement territorial et sectoriel du MAPAQ, sous-volet 2.2. Sources : page Québec.ca (mise à jour le 9 nov. 2026), texte intégral du programme, formulaire (nov. 2026), instructions coût et structure (3 nov. 2026).
+  - Vérification : programme lu mot à mot par une 2e lecture indépendante (taux, cumul 60 %, contribution 40 % dont 20 % en argent, dépenses, versements, critères, fin du programme le 31 mars 2027); appel, régions, montants et dépôt reconfirmés sur la page. Heure limite non publiée : dit dans l'article. Écart entre documents : francisation, 50 employés (programme) et 25 (section du formulaire), les deux mentionnés; salaire admissible, mais en nature seulement (instructions).
+- Publié (ressource de référence) : /salaire-minimum-quebec/ — communiqués quebec.ca nos 68123, 70097, 65884, 60745, 53409 et deux pages de la CNESST. Vérification indépendante : tableau 2018-2026, taux et cinq exceptions confirmés. Seuls calculs : 664 $/semaine, 34 528 $/an, 1 040 $ par tranche de 0,50 $. Aucun taux 2027 officiel trouvé.
+- Veille : DEC et Québec.ca, rien de nouveau depuis le 11 déc. Appel Primo-adoptants (MEIE, page mise à jour le 24 nov.) : dernière date de tombée le 4 nov. 2026, passée. Commission D'Astous : aucune date de fin trouvée (plateforme de consultation refusée, PROVENANCE_REQUIRED). CRITM, 35e appel (19 février 2027) : noté au PLAN pour le prochain passage.
+- IndexNow : workflow du 14 déc. réussi (49289700655). Celui de ce push à vérifier au prochain passage.

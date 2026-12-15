@@ -108,7 +108,7 @@ La cotisation à la Commission des normes, de l'équité, de la santé et de la 
 
 **Le seuil de 2 millions de dollars du FDRCMO se suit d'une année à l'autre.** Une PME en croissance qui franchit ce seuil doit documenter ses dépenses de formation admissibles, sinon elle verse la différence au Fonds.
 
-Pour le sens des sigles (RRQ, RQAP, FDRCMO, CPMT…), voir notre [lexique des sigles](/sigles-programmes-aide-pme-quebec/).
+Pour le taux horaire minimum à respecter, voir notre page [salaire minimum au Québec](/salaire-minimum-quebec/). Pour le sens des sigles (RRQ, RQAP, FDRCMO, CPMT…), voir notre [lexique des sigles](/sigles-programmes-aide-pme-quebec/).
 
 ## Sources
 
