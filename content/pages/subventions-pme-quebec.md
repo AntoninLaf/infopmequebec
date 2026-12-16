@@ -6,12 +6,13 @@ description: "Guide des subventions, prêts et garanties offerts aux PME du Qué
 
 Ce guide réunit les principaux programmes d'aide financière que les PME du Québec peuvent demander en ce moment, selon les articles d'InfoPME Québec. Pour chaque programme, il indique la forme d'aide, le montant maximal, à qui il s'adresse et l'échéance à surveiller. Les détails et les sources officielles se trouvent dans l'article lié.
 
-*Mis à jour le 15 décembre 2026. Les montants et les dates proviennent des articles liés, vérifiés aux sources officielles à la date indiquée dans chacun.*
+*Mis à jour le 16 décembre 2026. Les montants et les dates proviennent des articles liés, vérifiés aux sources officielles à la date indiquée dans chacun.*
 
 ## Les dates limites à ne pas manquer
 
 | Programme | Date limite | Pour qui |
 |---|---|---|
+| [Programme services-conseils (MAPAQ), volet 1](/programme-services-conseils-mapaq-agriconseils-subvention/) | 1er janvier 2027 pour les contrats, selon le texte du programme (la page Québec.ca indique le 15 janvier) | Exploitations agricoles et transformateurs alimentaires artisanaux de dix employés ou moins |
 | [Programme de développement territorial et sectoriel (MAPAQ), sous-volet 2.2](/programme-developpement-territorial-sectoriel-mapaq-subvention/) | 11 janvier 2027 | Entreprises, coopératives, organismes et municipalités de la Capitale-Nationale, de la Chaudière-Appalaches, de la Côte-Nord, de la Montérégie et de l'Estrie, pour un projet bioalimentaire prioritaire du territoire |
 | [Festivals et événements touristiques 2027](/festivals-evenements-touristiques-2027-aide-financiere/) | Période terminée le 2 décembre 2026; prochaine période d'un mois au printemps 2027 (dates non publiées) | Promoteurs, y compris les entreprises privées; la prochaine période vise les événements du 1er novembre 2027 au 30 avril 2028 |
 | [Emplois d'été Canada 2027](/emplois-ete-canada-2027-date-limite/) | Période terminée le 3 décembre 2026, 23 h 59 (heure du Pacifique); aucune prolongation annoncée | Entreprises privées de 50 employés à temps plein ou moins, OBNL, certains employeurs publics |
@@ -49,6 +50,7 @@ Pour comparer les volets d'ESSOR entre eux (règles communes, cumul, délais, d�
 
 | Programme | Forme d'aide | Montant | Pour qui | Prochaine période |
 |---|---|---|---|---|
+| [Services-conseils (MAPAQ), volet 1](/programme-services-conseils-mapaq-agriconseils-subvention/) | Subvention, 50 % ou 75 % des dépenses admissibles selon le domaine | Au plus 30 000 $ par entreprise pour la durée du programme (40 000 $ pour la relève agricole et les entreprises biologiques) | Exploitations agricoles et transformateurs alimentaires artisanaux | Contrats au plus tard le 1er janvier de chaque année; programme en vigueur jusqu'au 31 mars 2028 |
 | [Développement territorial et sectoriel (MAPAQ), sous-volet 2.2](/programme-developpement-territorial-sectoriel-mapaq-subvention/) | Subvention, jusqu'à 50 % des dépenses admissibles pour une entreprise privée (80 % pour les autres demandeurs) | 5 000 $ à 50 000 $ par projet pour une entreprise privée (250 000 $ pour les autres) | Projets bioalimentaires prioritaires dans cinq régions | Ouverte jusqu'au 11 janvier 2027 |
 | [PSCE, volet 2 (exportation)](/psce-subvention-exportation-pme-quebec-60000/) | Subvention, 50 % des dépenses admissibles pour un premier projet (puis 40 % et 25 %) | 25 000 $ à 60 000 $ par projet, par année | Entreprises de plus de 1 M$ et d'au plus 50 M$ de chiffre d'affaires | Printemps 2027 (Canada et Europe), dates à confirmer |
 

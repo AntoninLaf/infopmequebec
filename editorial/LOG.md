@@ -323,3 +323,13 @@
 - Publié (ressource de référence) : /salaire-minimum-quebec/ — communiqués quebec.ca nos 68123, 70097, 65884, 60745, 53409 et deux pages de la CNESST. Vérification indépendante : tableau 2018-2026, taux et cinq exceptions confirmés. Seuls calculs : 664 $/semaine, 34 528 $/an, 1 040 $ par tranche de 0,50 $. Aucun taux 2027 officiel trouvé.
 - Veille : DEC et Québec.ca, rien de nouveau depuis le 11 déc. Appel Primo-adoptants (MEIE, page mise à jour le 24 nov.) : dernière date de tombée le 4 nov. 2026, passée. Commission D'Astous : aucune date de fin trouvée (plateforme de consultation refusée, PROVENANCE_REQUIRED). CRITM, 35e appel (19 février 2027) : noté au PLAN pour le prochain passage.
 - IndexNow : workflow du 14 déc. réussi (49289700655). Celui de ce push à vérifier au prochain passage.
+
+## 2026-12-16
+- Signalements (GitHub Issues) : aucun.
+- Mises à jour : pilier /subventions-pme-quebec/, calendrier fiscal et lexique (ligne PSC); lien ajouté dans l'article PDTS. Aucun changement repéré par recherche aux programmes couverts.
+- Publié : /programme-services-conseils-mapaq-agriconseils-subvention/ (subventions, `deadline` 2027-01-01) — sources : page Québec.ca (mise à jour le 15 déc. 2026), texte intégral du programme, guide administratif Agriconseils (avril 2026), offres d'aide 2026-2027 de la Montérégie et de l'Estrie.
+  - Vérification : relecture indépendante, 17 énoncés, 16 confirmés; le 17e (plafond du plan d'affaires « par produit » ou « par année », libellés divergents) n'est pas dans l'article.
+  - Écart officiel sur la date : texte du programme (sélection) et guide = 1er janvier pour les contrats; guide = 15 janvier pour les factures; page Québec.ca et section « procédure » du texte = 15 janvier. Date prudente retenue, écart expliqué dans l'article.
+- Écarté : PRIMA R33 (clos le 7 déc. 2026); CRITM 35e appel (guide refusé aujourd'hui); pêche commerciale 2026-2027 (PDF lu à moitié seulement).
+- Veille par recherche : DEC, IQ, CanExport, commission D'Astous (aucune date de fin trouvée), salaire minimum 2027 (aucune annonce officielle trouvée). Non accessibles aujourd'hui : liste des nouvelles de Québec.ca et page salaire minimum de la CNESST (PROVENANCE_REQUIRED); la veille des communiqués du 15-16 déc. est donc partielle, à reprendre demain.
+- IndexNow : workflow du 15 déc. réussi (12 h 58 UTC). Celui de ce push à vérifier au prochain passage.

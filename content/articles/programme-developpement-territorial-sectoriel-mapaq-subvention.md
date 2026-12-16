@@ -97,4 +97,6 @@ Le ministère recommande Adobe Reader pour remplir les formulaires : Chrome et E
 
 **N'engagez rien avant l'envoi du dossier complet.** Les dépenses antérieures ne sont pas admissibles. Les soumissions doivent pourtant être jointes : demandez-les avant le congé des Fêtes, car il reste peu de jours ouvrables ensuite.
 
+**Besoin d'aide pour monter le projet?** Le [Programme services-conseils](/programme-services-conseils-mapaq-agriconseils-subvention/) du MAPAQ paie une partie des honoraires d'un conseiller pour les entreprises agricoles et les transformateurs artisanaux.
+
 Votre projet collectif n'est pas bioalimentaire, ou votre région n'est pas visée? Voyez le [PAPDE](/papde-subvention-projets-collectifs-developpement-economique/) ou notre guide des [subventions pour PME au Québec](/subventions-pme-quebec/).
