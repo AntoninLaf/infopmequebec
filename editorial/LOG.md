@@ -333,3 +333,14 @@
 - Écarté : PRIMA R33 (clos le 7 déc. 2026); CRITM 35e appel (guide refusé aujourd'hui); pêche commerciale 2026-2027 (PDF lu à moitié seulement).
 - Veille par recherche : DEC, IQ, CanExport, commission D'Astous (aucune date de fin trouvée), salaire minimum 2027 (aucune annonce officielle trouvée). Non accessibles aujourd'hui : liste des nouvelles de Québec.ca et page salaire minimum de la CNESST (PROVENANCE_REQUIRED); la veille des communiqués du 15-16 déc. est donc partielle, à reprendre demain.
 - IndexNow : workflow du 15 déc. réussi (12 h 58 UTC). Celui de ce push à vérifier au prochain passage.
+
+## 2026-12-17
+- Signalements (GitHub Issues) : aucun.
+- Mises à jour : pilier /subventions-pme-quebec/, /aides-dec-pme-quebec/ et calendrier fiscal (nouveaux articles); lien ajouté à la fin de l'article PDTS (sans changement de `updated`). Aucun changement repéré par recherche aux programmes couverts.
+- Publié : /fonds-regional-innovation-transformation-alimentaire-pme-quebec/ (subventions, sans `deadline`) — sources : communiqué d'ISDE du 14 déc. 2026, communiqués de PrairiesCan et de l'APECA du même jour, page PTA du MAPAQ (mise à jour le 15 déc. 2026).
+  - Limite dite clairement dans l'article : aucune modalité propre au Québec confirmée. Page du fonds (ised-isde) et liste des programmes de DEC refusées (PROVENANCE_REQUIRED); aucune page de DEC trouvée par recherche. Ne pas en conclure que DEC n'a rien publié.
+- Publié : /reglement-violence-caractere-sexuel-travail-obligations-employeurs-quebec/ (regles) — sources : Gazette officielle du 27 mai 2026 (décret 741-2026, texte final) et page de la CNESST. Sanctions non traitées (absentes du règlement, LSST non lue).
+  - Vérification des deux articles : relecture indépendante contre les sources. Corrigé avant publication : 350 M$ rattachés au Fonds de réponse stratégique dans son ensemble (pas à la deuxième ronde), 10 M$ « dans des cas exceptionnels » aux Prairies, « identifiés et, le cas échéant, analysés ».
+- Écartés : appel « innovation au bénéfice de la nature » (terminé); fonds alimentaire de CanNor (territoires, pas le Québec); CRITM 35e appel (guide encore refusé).
+- Veille par recherche : salaire minimum 2027, CanExport PME, date de fin de la commission D'Astous : aucune annonce officielle trouvée. Liste des nouvelles de Québec.ca refusée (PROVENANCE_REQUIRED), pour un deuxième jour : veille des communiqués partielle.
+- IndexNow : workflow du 16 déc. réussi (13 h 03 UTC). Celui de ce push à vérifier au prochain passage.

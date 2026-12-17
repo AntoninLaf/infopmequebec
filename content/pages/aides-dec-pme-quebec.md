@@ -6,7 +6,7 @@ description: "Guide des programmes de Développement économique Canada (DEC) ou
 
 Développement économique Canada pour les régions du Québec (**DEC**) est l'agence fédérale de développement régional au Québec. Ce guide réunit les programmes de DEC qui acceptent en ce moment les demandes des PME et que la rédaction a analysés. Pour chacun, il indique la forme d'aide, le taux maximal, les conditions clés et l'échéance connue. Les détails et les sources officielles se trouvent dans l'article lié.
 
-*Mis à jour le 3 décembre 2026. Les taux, montants et dates proviennent des articles liés, vérifiés aux pages officielles de DEC à la date indiquée dans chacun.*
+*Mis à jour le 17 décembre 2026. Les taux, montants et dates proviennent des articles liés, vérifiés aux pages officielles de DEC à la date indiquée dans chacun.*
 
 ## Les programmes de DEC ouverts aux PME
 
@@ -46,6 +46,7 @@ Aucune de ces cinq pages officielles ne fixe de montant maximal par projet, sauf
 
 ## Programmes de DEC fermés ou non couverts
 
+- **[Fonds régional d'innovation pour la transformation alimentaire](/fonds-regional-innovation-transformation-alimentaire-pme-quebec/)** : lancé par Ottawa le 14 décembre 2026 (150 M$ sur trois ans, par les agences de développement régional). Les conditions de DEC pour le Québec restent à confirmer; nous l'ajouterons au tableau quand elles le seront.
 - **IRICR (construction résidentielle)** : n'accepte plus les demandes (vérifié le 25 novembre 2026).
 - **Appel de projets en innovation sociale pour l'Est de Montréal** : terminé, la date limite était le 29 novembre 2024.
 - **Appui à l'innovation quantique régionale** : la page de DEC indique qu'il accepte les demandes, mais elle ne publie ni taux ni montant. Nous le couvrirons quand DEC publiera des modalités chiffrées.

@@ -6,7 +6,7 @@ description: "Les dates limites fiscales de 2027 pour les PME du Québec : T4 et
 
 Ce calendrier réunit les principales échéances fiscales et administratives de 2027 pour une PME du Québec et son propriétaire : feuillets T4 et relevés 1, retenues à la source, impôt des travailleurs autonomes et des sociétés, déclaration des salaires à la CNESST. Il ajoute les échéances des mesures et des programmes d'aide que nous suivons. Chaque date vient d'une page officielle de l'Agence du revenu du Canada (ARC), de Revenu Québec ou de la CNESST, citée en bas de page.
 
-*Mis à jour le 16 décembre 2026. Ce calendrier ne remplace pas l'avis de votre comptable : vos propres dates dépendent de votre fin d'exercice, de votre fréquence de paiement et de votre situation.*
+*Mis à jour le 17 décembre 2026. Ce calendrier ne remplace pas l'avis de votre comptable : vos propres dates dépendent de votre fin d'exercice, de votre fréquence de paiement et de votre situation.*
 
 ## Les dates clés de 2027 en un coup d'œil
 
@@ -79,6 +79,7 @@ Tout employeur ayant un établissement au Québec et au moins un travailleur doi
 | 31 mars 2027 | ESSOR et DÉPART (Investissement Québec) | Date limite d'autorisation des aides selon leurs cadres normatifs ([guide ESSOR](/programme-essor-investissement-quebec/), [DÉPART](/programme-depart-subvention-pme-regions-125000/)) |
 | Printemps 2027 (dates à venir) | PSCE volet 2 | Prochaine période de dépôt ([PSCE](/psce-subvention-exportation-pme-quebec-60000/)) |
 | Printemps 2027 (dates à venir) | Festivals et événements touristiques | Prochaine période de dépôt ([article](/festivals-evenements-touristiques-2027-aide-financiere/)) |
+| 27 mai 2027 | Règlement sur la violence à caractère sexuel au travail | Information écrite, procédure de plainte et personne désignée exigées de tout employeur; formation obligatoire le 27 mai 2028 ([article](/reglement-violence-caractere-sexuel-travail-obligations-employeurs-quebec/)) |
 | 31 décembre 2027 | Congé fiscal pour grands projets d'investissement | Dernier jour pour demander le certificat initial |
 | Avant le 1er janvier 2028 | Crédit d'impôt relatif à l'investissement et à l'innovation (C3i) | Le bien doit être acquis avant cette date |
 

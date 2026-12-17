@@ -20,6 +20,8 @@ Format : source — ce qu'on y cherche — dernière vérification
 - CNESST — salaire minimum, normes — 2026-12-15 (pages « Salaire » et « Salaire minimum » lisibles; sous-pages uniforme, présence, repas refusées, PROVENANCE_REQUIRED)
 - Regroupements sectoriels de recherche (CRITM, PRIMA…) — appels de projets — 2026-12-16 (guide CRITM refusé, PROVENANCE_REQUIRED; synthèse des programmes du CRITM lisible mais sans date; PRIMA R33 : clos depuis le 7 déc. 2026, prochaine ronde non vérifiée); 2026-12-15 (guide CRITM : 35e appel, 19 février 2027)
 
+- Relations internationales, appels à projets (quebec.ca/gouvernement/relations-internationales/appels-projets-international) — 2026-12-17 (page mise à jour le 15 déc.; innovation au bénéfice de la nature : terminé; organisations autochtones nordiques : 15 février 2027, max. 9 000 $; Québec-pays de Galles : projets finis au 31 mars 2027, peu de chances après décembre; autres pays non lus)
+
 ## Fédéral
 - ARC / EDSC, assurance-emploi et T4127 — taux annuels — 2026-12-14 (communiqué AE 2027 du 14 sept. 2026, tableau ARC et T4127 124e édition lisibles)
 - Budget fédéral 2026 (budget.canada.ca) — mesures fiscales et programmes — 2026-11-11 (PDF lu p. 1-126, 194-204, 419-454)
@@ -27,6 +29,8 @@ Format : source — ce qu'on y cherche — dernière vérification
 - Développement économique Canada pour les régions du Québec (DEC) — initiatives régionales (IA, tarifs) — 2026-12-03 (communiqué Est de Montréal du 30 nov. : +30 M$ jusqu'au 31 mars 2029, lu par extraction; page programme non relue); 2026-12-01 (IRRT relue, page modifiée 2026-11-20; Diversifier son économie et PDEQ ouverts); 2026-11-27 (PECN appel de projets lu : OBNL seulement, statut ambigu; Est de Montréal lu le 2026-11-26; Appui ciblé MRC vulnérables, IQR, IRICR, CERI le 2026-11-25; IRID 2026-11-24; IRRT 2026-11-12; IRIA 2026-11-09)
 - CanExport PME (deleguescommerciaux.gc.ca) — périodes de réception — 2026-12-09 (toujours fermé, réouverture non annoncée); 2026-12-01
 - BDC, Exportation et développement Canada — programmes PME — à faire
+
+- ISDE et agences régionales, communiqués canada.ca — 2026-12-17 (communiqués du 14 déc. sur la transformation alimentaire lisibles; page du fonds sur ised-isde et liste des programmes de DEC refusées, PROVENANCE_REQUIRED)
 
 ## Municipal et régional
 - PME MTL — programmes montréalais — à faire
@@ -41,6 +45,9 @@ Format : source — ce qu'on y cherche — dernière vérification
 - Révision des outils d'aide aux entreprises annoncée le 9 nov. 2026 (nouveau gouvernement) : surveiller les changements à ESSOR, PACTE, FDE.
 
 ## Couverts
+- Fonds régional d'innovation pour la transformation alimentaire (fédéral, 150 M$) — article 2026-12-17 (modalités de DEC à confirmer : pages DEC et ISDE refusées ce jour)
+- Règlement sur la violence à caractère sexuel au travail (décret 741-2026) — article 2026-12-17 (27 mai 2027 et 27 mai 2028; outils CNESST à venir)
+- Programme transformation alimentaire (MAPAQ) — vérifié 2026-12-17 : fermé (volets 1-3 le 10 août 2026, volet 4 le 14 août 2026), enveloppe épuisée
 - Programme services-conseils du MAPAQ, volet 1 (Agriconseils) — article 2026-12-16 (contrats : 1er janvier 2027; programme jusqu'au 31 mars 2028)
 - PDTS du MAPAQ, sous-volet 2.2 (bioalimentaire, 5 régions) — article 2026-12-15 (date limite 11 janvier 2027)
 - Page de référence « Salaire minimum au Québec » (/salaire-minimum-quebec/) — 2026-12-15
