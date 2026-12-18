@@ -66,7 +66,7 @@ Information auprès d'Investissement Québec : soutien.aidefinanciere@invest-que
 
 **Le temps presse.** Avec une autorisation exigée au plus tard le 31 mars 2027 et des délais d'analyse à prévoir, un dossier déposé tard dans l'hiver risque de ne pas être traité sous les règles actuelles. Une PME qui a un projet prêt a intérêt à déposer tôt.
 
-**Le programme pourrait changer.** Le 9 novembre 2026, le gouvernement a annoncé la [fin des prêts pardonnables](/fin-prets-pardonnables-entreprises-quebec/) et une révision de l'ensemble de ses outils d'aide aux entreprises. Le cadre normatif du volet 2 mentionne encore le prêt pardonnable parmi les formes d'aide, mais il ne faut plus compter sur une portion de prêt effacée. Rien n'indique pour l'instant de changement aux volets d'ESSOR; confirmez l'état du programme auprès d'Investissement Québec avant de signer un mandat ou une commande.
+**Le programme pourrait changer.** Le 9 novembre 2026, le gouvernement a annoncé la [fin des prêts pardonnables](/fin-prets-pardonnables-entreprises-quebec/) et une révision de l'ensemble de ses outils d'aide aux entreprises ([notre suivi](/revision-aides-entreprises-quebec/)). Le cadre normatif du volet 2 mentionne encore le prêt pardonnable parmi les formes d'aide, mais il ne faut plus compter sur une portion de prêt effacée. Rien n'indique pour l'instant de changement aux volets d'ESSOR; confirmez l'état du programme auprès d'Investissement Québec avant de signer un mandat ou une commande.
 
 **Ce qu'on ne sait pas encore.** Nous n'avons trouvé aucune information officielle sur ce qui succédera au cadre normatif d'ESSOR après le 31 mars 2027. Ce guide sera mis à jour dès qu'un nouveau cadre normatif ou une annonce officielle sera publié.
 

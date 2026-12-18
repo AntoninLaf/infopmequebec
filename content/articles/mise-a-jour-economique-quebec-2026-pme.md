@@ -3,9 +3,9 @@ title: "Mise à jour économique du Québec (10 décembre 2026) : Amortissement 
 titre_seo: "Mise à jour économique Québec 2026 : ce qui change pour les PME"
 description: "Mise à jour du 10 décembre 2026 : Amortissement immédiat des biens acquis depuis le 15 septembre 2026, fin du C3i en 2027, abolition du FDE. Pour les PME."
 date: 2026-12-10
-updated: 2026-12-11
+updated: 2026-12-18
 category: fiscalite
-verified: 2026-12-11
+verified: 2026-12-18
 retenir:
   - "L'**Amortissement immédiat** harmonise l'impôt du Québec avec la **Mégadéduction à la productivité** fédérale : passation en charges immédiate de la plupart des biens amortissables **acquis à compter du 15 septembre 2026** (4,4 G$ sur cinq ans selon le gouvernement)."
   - "**C3i** : le bien doit être acquis **avant le 1er janvier 2028** (au lieu du 1er janvier 2030). **Congé fiscal pour grands projets** : demande de certificat initial au plus tard le **31 décembre 2027** (au lieu de 2029)."
@@ -17,11 +17,15 @@ sources:
     url: "https://www.quebec.ca/nouvelles/actualites/details/le-point-sur-la-situation-economique-et-financiere-du-quebec-1-73465"
   - name: "Ministère des Finances du Québec — Bulletin d'information 2026-9 : mesures fiscales annoncées dans Le point sur la situation économique et financière du Québec (10 décembre 2026)"
     url: "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/FR/BULFR_2026-9.pdf"
+  - name: "Ministère des Finances du Québec — Le point sur la situation économique et financière du Québec, document complet (décembre 2026)"
+    url: "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_lepointDec2026.pdf"
 ---
 
 Le ministre des Finances, Nicolas Marceau, a présenté le 10 décembre 2026 « Le point sur la situation économique et financière du Québec ». Pour les PME, quatre annonces comptent : une version québécoise de la déduction immédiate des investissements, la fin anticipée de deux mesures fiscales, l'abolition du Fonds de développement économique (FDE) et une baisse temporaire de la taxe sur les carburants. Le ministère des Finances a précisé les règles fiscales le même jour dans son bulletin d'information 2026-9.
 
 > **Mise à jour (11 décembre 2026)** : ajout des règles du bulletin 2026-9 (biens visés par l'Amortissement immédiat, date du 15 septembre 2026, nouvelles échéances du C3i et du congé fiscal, taux de la taxe sur les carburants).
+>
+> **Mise à jour (18 décembre 2026)** : ajout des chiffres du document complet sur le FDE et les subventions, et des dates de la Prime à l'entrepreneuriat québécois.
 
 ## Qu'est-ce que l'Amortissement immédiat?
 
@@ -58,17 +62,21 @@ Le gouvernement annonce qu'il va « abolir le Fonds de développement économiqu
 
 Il « procède à la révision de l'offre de subventions aux entreprises » et entend, au cours des prochains mois, « réduire de manière importante les sommes accordées en subventions » et « réduire le nombre de programmes ». Le communiqué ne nomme aucun programme. Il affirme aussi vouloir maintenir « la disponibilité du financement pour les PME québécoises ».
 
+Le document complet chiffre ces économies : **751 M$ sur cinq ans** du côté du FDE, dont 431 M$ par le resserrement des interventions discrétionnaires et la révision des subventions, et 320 M$ par la baisse des honoraires d'Investissement Québec. Il promet une fermeture « complète et ordonnée » du fonds, sans en donner la date. Nous tenons à jour un [suivi de la révision des aides aux entreprises](/revision-aides-entreprises-quebec/).
+
 ## Quelles autres mesures touchent les entreprises?
 
 | Mesure | Ce que dit le communiqué | Date |
 |---|---|---|
 | Taxe spécifique sur les carburants | Réduction de 7 ¢/L : 12,2 ¢/L pour l'essence et 13,2 ¢/L pour le mazout, qui inclut le diesel (retour à 19,2 ¢ et 20,2 ¢ le 1er janvier 2028) | Du 21 décembre 2026 au 31 décembre 2027 |
 | Taux général d'imposition des sociétés | Intention de réduire graduellement le taux de 11,5 % à 9,5 % | Plan présenté au budget 2027-2028 |
-| Prime à l'entrepreneuriat québécois (en voie d'être mise en place) | Exemption d'impôt sur le gain en capital, jusqu'à 15 M$, pour l'investisseur qui vend des actions d'une société admissible (PME de secteurs comme les technologies de l'information, l'intelligence artificielle, l'aérospatiale et les biotechnologies) | Non précisée |
+| Prime à l'entrepreneuriat québécois (en voie d'être mise en place) | Exemption d'impôt sur le gain en capital, jusqu'à 15 M$, pour l'investisseur qui vend des actions d'une société admissible (PME de secteurs comme les technologies de l'information, l'intelligence artificielle, l'aérospatiale et les biotechnologies) | Actions émises à compter du 5 novembre 2026 et avant 2037 |
 | TVQ sur les biens et véhicules usagés | Travaux en cours pour élaborer les règles de l'abolition; plan de mise en œuvre annoncé | Dès janvier 2027 |
 | Transferts intergénérationnels de certains biens agricoles ou de pêche | Règles élargies aux neveux, nièces, petits-neveux et petites-nièces du contribuable ou de son conjoint | À compter du 1er janvier 2027 |
 
-Le communiqué ne mentionne pas de changement au taux d'imposition réduit des PME, à la cotisation au Fonds des services de santé ni au salaire minimum.
+Une autre mesure annoncée le 7 décembre touche les commerces : la [TVQ revient le 15 février 2027](/retour-tvq-aliments-papier-hygienique-commercants-quebec/) sur certains aliments, le papier hygiénique et les mouchoirs.
+
+Le taux réduit des petites entreprises n'est pas modifié par la mise à jour : sa [baisse de 3,2 % à 2,2 %](/taux-imposition-pme-quebec-deduction-petite-entreprise/), annoncée le 29 avril 2026, reste dans le cadre financier. Le communiqué ne mentionne pas non plus de changement à la cotisation au Fonds des services de santé ni au salaire minimum.
 
 ## Notre analyse : ce que les PME doivent savoir
 

@@ -10,9 +10,9 @@ Format : source — ce qu'on y cherche — dernière vérification
 - Finances Québec, Programme d'aide financière à l'investissement (rabais d'électricité) — 2026-11-27 : fermé aux nouvelles demandes depuis le 31 déc. 2023; tarif L seulement, non couvert
 - Services Québec / Emploi-Québec — subventions salariales, formation — 2026-12-02 (guide 5.3 Subvention salariale, version 2026-03-03, sections 1-2 lues; aides ciblées immigrants/Premières Nations/handicap non lues)
 - CPMT (cpmt.gouv.qc.ca) — appels de projets Productivité-Compétences (FDRCMO) — 2026-11-19 (page « Appels de projets en cours » lisible, mise à jour 2026-10-23; guide Formation aux gestionnaires lu)
-- Revenu Québec, retenues et cotisations de l'employeur — taux et maximums annuels — 2026-12-14 (« Principaux changements pour 2027 », mise à jour 25-11-2026; pages CNT et FDRCMO lisibles; page RQAP « maximum de revenus assurables » refusée)
+- Revenu Québec, retenues et cotisations de l'employeur — taux et maximums annuels — 2026-12-18 (nouvelles fiscales du 4 mai, DPE, et du 7 août, TVQ, lisibles; celle du 8 déc. 2026 refusée, PROVENANCE_REQUIRED); 2026-12-14 (« Principaux changements pour 2027 », mise à jour 25-11-2026; pages CNT et FDRCMO lisibles; page RQAP « maximum de revenus assurables » refusée)
 - Revenu Québec, nouvelles — crédits d'impôt, échéances — à faire
-- Finances Québec, bulletins d'information — harmonisation fiscale — 2026-12-11 (bulletin 2026-9 du 10 déc. lu en entier : Amortissement immédiat, C3i, congé fiscal, carburants; document complet AUTFR_lepointDec2026.pdf repéré, non lu); 2026-12-10 (communiqué de la mise à jour économique lu; quebec.ca/lepoint refusé, ROBOTS_UNREACHABLE; PDF non trouvé); 2026-12-02 (bulletin 2026-7 du 5 nov. : TVQ seulement; harmonisation de la Mégadéduction à venir)
+- Finances Québec, bulletins d'information — harmonisation fiscale — 2026-12-18 (bulletins 2026-3, 2026-4 section 2 et 2026-8 lus; document complet AUTFR_lepointDec2026.pdf lu, sauf E.28 à F.6); 2026-12-11 (bulletin 2026-9 du 10 déc. lu en entier : Amortissement immédiat, C3i, congé fiscal, carburants; document complet AUTFR_lepointDec2026.pdf repéré, non lu); 2026-12-10 (communiqué de la mise à jour économique lu; quebec.ca/lepoint refusé, ROBOTS_UNREACHABLE; PDF non trouvé); 2026-12-02 (bulletin 2026-7 du 5 nov. : TVQ seulement; harmonisation de la Mégadéduction à venir)
 - Gazette officielle du Québec (publicationsduquebec.gouv.qc.ca) — décrets de programmes — 2026-11-18 (décret 1416-2025, PSCE)
 - SEAO (seao.gouv.qc.ca) — appels d'offres publics — à faire
 
@@ -45,6 +45,9 @@ Format : source — ce qu'on y cherche — dernière vérification
 - Révision des outils d'aide aux entreprises annoncée le 9 nov. 2026 (nouveau gouvernement) : surveiller les changements à ESSOR, PACTE, FDE.
 
 ## Couverts
+- Retour de la TVQ le 15 février 2027 (aliments, papier hygiénique, mouchoirs) — article 2026-12-18
+- Taux d'impôt des PME de 2,2 % (DPE) — article 2026-12-18
+- Page de référence « Révision des aides aux entreprises » (/revision-aides-entreprises-quebec/) — 2026-12-18
 - Fonds régional d'innovation pour la transformation alimentaire (fédéral, 150 M$) — article 2026-12-17 (modalités de DEC à confirmer : pages DEC et ISDE refusées ce jour)
 - Règlement sur la violence à caractère sexuel au travail (décret 741-2026) — article 2026-12-17 (27 mai 2027 et 27 mai 2028; outils CNESST à venir)
 - Programme transformation alimentaire (MAPAQ) — vérifié 2026-12-17 : fermé (volets 1-3 le 10 août 2026, volet 4 le 14 août 2026), enveloppe épuisée

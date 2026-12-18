@@ -344,3 +344,16 @@
 - Écartés : appel « innovation au bénéfice de la nature » (terminé); fonds alimentaire de CanNor (territoires, pas le Québec); CRITM 35e appel (guide encore refusé).
 - Veille par recherche : salaire minimum 2027, CanExport PME, date de fin de la commission D'Astous : aucune annonce officielle trouvée. Liste des nouvelles de Québec.ca refusée (PROVENANCE_REQUIRED), pour un deuxième jour : veille des communiqués partielle.
 - IndexNow : workflow du 16 déc. réussi (13 h 03 UTC). Celui de ce push à vérifier au prochain passage.
+
+## 2026-12-18
+- Signalements (GitHub Issues) : aucun.
+- Mises à jour : /mise-a-jour-economique-quebec-2026-pme/ (document complet de Finances Québec : 751 M$ du FDE, dates de la Prime à l'entrepreneuriat québécois, liens; `updated`/`verified` 2026-12-18). Pages : calendrier fiscal (15 février, dividendes, taux de 2,2 %), pilier /subventions-pme-quebec/, lexique (DPE), guide ESSOR et prêts pardonnables (lien vers le suivi, sans changement de `updated`).
+- Publié : /retour-tvq-aliments-papier-hygienique-commercants-quebec/ (fiscalite) — sources : bulletin 2026-8 et communiqué du 7 déc. 2026 (no 73390), nouvelle fiscale de Revenu Québec du 7 août 2026, bulletin 2026-4. Annonce manquée lors des passages du 8 au 11 déc.
+- Publié : /taux-imposition-pme-quebec-deduction-petite-entreprise/ (fiscalite) — sources : bulletin 2026-3 (29 avril 2026), nouvelle fiscale de Revenu Québec du 4 mai 2026, fiche des dépenses fiscales, document de décembre 2026 (p. D.13). Mesure ancienne, mais elle vise l'exercice 2027 des sociétés à année civile. Calculs de la rédaction, identifiés comme tels : tableau des économies, tableau des exercices, 2 080 heures.
+- Publié (ressource de référence) : /revision-aides-entreprises-quebec/ — suivi daté, d'après le document complet (p. B.27 à B.44, D.49), le communiqué, le bulletin 2026-9 et nos articles.
+  - Vérification des trois textes : relecture indépendante pour la TVQ et la DPE (énoncés confirmés); chiffres du suivi recontrôlés au PDF. Corrigé avant publication : libellé des mesures fiscales dans le tableau des économies, « annonce » (et non création) de la commission D'Astous le 26 novembre, phrase non sourcée sur les renouvellements de cadres normatifs retirée, exemple des grossistes ajouté.
+  - Limites dites dans les articles : règles transitoires de la TVQ non traitées par les sources lues; état d'adoption de la loi (DPE) non précisé.
+- Non publié : modalités de DEC pour le Fonds régional de transformation alimentaire (page officielle repérée, mais refusée; seuls des chiffres d'un site tiers sont disponibles). CRITM 35e appel : guide encore refusé.
+- Écartés : Programme d'appui à la recherche (communiqués 73399 et 73400) : écarté sur le titre seulement, non lu.
+- Veille : salaire minimum 2027, aucune annonce officielle trouvée. Liste des nouvelles de Québec.ca refusée (PROVENANCE_REQUIRED) pour un troisième jour : veille des communiqués partielle, faite par recherche.
+- IndexNow : workflow du 17 déc. réussi (50057998983). Celui de ce push à vérifier au prochain passage.

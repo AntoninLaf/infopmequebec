@@ -6,7 +6,7 @@ description: "Guide des subventions, prêts et garanties offerts aux PME du Qué
 
 Ce guide réunit les principaux programmes d'aide financière que les PME du Québec peuvent demander en ce moment, selon les articles d'InfoPME Québec. Pour chaque programme, il indique la forme d'aide, le montant maximal, à qui il s'adresse et l'échéance à surveiller. Les détails et les sources officielles se trouvent dans l'article lié.
 
-*Mis à jour le 17 décembre 2026. Les montants et les dates proviennent des articles liés, vérifiés aux sources officielles à la date indiquée dans chacun.*
+*Mis à jour le 18 décembre 2026. Les montants et les dates proviennent des articles liés, vérifiés aux sources officielles à la date indiquée dans chacun.*
 
 ## Les dates limites à ne pas manquer
 
@@ -82,6 +82,6 @@ Pour comparer les volets d'ESSOR entre eux (règles communes, cumul, délais, d�
 
 ## Ce qui change en ce moment
 
-Le gouvernement du Québec a [mis fin aux prêts pardonnables aux entreprises](/fin-prets-pardonnables-entreprises-quebec/) le 9 novembre 2026 et a annoncé une analyse de l'ensemble de ses outils d'aide aux entreprises. Aucun programme n'a été nommé, mais les règles d'ESSOR, de DÉPART ou d'autres programmes pourraient changer. Ce guide sera mis à jour dès que des modalités officielles seront publiées.
+Le gouvernement du Québec a [mis fin aux prêts pardonnables aux entreprises](/fin-prets-pardonnables-entreprises-quebec/) le 9 novembre 2026 et a annoncé une analyse de l'ensemble de ses outils d'aide aux entreprises. Aucun programme n'a été nommé, mais les règles d'ESSOR, de DÉPART ou d'autres programmes pourraient changer. La mise à jour économique du 10 décembre prévoit aussi l'abolition du Fonds du développement économique et une réduction du nombre de programmes. Notre [suivi de la révision des aides aux entreprises](/revision-aides-entreprises-quebec/) distingue ce qui est décidé de ce qui est à l'étude.
 
 Ce guide résume des programmes publics; il ne constitue pas un avis financier ou juridique. Avant de déposer une demande, confirmez votre admissibilité auprès de l'organisme responsable.

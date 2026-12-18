@@ -6,7 +6,7 @@ description: "Les dates limites fiscales de 2027 pour les PME du Québec : T4 et
 
 Ce calendrier réunit les principales échéances fiscales et administratives de 2027 pour une PME du Québec et son propriétaire : feuillets T4 et relevés 1, retenues à la source, impôt des travailleurs autonomes et des sociétés, déclaration des salaires à la CNESST. Il ajoute les échéances des mesures et des programmes d'aide que nous suivons. Chaque date vient d'une page officielle de l'Agence du revenu du Canada (ARC), de Revenu Québec ou de la CNESST, citée en bas de page.
 
-*Mis à jour le 17 décembre 2026. Ce calendrier ne remplace pas l'avis de votre comptable : vos propres dates dépendent de votre fin d'exercice, de votre fréquence de paiement et de votre situation.*
+*Mis à jour le 18 décembre 2026. Ce calendrier ne remplace pas l'avis de votre comptable : vos propres dates dépendent de votre fin d'exercice, de votre fréquence de paiement et de votre situation.*
 
 ## Les dates clés de 2027 en un coup d'œil
 
@@ -63,6 +63,8 @@ Au fédéral, les acomptes provisionnels des particuliers sont dus les 15 mars, 
 | Paiement du solde | Deux mois après la fin de l'année d'imposition; trois mois pour une société privée sous contrôle canadien (SPCC) qui remplit les conditions, dont la déduction accordée aux petites entreprises. |
 | Acomptes provisionnels | Mensuels en règle générale; trimestriels possibles pour une SPCC qui a respecté la loi, qui demande la déduction pour petites entreprises et dont, avec les sociétés associées, le revenu imposable est de 500 000 $ ou moins et le capital imposable utilisé au Canada de 10 M$ ou moins. |
 
+Au Québec, le taux d'imposition minimal des petites entreprises passe à [2,2 % pour les exercices commencés après le 29 avril 2026](/taux-imposition-pme-quebec-deduction-petite-entreprise/).
+
 Une société qui exploite une entreprise au Québec produit aussi une déclaration de revenus des sociétés (CO-17) à Revenu Québec. Nous ajouterons ses échéances quand nous aurons pu les vérifier à la page de Revenu Québec.
 
 ## CNESST : la déclaration des salaires
@@ -75,7 +77,9 @@ Tout employeur ayant un établissement au Québec et au moins un travailleur doi
 |---|---|---|
 | Du 21 décembre 2026 au 31 décembre 2027 | Taxe sur les carburants | Baisse de 7 ¢/L ([mise à jour économique du Québec](/mise-a-jour-economique-quebec-2026-pme/)) |
 | 1er janvier 2027 | Programme services-conseils (MAPAQ), volet 1 | Dépôt des contrats de service au réseau Agriconseils; la page Québec.ca indique plutôt le 15 janvier ([article](/programme-services-conseils-mapaq-agriconseils-subvention/)) |
+| Après le 31 décembre 2026 | Dividendes non déterminés | Crédit d'impôt du Québec réduit à 2,69 % du montant majoré ([article](/taux-imposition-pme-quebec-deduction-petite-entreprise/)) |
 | 11 janvier 2027 | Développement territorial et sectoriel (MAPAQ), sous-volet 2.2 | Fin de l'appel de projets bioalimentaires dans cinq régions ([article](/programme-developpement-territorial-sectoriel-mapaq-subvention/)) |
+| 15 février 2027 | TVQ sur certains aliments, le papier hygiénique et les mouchoirs | Les commerçants perçoivent de nouveau la taxe ([article](/retour-tvq-aliments-papier-hygienique-commercants-quebec/)) |
 | 31 mars 2027 | ESSOR et DÉPART (Investissement Québec) | Date limite d'autorisation des aides selon leurs cadres normatifs ([guide ESSOR](/programme-essor-investissement-quebec/), [DÉPART](/programme-depart-subvention-pme-regions-125000/)) |
 | Printemps 2027 (dates à venir) | PSCE volet 2 | Prochaine période de dépôt ([PSCE](/psce-subvention-exportation-pme-quebec-60000/)) |
 | Printemps 2027 (dates à venir) | Festivals et événements touristiques | Prochaine période de dépôt ([article](/festivals-evenements-touristiques-2027-aide-financiere/)) |

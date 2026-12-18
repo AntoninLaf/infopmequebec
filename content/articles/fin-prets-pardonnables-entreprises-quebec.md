@@ -47,7 +47,7 @@ Le gouvernement affirme qu'il « entend néanmoins continuer de jouer pleinement
 
 ## Mise à jour du 10 décembre 2026 : abolition du FDE
 
-Dans sa mise à jour économique du 10 décembre 2026, le gouvernement annonce qu'il va « abolir le Fonds de développement économique (FDE) » par étapes et qu'il « resserre immédiatement les interventions discrétionnaires de ce fonds ». Il « procède à la révision de l'offre de subventions aux entreprises » et entend « réduire de manière importante les sommes accordées en subventions » ainsi que « réduire le nombre de programmes ». Aucun programme n'est nommé. Détails dans notre article sur la [mise à jour économique du Québec](/mise-a-jour-economique-quebec-2026-pme/).
+Dans sa mise à jour économique du 10 décembre 2026, le gouvernement annonce qu'il va « abolir le Fonds de développement économique (FDE) » par étapes et qu'il « resserre immédiatement les interventions discrétionnaires de ce fonds ». Il « procède à la révision de l'offre de subventions aux entreprises » et entend « réduire de manière importante les sommes accordées en subventions » ainsi que « réduire le nombre de programmes ». Aucun programme n'est nommé. Détails dans notre article sur la [mise à jour économique du Québec](/mise-a-jour-economique-quebec-2026-pme/) et dans notre [suivi de la révision des aides aux entreprises](/revision-aides-entreprises-quebec/).
 
 ## Notre analyse : ce que les PME doivent savoir
 
