@@ -6,7 +6,9 @@ description: "Les dates limites fiscales de 2027 pour les PME du Québec : T4 et
 
 Ce calendrier réunit les principales échéances fiscales et administratives de 2027 pour une PME du Québec et son propriétaire : feuillets T4 et relevés 1, retenues à la source, impôt des travailleurs autonomes et des sociétés, déclaration des salaires à la CNESST. Il ajoute les échéances des mesures et des programmes d'aide que nous suivons. Chaque date vient d'une page officielle de l'Agence du revenu du Canada (ARC), de Revenu Québec ou de la CNESST, citée en bas de page.
 
-*Mis à jour le 18 décembre 2026. Ce calendrier ne remplace pas l'avis de votre comptable : vos propres dates dépendent de votre fin d'exercice, de votre fréquence de paiement et de votre situation.*
+*Mis à jour le 21 décembre 2026. Ce calendrier ne remplace pas l'avis de votre comptable : vos propres dates dépendent de votre fin d'exercice, de votre fréquence de paiement et de votre situation.*
+
+Pour les taux, maximums et mesures qui changent au tournant de l'année, voir [ce qui change pour les PME au 1er janvier 2027](/ce-qui-change-1er-janvier-pme-quebec/).
 
 ## Les dates clés de 2027 en un coup d'œil
 
