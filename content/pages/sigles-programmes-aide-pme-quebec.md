@@ -6,7 +6,7 @@ description: "Que veulent dire ESSOR, PSCE, IRIA, IRRT, PAUPME, DÉPART, PAPDE, 
 
 Les programmes d'aide aux entreprises se cherchent souvent par leur sigle. Ce lexique donne, pour chacun, le nom complet, l'organisme responsable et ce qu'il faut en retenir en une ligne. Quand nous avons analysé le programme, le sigle renvoie à notre article, qui contient les conditions détaillées et les sources officielles.
 
-*Mis à jour le 18 décembre 2026. Les descriptions résument nos articles, vérifiés aux sources officielles à la date indiquée dans chacun.*
+*Mis à jour le 22 décembre 2026. Les descriptions résument nos articles, vérifiés aux sources officielles à la date indiquée dans chacun.*
 
 ## Programmes d'aide du Québec
 
@@ -20,6 +20,7 @@ Les programmes d'aide aux entreprises se cherchent souvent par leur sigle. Ce le
 | [FDE](/revision-aides-entreprises-quebec/) | Fonds de développement économique | Gouvernement du Québec | Abolition par étapes annoncée le 10 décembre 2026, en commençant par le resserrement de ses interventions discrétionnaires |
 | [PDTS](/programme-developpement-territorial-sectoriel-mapaq-subvention/) | Programme de développement territorial et sectoriel | Ministère de l'Agriculture, des Pêcheries et de l'Alimentation (MAPAQ) | Projets bioalimentaires; jusqu'à 50 000 $ par projet pour une entreprise privée au sous-volet 2.2; appel ouvert jusqu'au 11 janvier 2027 |
 | [PSC](/programme-services-conseils-mapaq-agriconseils-subvention/) | Programme services-conseils | MAPAQ, par les réseaux Agriconseils | De 50 % à 75 % du coût d'un conseiller pour les entreprises agricoles et de transformation artisanale, au plus 30 000 $ (40 000 $ pour la relève et le biologique) |
+| [CRITM](/critm-pso-innovation-transformation-metallique-subvention/) | Consortium de recherche et d'innovation en transformation métallique | Regroupement sectoriel de recherche, en collaboration avec le MEIE | Finance des projets de R-D entre entreprises et institutions de recherche; 35e appel PSO jusqu'au 19 février 2027 |
 | CPMT | Commission des partenaires du marché du travail | Gouvernement du Québec | Publie les appels de projets de [Productivité-Compétences](/productivite-competences-formation-gestionnaires-pme/), dont la formation des gestionnaires de PME |
 | IQ | Investissement Québec | Gouvernement du Québec | Administre notamment ESSOR, DÉPART et le PSCE |
 | MRC | Municipalité régionale de comté | Instance régionale | Porte d'entrée de certaines aides, dont le PAUPME; DÉPART et l'appui ciblé de DEC visent des MRC précises |
