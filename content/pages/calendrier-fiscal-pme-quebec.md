@@ -6,7 +6,7 @@ description: "Les dates limites fiscales de 2027 pour les PME du Québec : T4 et
 
 Ce calendrier réunit les principales échéances fiscales et administratives de 2027 pour une PME du Québec et son propriétaire : feuillets T4 et relevés 1, retenues à la source, impôt des travailleurs autonomes et des sociétés, déclaration des salaires à la CNESST. Il ajoute les échéances des mesures et des programmes d'aide que nous suivons. Chaque date vient d'une page officielle de l'Agence du revenu du Canada (ARC), de Revenu Québec ou de la CNESST, citée en bas de page.
 
-*Mis à jour le 22 décembre 2026. Ce calendrier ne remplace pas l'avis de votre comptable : vos propres dates dépendent de votre fin d'exercice, de votre fréquence de paiement et de votre situation.*
+*Mis à jour le 23 décembre 2026. Ce calendrier ne remplace pas l'avis de votre comptable : vos propres dates dépendent de votre fin d'exercice, de votre fréquence de paiement et de votre situation.*
 
 Pour les taux, maximums et mesures qui changent au tournant de l'année, voir [ce qui change pour les PME au 1er janvier 2027](/ce-qui-change-1er-janvier-pme-quebec/).
 
@@ -82,6 +82,8 @@ Tout employeur ayant un établissement au Québec et au moins un travailleur doi
 | Après le 31 décembre 2026 | Dividendes non déterminés | Crédit d'impôt du Québec réduit à 2,69 % du montant majoré ([article](/taux-imposition-pme-quebec-deduction-petite-entreprise/)) |
 | 11 janvier 2027 | Développement territorial et sectoriel (MAPAQ), sous-volet 2.2 | Fin de l'appel de projets bioalimentaires dans cinq régions ([article](/programme-developpement-territorial-sectoriel-mapaq-subvention/)) |
 | 15 février 2027 | TVQ sur certains aliments, le papier hygiénique et les mouchoirs | Les commerçants perçoivent de nouveau la taxe ([article](/retour-tvq-aliments-papier-hygienique-commercants-quebec/)) |
+| 1er février 2027 | Appel SIITEC emballages | Dernier jour, selon PRIMA, pour contacter un conseiller et valider l'admissibilité ([article](/siitec-etude-faisabilite-emballage-economie-circulaire-subvention/)) |
+| 17 février 2027 | Appel SIITEC emballages | Dépôt des études de faisabilité en économie circulaire (midi selon la page de PRIMA, 17 h selon le guide) ([article](/siitec-etude-faisabilite-emballage-economie-circulaire-subvention/)) |
 | 19 février 2027 | Programme PSO du CRITM, 35e appel | Dépôt des projets de R-D en transformation métallique par l'institution de recherche ([article](/critm-pso-innovation-transformation-metallique-subvention/)) |
 | 31 mars 2027 | ESSOR et DÉPART (Investissement Québec) | Date limite d'autorisation des aides selon leurs cadres normatifs ([guide ESSOR](/programme-essor-investissement-quebec/), [DÉPART](/programme-depart-subvention-pme-regions-125000/)) |
 | Printemps 2027 (dates à venir) | PSCE volet 2 | Prochaine période de dépôt ([PSCE](/psce-subvention-exportation-pme-quebec-60000/)) |

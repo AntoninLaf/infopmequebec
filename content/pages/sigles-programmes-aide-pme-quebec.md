@@ -6,7 +6,7 @@ description: "Que veulent dire ESSOR, PSCE, IRIA, IRRT, PAUPME, DÉPART, PAPDE, 
 
 Les programmes d'aide aux entreprises se cherchent souvent par leur sigle. Ce lexique donne, pour chacun, le nom complet, l'organisme responsable et ce qu'il faut en retenir en une ligne. Quand nous avons analysé le programme, le sigle renvoie à notre article, qui contient les conditions détaillées et les sources officielles.
 
-*Mis à jour le 22 décembre 2026. Les descriptions résument nos articles, vérifiés aux sources officielles à la date indiquée dans chacun.*
+*Mis à jour le 23 décembre 2026. Les descriptions résument nos articles, vérifiés aux sources officielles à la date indiquée dans chacun.*
 
 ## Programmes d'aide du Québec
 
@@ -14,6 +14,7 @@ Les programmes d'aide aux entreprises se cherchent souvent par leur sigle. Ce le
 |---|---|---|---|
 | [ESSOR](/programme-essor-investissement-quebec/) | Programme ESSOR | Investissement Québec | Études de faisabilité, virage numérique (volet 1) et projets d'investissement de 100 000 $ et plus (volet 2); aides à faire autoriser au plus tard le 31 mars 2027 |
 | [DÉPART](/programme-depart-subvention-pme-regions-125000/) | Programme Développement économique pour l'aide à la redynamisation des territoires | Investissement Québec | Subvention de 15 000 $ à 125 000 $ pour les PME des MRC ciblées; autorisation au plus tard le 31 mars 2027 |
+| [SIITEC](/siitec-etude-faisabilite-emballage-economie-circulaire-subvention/) | Soutien aux innovations industrielles pour la transition vers une économie circulaire | CRIBIQ, PRIMA Québec et CQRDA (regroupements sectoriels de recherche) | Appel « emballages » : jusqu'à 50 000 $ par étude de faisabilité, dépôt d'ici le 17 février 2027 |
 | [PSCE](/psce-subvention-exportation-pme-quebec-60000/) | Programme de soutien à la commercialisation et à l'exportation | Investissement Québec | Subvention jusqu'à 60 000 $ par année pour prospecter hors Québec; prochaine période de dépôt du volet 2 au printemps 2027 |
 | [PAUPME](/paupme-tarifs-douaniers-pret-150000-admissibilite/) | Programme d'aide d'urgence aux petites et moyennes entreprises – Tarifs douaniers | Gouvernement du Québec, par les MRC | Prêt d'au plus 150 000 $ pour les PME exportatrices touchées par les tarifs américains |
 | [PAPDE](/papde-subvention-projets-collectifs-developpement-economique/) | Programme d'appui aux projets de développement économique | Ministère de l'Économie | Subventions jusqu'à 1 M$ par année pour des projets collectifs, surtout menés par des organismes; en vigueur jusqu'au 31 mars 2029 |

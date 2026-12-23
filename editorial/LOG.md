@@ -375,3 +375,13 @@
 - Fonds régional de transformation alimentaire : pages de DEC et d'ISDE encore refusées (PROVENANCE_REQUIRED); aucune page DEC dans les résultats de recherche. Article inchangé.
 - Veille : liste des nouvelles de Québec.ca refusée (cinquième passage). Recherche DEC et Québec.ca : rien de nouveau. Salaire minimum 2027 : aucune annonce officielle trouvée.
 - IndexNow : workflow du 21 déc. réussi (50804884788). Celui de ce push à vérifier au prochain passage.
+
+## 2026-12-23
+- Signalements (GitHub Issues) : aucun.
+- Mises à jour : pilier /subventions-pme-quebec/ (deux tableaux), calendrier fiscal (1er et 17 février), lexique (SIITEC), mention « mis à jour le 23 décembre ». Aucun changement repéré par recherche aux programmes couverts.
+- Publié : /siitec-etude-faisabilite-emballage-economie-circulaire-subvention/ (subventions, `deadline` 2027-02-17) — appel « Favoriser la circularité dans l'industrie des emballages » (CRIBIQ, PRIMA Québec, CQRDA). Sources : page PRIMA (modifiée le 17 déc. 2026) et guide des déposants (PDF), lus en entier.
+  - Vérification : relecture indépendante, 17 énoncés; corrigés avant publication : coopératives « dont les activités sont similaires à celles d'une entreprise d'économie sociale », l'étude doit profiter à plusieurs entreprises d'un même secteur (ajouté). Contradictions des sources dites dans l'article : heure de dépôt (midi sur la page, 17 h dans le guide), sigle CRBIQ/CRIBIQ (CRIBIQ retenu), ministère nommé « MDEIE » dans le guide (repris comme tel). La date du 1er février pour le contact vient de la page seulement. Page Alliance Polymères (2022, ancien appel SIITEC) écartée.
+- Écartés : appel « innovation collaborative dans les secteurs stratégiques » (Québec.ca, mis à jour le 15 déc.) : terminé le 1er avril 2026. PRIMA INNOV-R PME (dépôt 2 nov. 2026) et appel général R33 (7 déc. 2026) : terminés.
+- Fonds régional de transformation alimentaire : page de DEC encore refusée (PROVENANCE_REQUIRED). Article inchangé.
+- Veille : salaire minimum 2027, aucune annonce officielle trouvée. DEC par recherche : rien de nouveau. Liste des nouvelles de Québec.ca non tentée (refusée cinq passages de suite); veille par recherche.
+- IndexNow : workflow du 22 déc. réussi (51062114392). Celui de ce push à vérifier au prochain passage.
