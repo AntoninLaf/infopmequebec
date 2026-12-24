@@ -385,3 +385,12 @@
 - Fonds régional de transformation alimentaire : page de DEC encore refusée (PROVENANCE_REQUIRED). Article inchangé.
 - Veille : salaire minimum 2027, aucune annonce officielle trouvée. DEC par recherche : rien de nouveau. Liste des nouvelles de Québec.ca non tentée (refusée cinq passages de suite); veille par recherche.
 - IndexNow : workflow du 22 déc. réussi (51062114392). Celui de ce push à vérifier au prochain passage.
+
+## 2026-12-24
+- Signalements (GitHub Issues) : aucun.
+- Mises à jour : aucune. Aucun changement repéré par recherche aux programmes couverts; prochaines bascules prévues au PLAN (services-conseils MAPAQ après le 1er janvier, PDTS après le 11 janvier).
+- Publié : rien (aucune nouvelle vérifiable pour les PME; veille de la veille de Noël). Ressource de référence de la semaine déjà publiée le 21 déc.
+- Écartés : Programme transformation alimentaire 2026-2028 du MAPAQ (page mise à jour le 15 déc.) : volets 1 à 3 fermés le 10 août 2026, volet 4 le 14 août 2026 à 16 h, enveloppe épuisée, aucune nouvelle demande. Pas de nouvelle; à surveiller pour une réouverture. Appel « innovation au bénéfice de la nature » (Relations internationales) : terminé (déjà noté le 17 déc.). Appel de l'Assemblée nationale 2027-2028 et SODEC (cycle 2027-2030, volet 2) : hors cible PME générale, non lus.
+- Fonds régional de transformation alimentaire : page de DEC encore refusée (PROVENANCE_REQUIRED). Communiqué DEC du 25 juin 2026 (34 M$, 52 bénéficiaires) lu : ne nomme pas ce fonds; il annonce un appel de propositions des ADR « à l'automne 2026 » (150 M$, Croissance économique régionale par l'innovation). Article inchangé.
+- Veille : salaire minimum 2027, aucune annonce officielle trouvée. DEC par recherche : rien de nouveau. PSCE volet 2 : aucun guide plus récent que celui de juillet 2026 repéré par recherche.
+- IndexNow : workflow du 23 déc. réussi (51336983919). Aucun article modifié dans ce push (fichiers editorial/ seulement).
