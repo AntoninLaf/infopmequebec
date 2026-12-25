@@ -394,3 +394,10 @@
 - Fonds régional de transformation alimentaire : page de DEC encore refusée (PROVENANCE_REQUIRED). Communiqué DEC du 25 juin 2026 (34 M$, 52 bénéficiaires) lu : ne nomme pas ce fonds; il annonce un appel de propositions des ADR « à l'automne 2026 » (150 M$, Croissance économique régionale par l'innovation). Article inchangé.
 - Veille : salaire minimum 2027, aucune annonce officielle trouvée. DEC par recherche : rien de nouveau. PSCE volet 2 : aucun guide plus récent que celui de juillet 2026 repéré par recherche.
 - IndexNow : workflow du 23 déc. réussi (51336983919). Aucun article modifié dans ce push (fichiers editorial/ seulement).
+
+## 2026-12-25
+- Signalements (GitHub Issues) : aucun.
+- Mises à jour : aucune. Aucun changement repéré par recherche aux programmes couverts; prochaines bascules au PLAN (services-conseils MAPAQ après le 1er janvier, PDTS après le 11 janvier).
+- Publié : rien (jour de Noël, aucune nouvelle vérifiable). Ressource de référence de la semaine déjà publiée le 21 déc.
+- Veille par recherche : DEC, Québec.ca (appels de projets), salaire minimum 2027 (aucune annonce officielle), Fonds régional de transformation alimentaire (aucune page officielle dans les résultats; seulement un site tiers, non utilisé). Page quebec.ca « appel-ia-quantiques » revue dans les résultats : déjà écartée en novembre (redirige vers la liste générale).
+- IndexNow : dernier workflow réussi le 23 déc. (51336983919); aucun article modifié depuis.
