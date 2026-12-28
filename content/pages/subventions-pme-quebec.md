@@ -6,7 +6,7 @@ description: "Guide des subventions, prêts et garanties offerts aux PME du Qué
 
 Ce guide réunit les principaux programmes d'aide financière que les PME du Québec peuvent demander en ce moment, selon les articles d'InfoPME Québec. Pour chaque programme, il indique la forme d'aide, le montant maximal, à qui il s'adresse et l'échéance à surveiller. Les détails et les sources officielles se trouvent dans l'article lié.
 
-*Mis à jour le 23 décembre 2026. Les montants et les dates proviennent des articles liés, vérifiés aux sources officielles à la date indiquée dans chacun.*
+*Mis à jour le 28 décembre 2026. Les montants et les dates proviennent des articles liés, vérifiés aux sources officielles à la date indiquée dans chacun.*
 
 ## Les dates limites à ne pas manquer
 
@@ -38,7 +38,7 @@ Pour comparer les volets d'ESSOR entre eux (règles communes, cumul, délais, d�
 
 | Programme | Forme d'aide | Montant | Pour qui | Échéance connue |
 |---|---|---|---|---|
-| [Initiative régionale de réponse tarifaire (DEC)](/irrt-dec-reponse-tarifaire-pme-quebec-liquidites-2-millions/) | Soutien de la liquidité non remboursable; projets de réorientation | Jusqu'à 2 M$ en liquidités (50 % des coûts admissibles) | Entreprises constituées en société au Québec, chiffre d'affaires d'au moins 1 M$, touchées par les droits de douane | Soutien de la liquidité au plus tard le 31 mars 2028 |
+| [Initiative régionale de réponse tarifaire (DEC)](/irrt-dec-reponse-tarifaire-pme-quebec-liquidites-2-millions/) | Soutien de la liquidité non remboursable; projets de réorientation | Jusqu'à 2 M$ en liquidités (5 M$ pour les entreprises de 50 à 499 ETP), 50 % des coûts admissibles | Entreprises constituées en société au Québec, chiffre d'affaires d'au moins 1 M$, touchées par les droits de douane | Soutien de la liquidité au plus tard le 31 mars 2028 |
 | [PAUPME – Tarifs douaniers](/paupme-tarifs-douaniers-pret-150000-admissibilite/) | Prêt pour le fonds de roulement, 0 % d'intérêt pendant 12 mois | Au plus 150 000 $ | PME de 200 000 $ à 2 M$ de chiffre d'affaires, avec au moins 25 % du chiffre d'affaires de 2024 tiré d'exportations vers les États-Unis | Modalités en vigueur jusqu'au 31 mars 2028 |
 | [Initiative régionale en matière d'intelligence artificielle (DEC)](/iria-dec-intelligence-artificielle-pme-quebec/) | Aide remboursable pour les PME | Jusqu'à 50 % des coûts autorisés | PME qui adoptent l'IA ou développent des solutions d'IA | Aucune date limite annoncée |
 | [Subvention salariale de Services Québec (insertion en emploi)](/subvention-salariale-services-quebec-embauche-pme/) | Remboursement d'une partie du salaire, plus accompagnement et formation d'appoint | Jusqu'à 50 % du salaire brut (plafonné au salaire minimum par heure), 30 semaines en général | Employeurs, dont les entreprises privées, qui embauchent une personne jugée admissible par Services Québec | En continu; demande au plus tard 10 jours ouvrables après le premier jour de travail |
@@ -60,7 +60,7 @@ Pour comparer les volets d'ESSOR entre eux (règles communes, cumul, délais, d�
 
 ## Comment choisir?
 
-**Vous êtes touché par les droits de douane américains?** Les deux programmes sont complémentaires selon votre taille : le [PAUPME – Tarifs douaniers](/paupme-tarifs-douaniers-pret-150000-admissibilite/) vise les PME de 200 000 $ à 2 M$ de chiffre d'affaires (demande à la MRC), alors que l'[IRRT de DEC](/irrt-dec-reponse-tarifaire-pme-quebec-liquidites-2-millions/) exige un chiffre d'affaires d'au moins 1 M$ et offre une aide non remboursable.
+**Vous êtes touché par les droits de douane américains?** Les deux programmes sont complémentaires selon votre taille : le [PAUPME – Tarifs douaniers](/paupme-tarifs-douaniers-pret-150000-admissibilite/) vise les PME de 200 000 $ à 2 M$ de chiffre d'affaires (demande à la MRC), alors que l'[IRRT de DEC](/irrt-dec-reponse-tarifaire-pme-quebec-liquidites-2-millions/) exige un chiffre d'affaires d'au moins 1 M$ et offre une aide non remboursable. Pour comparer ces deux aides avec le PSCE et CanExport PME, voyez notre [comparatif des aides à l'exportation et aux PME touchées par les tarifs](/aides-exportation-tarifs-douaniers-pme-quebec/).
 
 **Vous voulez numériser vos opérations ou intégrer l'IA?** Le [diagnostic et le plan numérique d'ESSOR](/essor-diagnostic-numerique-plan-numerique-subvention-pme/) sont non remboursables, mais réservés aux entreprises d'au moins 2,5 M$ de chiffre d'affaires. L'[IRIA de DEC](/iria-dec-intelligence-artificielle-pme-quebec/) offre une aide remboursable, et les coûts n'y sont admissibles qu'à partir du dépôt de la demande.
 
@@ -72,7 +72,7 @@ Pour comparer les volets d'ESSOR entre eux (règles communes, cumul, délais, d�
 
 **Vous comparez les programmes fédéraux?** Notre [guide des aides de DEC pour les PME](/aides-dec-pme-quebec/) compare les cinq programmes de Développement économique Canada ouverts aux PME : IRRT, IRIA, IRID, MRC vulnérables et Est de Montréal.
 
-**Vous transformez des aliments?** Ottawa a lancé le 14 décembre 2026 un [fonds régional de 150 M$ sur trois ans](/fonds-regional-innovation-transformation-alimentaire-pme-quebec/) pour les demandes de moins de 10 M$; les conditions pour le Québec sont à confirmer auprès de DEC. Le Programme transformation alimentaire du MAPAQ est fermé depuis août 2026.
+**Vous transformez des aliments?** Le [Programme Alimentation santé du MAPAQ](/programme-alimentation-sante-mapaq-subvention/) accepte en continu, jusqu'au 31 mars 2029, les demandes d'études diagnostiques (70 %, au plus 100 000 $) et de reformulation d'aliments (60 %, au plus 150 000 $). Ottawa a lancé le 14 décembre 2026 un [fonds régional de 150 M$ sur trois ans](/fonds-regional-innovation-transformation-alimentaire-pme-quebec/) pour les demandes de moins de 10 M$; les conditions pour le Québec sont à confirmer auprès de DEC. Le Programme transformation alimentaire du MAPAQ est fermé depuis août 2026.
 
 **Vous visez des contrats de la défense?** L'[IRID de DEC](/irid-dec-defense-pme-quebec-contribution-remboursable/) finance jusqu'à 75 % des coûts d'un projet (contribution remboursable), à condition de démontrer qu'il répond à un besoin des Forces armées canadiennes, de l'OTAN ou d'un pays allié.
 

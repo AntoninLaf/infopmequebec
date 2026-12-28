@@ -4,7 +4,7 @@ titre_seo: "PAUPME – Tarifs douaniers : prêt jusqu'à 150 000 $ pour PME"
 description: "Aide d'urgence aux PME touchées par les tarifs américains : prêt jusqu'à 150 000 $, 0 % la première année. Critères, conditions et démarche jusqu'au 31 mars 2028."
 date: 2026-11-09
 category: subventions
-verified: 2026-11-09
+verified: 2026-12-28
 retenir:
   - "Le **PAUPME – Tarifs douaniers** offre un **prêt d'au plus 150 000 $** pour le fonds de roulement des PME touchées par les tarifs américains."
   - "Depuis l'élargissement du 28 août 2026, les PME dont le **chiffre d'affaires se situe entre 200 000 $ et 2 M$** sont admissibles."
@@ -12,7 +12,7 @@ retenir:
   - "Le prêt est à **0 % d'intérêt pendant 12 mois**, puis à 3,86 %, avec un moratoire de 12 mois sur le capital."
   - "Les demandes se font **auprès de la MRC** et sont analysées en continu; les modalités sont en vigueur **jusqu'au 31 mars 2028**."
 sources:
-  - name: "Gouvernement du Québec — Programme d'aide d'urgence aux PME – Tarifs douaniers (mise à jour du 19 octobre 2026)"
+  - name: "Gouvernement du Québec — Programme d'aide d'urgence aux PME – Tarifs douaniers (mise à jour du 15 décembre 2026)"
     url: "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/commerce/accords-commerciaux/tarifs-douaniers-americains/aide-urgence"
   - name: "Gouvernement du Québec — Québec élargit l'aide d'urgence aux plus petites PME (28 août 2026)"
     url: "https://www.quebec.ca/nouvelles/actualites/details/soutien-aux-entreprises-touchees-par-les-tarifs-douaniers-americains-quebec-elargit-laide-durgence-aux-plus-petites-pme-72341"
@@ -81,4 +81,4 @@ Le cadre normatif énumère les documents requis, dont :
 
 **Les fonds sont limités et analysés au fur et à mesure.** Il n'y a pas de date limite, mais les MRC peuvent cesser d'accepter des demandes quand leur enveloppe est épuisée. Une PME touchée a intérêt à communiquer tôt avec sa MRC pour connaître la disponibilité des fonds sur son territoire.
 
-**Attention aux conditions pendant le prêt.** L'interdiction de verser des dividendes ou de rembourser des avances d'actionnaires sans accord de la MRC peut peser sur la rémunération des propriétaires : à vérifier avec son comptable avant de signer.
+**Attention aux conditions pendant le prêt.** L'interdiction de verser des dividendes ou de rembourser des avances d'actionnaires sans accord de la MRC peut peser sur la rémunération des propriétaires : à vérifier avec son comptable avant de signer. Pour comparer le PAUPME avec l'IRRT de DEC et les aides à l'exportation, voyez notre [comparatif des aides aux PME touchées par les tarifs](/aides-exportation-tarifs-douaniers-pme-quebec/).

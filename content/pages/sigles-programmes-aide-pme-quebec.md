@@ -32,7 +32,7 @@ Les programmes d'aide aux entreprises se cherchent souvent par leur sigle. Ce le
 |---|---|---|---|
 | [DEC](/aides-dec-pme-quebec/) | Développement économique Canada pour les régions du Québec | Gouvernement du Canada | Agence fédérale de développement régional au Québec; aides surtout remboursables |
 | [IRIA](/iria-dec-intelligence-artificielle-pme-quebec/) | Initiative régionale en matière d'intelligence artificielle | DEC | Aide remboursable jusqu'à 50 % des coûts pour adopter ou développer l'IA |
-| [IRRT](/irrt-dec-reponse-tarifaire-pme-quebec-liquidites-2-millions/) | Initiative régionale de réponse tarifaire | DEC | Jusqu'à 2 M$ non remboursables en liquidités pour les entreprises touchées par les droits de douane |
+| [IRRT](/irrt-dec-reponse-tarifaire-pme-quebec-liquidites-2-millions/) | Initiative régionale de réponse tarifaire | DEC | Jusqu'à 2 M$ (petites) ou 5 M$ (moyennes entreprises) non remboursables en liquidités pour les entreprises touchées par les droits de douane |
 | [IRID](/irid-dec-defense-pme-quebec-contribution-remboursable/) | Initiative régionale d'investissement dans la défense | DEC | Contribution remboursable jusqu'à 75 % des coûts pour les PME qui visent l'industrie de la défense |
 | [EEC](/emplois-ete-canada-2027-date-limite/) | Emplois d'été Canada | Emploi et Développement social Canada | Subvention salariale pour embaucher des jeunes l'été; période de demande de 2027 terminée le 3 décembre 2026 |
 
