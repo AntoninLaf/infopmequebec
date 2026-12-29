@@ -4,21 +4,28 @@ description: Nouvelles vérifiées sur les subventions, programmes d'aide, appel
 intro: >-
   Nouveaux programmes, dates limites, changements de règles : InfoPME Québec résume l'essentiel pour les
   propriétaires de PME, en français clair, avec un lien vers la source officielle dans chaque article.
+# Titre de la page d'accueil dans Google (65 caractères max.)
+titre_accueil: "InfoPME Québec : subventions, aides et dates limites pour PME"
+# Autres façons de chercher le site (données structurées, aide Google à reconnaître la marque)
+autres_noms: ["InfoPME", "Info PME Québec", "Info PME"]
 url: https://infopmequebec.com
 domain: infopmequebec.com
 categories:
   - slug: subventions
     name: Subventions et aide financière
+    titre_seo: "Subventions et aide financière pour les PME du Québec"
     short: Subventions
     nav: true
     description: Les nouveaux programmes d'aide financière, subventions et prêts offerts aux PME du Québec par les gouvernements du Québec et du Canada et leurs organismes.
   - slug: emploi
     name: Main-d'œuvre et emploi
+    titre_seo: "Subventions salariales et aide à l'embauche au Québec"
     short: Emploi
     nav: true
     description: Subventions salariales, aide à l'embauche et à la formation pour les employeurs du Québec.
   - slug: numerique
     name: Transformation numérique
+    titre_seo: "Subventions numériques et IA pour les PME du Québec"
     short: Numérique
     nav: true
     description: Aide financière pour les projets numériques, l'intelligence artificielle et l'automatisation des PME québécoises.
@@ -28,10 +35,14 @@ categories:
     description: Appels d'offres publics et marchés gouvernementaux accessibles aux PME du Québec.
   - slug: fiscalite
     name: Crédits d'impôt et fiscalité
-    nav: false
-    description: Crédits d'impôt et changements fiscaux qui touchent les PME du Québec.
+    titre_seo: "Fiscalité et crédits d'impôt des PME du Québec"
+    short: Fiscalité
+    nav: true
+    description: "Crédits d'impôt et changements fiscaux qui touchent les PME du Québec : taux d'imposition, TVQ, budgets et mises à jour économiques."
   - slug: regles
     name: Règles et obligations
-    nav: false
-    description: Nouvelles règles, obligations et échéances réglementaires pour les entreprises du Québec.
+    titre_seo: "Règles et obligations des entreprises au Québec"
+    short: Règles
+    nav: true
+    description: "Nouvelles règles, obligations et échéances réglementaires pour les entreprises du Québec : travail, allégement réglementaire, révision des aides."
 indexnow_key: 5e07cf288838422e8d54f7bd975c6536

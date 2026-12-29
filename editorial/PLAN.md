@@ -23,7 +23,7 @@ Le site francophone le plus fiable et le plus rapide pour savoir quelles aides f
 2. **PSCE** : guide volet 2 de septembre 2026 relu le 2026-12-08 (dates 2027 « À venir »). Enrichir l'article (volets 1 et 2, admissibilité) et ajouter les dates du volet 2 dès qu'IQ les publie.
 3. **Pilier « Subventions salariales au Québec »** sans attendre 5 articles (requêtes visibles) : Services Québec, EEC, Productivité-Compétences, autres aides à l'embauche vérifiées.
 4. **EEC** : garder l'article comme page de référence du programme (plus forte page du site). Si canada.ca publie les priorités locales pour le Québec, ajouter une section. Mettre à jour pour l'édition 2028 à la même URL.
-5. **Ressource citable** : « Calendrier des subventions 2027 » (page de référence, toutes les périodes de dépôt connues de l'année, mise à jour chaque mois), dès que 5 ou 6 échéances 2027 sont confirmées.
+5. **Ressource citable** : « Calendrier des subventions 2027 » = la page /calendrier/ (titre et année automatiques depuis le 2026-12-28). Ne pas créer une deuxième page : elle lui ferait concurrence. L'enrichir en ajoutant le champ `deadline` aux articles.
 6. Catégorie règles : hausse du salaire minimum 2027 dès l'annonce officielle (requête « salaire minimum québec 2027 » déjà vue).
 
 ## Occasions SEO au-delà des nouvelles (file, ajoutée le 2026-12-11 à la demande d'Antonin)

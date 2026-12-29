@@ -2,11 +2,17 @@
 title: "Sigles des programmes d'aide aux PME du Québec : ESSOR, PSCE, IRIA, PAUPME, C3i et les autres, expliqués"
 titre_seo: "Sigles des aides aux PME du Québec : ESSOR, PSCE, IRIA, C3i"
 description: "Que veulent dire ESSOR, PSCE, IRIA, IRRT, PAUPME, DÉPART, PAPDE, C3i, FDE ou SPCC? Lexique des sigles des programmes d'aide et de la fiscalité des PME du Québec."
+court: "Lexique des sigles des programmes d'aide"
+resume: "ESSOR, PSCE, IRIA, PAUPME, C3i : ce que veut dire chaque sigle."
+category: subventions
+ordre: 10
+date: 2026-12-11
+updated: 2026-12-23
 ---
 
 Les programmes d'aide aux entreprises se cherchent souvent par leur sigle. Ce lexique donne, pour chacun, le nom complet, l'organisme responsable et ce qu'il faut en retenir en une ligne. Quand nous avons analysé le programme, le sigle renvoie à notre article, qui contient les conditions détaillées et les sources officielles.
 
-*Mis à jour le 23 décembre 2026. Les descriptions résument nos articles, vérifiés aux sources officielles à la date indiquée dans chacun.*
+*Les descriptions résument nos articles, vérifiés aux sources officielles à la date indiquée dans chacun.*
 
 ## Programmes d'aide du Québec
 

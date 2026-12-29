@@ -2,11 +2,17 @@
 title: "Révision des aides aux entreprises au Québec : ce qui est aboli, devancé ou à l'étude"
 titre_seo: "Révision des aides aux entreprises au Québec : suivi daté"
 description: "Suivi daté de la révision des aides aux entreprises au Québec : prêts pardonnables, abolition du FDE, fin du C3i, programmes qui échoient le 31 mars 2027."
+court: "Révision des aides aux entreprises : le suivi"
+resume: "Ce qui est aboli, devancé ou à l'étude, avec les dates."
+category: regles
+ordre: 9
+date: 2026-12-18
+updated: 2026-12-18
 ---
 
 Depuis novembre 2026, le gouvernement du Québec revoit ses aides aux entreprises. Certaines décisions sont prises, d'autres sont annoncées sans date ni liste de programmes. Cette page fait le suivi, à partir de documents officiels seulement, pour qu'une PME sache ce qui est confirmé et ce qui ne l'est pas.
 
-*Mis à jour le 18 décembre 2026. Dans les documents officiels que nous avons consultés, aucun programme d'aide comme ESSOR, DÉPART, le PSCE ou le PAUPME n'est nommé comme étant aboli.*
+*Dans les documents officiels que nous avons consultés, aucun programme d'aide comme ESSOR, DÉPART, le PSCE ou le PAUPME n'est nommé comme étant aboli.*
 
 ## Où en est-on?
 

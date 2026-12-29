@@ -2,11 +2,17 @@
 title: "Programme ESSOR d'Investissement Québec : les volets ouverts aux PME (études, numérique, investissement), à faire autoriser avant le 31 mars 2027"
 titre_seo: "Programme ESSOR : volets 1A, 1B, 1C et 2, taux et montants"
 description: "Programme ESSOR d'Investissement Québec : études de faisabilité, numérique, projets d'investissement. Taux, montants, admissibilité, échéance du 31 mars 2027."
+court: "Programme ESSOR d'Investissement Québec"
+resume: "Études de faisabilité, numérique, investissement : les volets comparés, à faire autoriser avant le 31 mars 2027."
+category: subventions
+ordre: 2
+date: 2026-12-07
+updated: 2026-12-07
 ---
 
 **ESSOR** est un programme d'aide aux projets d'investissement des entreprises du ministère de l'Économie, de l'Innovation et de l'Énergie. Il est administré par **Investissement Québec**. Ce guide réunit, sur une seule page, les volets d'ESSOR qu'une PME peut demander et que la rédaction a analysés : à quoi sert chacun, combien il rapporte, qui y a droit et quels délais respecter. Les détails et les sources officielles se trouvent dans l'article lié à chaque volet.
 
-*Mis à jour le 7 décembre 2026. Les taux, montants et dates proviennent des articles liés, vérifiés au cadre normatif ESSOR 2025-2027 (version 2.0 du 2 juillet 2026) et aux guides de présentation d'Investissement Québec (mars 2026), à la date indiquée dans chacun.*
+*Les taux, montants et dates proviennent des articles liés, vérifiés au cadre normatif ESSOR 2025-2027 (version 2.0 du 2 juillet 2026) et aux guides de présentation d'Investissement Québec (mars 2026), à la date indiquée dans chacun.*
 
 ## Les volets d'ESSOR en un coup d'œil
 

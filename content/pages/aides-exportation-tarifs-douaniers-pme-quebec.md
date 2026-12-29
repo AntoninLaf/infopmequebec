@@ -2,11 +2,17 @@
 title: "Aides à l'exportation et aux PME touchées par les tarifs douaniers au Québec : PSCE, CanExport, IRRT et PAUPME comparés"
 titre_seo: "Aides à l'exportation et tarifs : PSCE, CanExport, IRRT, PAUPME"
 description: "Comparatif des aides aux PME québécoises qui exportent ou subissent les tarifs : PSCE, CanExport PME, IRRT de DEC, PAUPME. Montants, taille, statut des demandes."
+court: "Aides à l'exportation et aux PME touchées par les tarifs"
+resume: "PSCE, CanExport, IRRT et PAUPME comparés : montants, taille d'entreprise, statut des demandes."
+category: subventions
+ordre: 4
+date: 2026-12-28
+updated: 2026-12-28
 ---
 
 Une PME québécoise qui veut exporter, ou qui encaisse les droits de douane américains, a accès à quatre grands programmes publics : deux pour développer des marchés (**PSCE** de Québec et **CanExport PME** d'Ottawa) et deux pour traverser la crise tarifaire (**IRRT** de DEC et **PAUPME – Tarifs douaniers** de Québec). Ce tableau les compare : forme de l'aide, montant, taille d'entreprise visée et possibilité de déposer une demande maintenant.
 
-*Mis à jour le 28 décembre 2026. Données vérifiées le 28 décembre 2026 aux pages officielles indiquées en bas de page. Cette page sera revue chaque mois et à chaque changement d'un programme.*
+*Données vérifiées le 28 décembre 2026 aux pages officielles indiquées en bas de page. Cette page sera revue chaque mois et à chaque changement d'un programme.*
 
 ## Le comparatif en un coup d'œil
 

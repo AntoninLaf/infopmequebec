@@ -1,6 +1,6 @@
 ---
 title: Corrections et contact
-description: Comment signaler une erreur à InfoPME Québec ou joindre la rédaction.
+description: "Une erreur ou un programme qui a changé? Comment la signaler à la rédaction d'InfoPME Québec et comment les corrections sont traitées."
 ---
 
 Une erreur dans un article? Un programme qui a changé? Signalez-la en indiquant l'adresse de l'article, l'information à corriger et, si possible, la source officielle qui le confirme.

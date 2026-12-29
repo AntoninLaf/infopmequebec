@@ -2,11 +2,17 @@
 title: "Cotisations de l'employeur au Québec en 2027 : RRQ, RQAP, assurance-emploi, FSS, normes du travail (taux et maximums)"
 titre_seo: "Cotisations de l'employeur 2027 au Québec : taux et maximums"
 description: "Taux et maximums 2027 des cotisations de l'employeur au Québec : RRQ (76 700 $), RQAP (106 000 $), assurance-emploi (70 800 $), FSS, normes du travail, FDRCMO."
+court: "Cotisations de l'employeur en 2027"
+resume: "Taux et maximums : RRQ, RQAP, assurance-emploi, FSS et normes du travail."
+category: emploi
+ordre: 6
+date: 2026-12-14
+updated: 2026-12-14
 ---
 
 Chaque année, les maximums des cotisations sur la paie changent au 1er janvier. Cette page réunit les taux et les maximums de 2027 que doit appliquer un employeur du Québec : Régime de rentes du Québec (RRQ), Régime québécois d'assurance parentale (RQAP), assurance-emploi, Fonds des services de santé (FSS), cotisation aux normes du travail et Fonds de développement et de reconnaissance des compétences de la main-d'œuvre (FDRCMO). Chaque chiffre vient de Revenu Québec, d'Emploi et Développement social Canada ou de l'Agence du revenu du Canada (ARC), cités en bas de page.
 
-*Mis à jour le 14 décembre 2026. Les chiffres de Revenu Québec visent les mesures annoncées avant le 11 décembre 2026. Cette page ne remplace pas votre logiciel de paie ni l'avis de votre comptable.*
+*Les chiffres de Revenu Québec visent les mesures annoncées avant le 11 décembre 2026. Cette page ne remplace pas votre logiciel de paie ni l'avis de votre comptable.*
 
 ## Les chiffres de 2027 en un coup d'œil
 

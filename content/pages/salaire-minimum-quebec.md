@@ -2,11 +2,17 @@
 title: "Salaire minimum au Québec : taux actuel (16,60 $), pourboire, hausse de 2027 et historique depuis 2018"
 titre_seo: "Salaire minimum au Québec : 16,60 $ l'heure, hausse de 2027"
 description: "Salaire minimum au Québec : 16,60 $ l'heure, 13,30 $ au pourboire. Hausse du 1er mai 2027 : ce qu'on sait. Exceptions, historique depuis 2018, coût pour l'employeur."
+court: "Salaire minimum au Québec"
+resume: "Taux en vigueur, pourboire, exceptions, historique et hausse de 2027."
+category: emploi
+ordre: 7
+date: 2026-12-15
+updated: 2026-12-15
 ---
 
 Le salaire minimum général au Québec est de **16,60 $ l'heure** depuis le 1er mai 2026. Pour les salariés au pourboire, il est de **13,30 $ l'heure**. Cette page donne les taux en vigueur, l'état de la hausse de 2027, les exceptions et l'historique, à partir des communiqués du gouvernement du Québec et de la CNESST.
 
-*Mis à jour le 15 décembre 2026. Le taux du 1er mai 2027 n'est pas encore annoncé, à notre connaissance.*
+*Le taux du 1er mai 2027 n'est pas encore annoncé, à notre connaissance.*
 
 ## Les taux en vigueur
 

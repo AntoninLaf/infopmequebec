@@ -31,6 +31,18 @@ Corps en Markdown : lead (2-3 phrases), sections ## (Qui est admissible? Combien
 ```
 Pas de section Sources ni d'avertissement dans le corps : le gabarit les ajoute.
 
+## Format d'un guide (`content/pages/`)
+Une page qui a un champ `category` est un **guide** : elle apparaît dans /guides/, dans sa rubrique, sur l'accueil (6 premiers) et au pied de page (7 premiers), et reçoit un sommaire, un schéma Article et des liens connexes. Champs en plus de `title`, `titre_seo` et `description` :
+```
+court: "Nom court du guide (menus, cartes, liens)"
+resume: "Une phrase pour la carte, environ 90 caractères."
+category: subventions | emploi | numerique | appels-offres | fiscalite | regles
+ordre: 1                  # position dans les listes, 1 = premier
+date: AAAA-MM-JJ          # première publication
+updated: AAAA-MM-JJ       # à changer à chaque mise à jour de fond : affichée sur la page et envoyée à Google
+```
+Ne jamais écrire « Mis à jour le … » en italique au début du texte : le build le refuse, la date vient de `updated`. Ne change `updated` que si le contenu a vraiment changé.
+
 ## Routine de chaque exécution
 1. `git pull`. Consulte les signalements des lecteurs : https://github.com/AntoninLaf/infopmequebec/issues (WebFetch). Pour chaque nouveau signalement, revérifie l'article à la source officielle : si l'erreur est réelle, corrige-la (et ajoute à la fin de l'article une ligne « Correction (date) : ... »). Ignore le pourriel et les messages hors sujet. Notifie Antonin seulement si le signalement mérite son attention (plainte d'un organisme, demande juridique, erreur importante, menace). Note chaque signalement traité dans le LOG. Lis ensuite `editorial/LOG.md`, `editorial/PLAN.md`, `editorial/SOURCES.md`, `editorial/STYLE.md`.
 2. **Mises à jour d'abord** : pour chaque article dont la date limite approche ou dont le programme a pu changer, revérifie la source. S'il y a un changement, modifie l'article, mets `updated` et `verified` à jour.
@@ -54,8 +66,8 @@ Pas de section Sources ni d'avertissement dans le corps : le gabarit les ajoute.
 
 ## SEO
 - Une intention de recherche claire par article (ex. « emplois d'été canada 2027 date limite »). Le titre et la description la ciblent.
-- Le gabarit génère automatiquement : schéma NewsArticle + BreadcrumbList, sitemap, sitemap news (articles de moins de 2 jours), RSS, canonical, calendrier des dates limites.
-- **Titre de recherche (`titre_seo`)** : champ facultatif, mais à remplir pour chaque nouvel article ou page dont le `title` dépasse 65 caractères. 50 à 65 caractères, commence par le nom ou le sigle du programme tel qu'on le cherche (« PSCE », « ESSOR volet 2 », « IRRT de DEC »), puis le chiffre clé. Il sert seulement à la balise `<title>` (le H1 garde le `title` complet). Uniquement des faits déjà dans l'article. Raison : Search Console (déc. 2026) montre des pages en 1re page de Google pour le sigle du programme, mais avec des titres de 100 à 140 caractères coupés par Google.
+- Le gabarit génère automatiquement : schémas (NewsArticle, Article, CollectionPage, BreadcrumbList), image de partage, espaces insécables, tableaux en fiches sur téléphone, articles connexes par sujet, archive /nouvelles/, index /guides/, sitemap avec les vraies dates de modification, sitemap news (articles de moins de 2 jours), RSS, canonical, calendrier des dates limites.
+- **Titre de recherche (`titre_seo`)** : champ facultatif, mais à remplir pour chaque nouvel article ou page dont le `title` dépasse 65 caractères. 50 à 65 caractères, commence par le nom ou le sigle du programme tel qu'on le cherche (« PSCE », « ESSOR volet 2 », « IRRT de DEC »), puis le chiffre clé. Il sert à la balise `<title>` et partout où l'article est listé (accueil, calendrier, rubriques, liens connexes) : il doit donc se comprendre seul. Le H1 garde le `title` complet. Le build affiche un AVERTISSEMENT si un titre de recherche ou une description est trop long : corrige-le. Uniquement des faits déjà dans l'article. Raison : Search Console (déc. 2026) montre des pages en 1re page de Google pour le sigle du programme, mais avec des titres de 100 à 140 caractères coupés par Google.
 - **Programmes récurrents** (Emplois d'été Canada, festivals, PSCE volet 2…) : à la nouvelle édition, mettre à jour l'article existant (même URL, nouveau titre, `updated`) plutôt que d'en créer un nouveau, pour garder son classement. Pour un nouveau programme récurrent, ne pas mettre l'année dans le slug.
 - **Search Console** : Antonin envoie un export au début de chaque mois, enregistré en CSV dans `editorial/gsc/AAAA-MM-JJ/`. Au rapport mensuel, lis-le : (1) pages en position 3 à 15 avec des impressions et peu ou pas de clics → retravaille `titre_seo` et `description`; (2) requêtes en position 8 à 30 → enrichis l'article ciblé (section qui répond à la requête, si la source officielle le permet) ou crée la page de référence manquante; (3) note l'évolution (clics, impressions, position moyenne) dans RAPPORTS.md.
 - **Au-delà des nouvelles** (demande d'Antonin, 2026-12-11) : le site doit aussi gagner sur les recherches permanentes des PME, pas seulement sur l'actualité. Chaque semaine, publie ou enrichis au moins **une ressource de référence** tirée de la file « Occasions SEO » de `editorial/PLAN.md` : calendriers (fiscal, dates limites), taux annuels (cotisations, salaire minimum), comparatifs de programmes, guides « comment » (démarrer, embaucher, exporter), lexiques, suivis de changements. Mêmes règles : sources officielles, vérification indépendante, mise à jour à la même URL chaque année (pas d'année dans le slug). Quand une occasion apparaît en veille ou dans Search Console, ajoute-la à la file. Ces pages vont dans `content/pages/` et sont reliées depuis les piliers et les articles liés.
@@ -81,7 +93,9 @@ Au premier passage de chaque mois : bilan dans `editorial/RAPPORTS.md` (articles
 
 ## Design (décidé par Antonin, ne pas changer sans son accord)
 - Style « média d'affaires de confiance » : sobre, éditorial, titres à empattement (Georgia), marine (#0f2a4a) avec accent or (#b8892b).
-- L'accueil commence par les prochaines dates limites (compte à rebours), puis les dernières nouvelles.
+- L'accueil commence par les prochaines dates limites (compte à rebours), puis les 10 dernières nouvelles, puis les guides.
+- Menu : Dates limites, Guides, Subventions, Emploi, Numérique, Fiscalité, Règles (`nav: true` dans `site.yml`).
+- L'or #b8892b sert aux filets, au logo et aux accents; pour du petit texte, utiliser #8a6414 (contraste suffisant). Toujours vérifier une modification du gabarit à 390 px de large : aucune page ne doit défiler de côté.
 - Aucun appel à l'action pour l'instant : pas d'infolettre, pas de publicité, pas de promotion d'Acteur Social.
 - Drapeau du Québec (image fournie par Antonin, `static/drapeau-quebec.png`, 180×120, 3 Ko) à gauche du titre dans l'en-tête et dans le pied de page, et icône du site (fleur de lys blanche sur bleu #003da5) : demandés par Antonin le 2026-11-13. Les fichiers d'icônes sont dans `static/`, copiés dans `docs/` par `build.py`.
 - Éditeur : ne pas nommer Acteur Social sur le site (pages, pied de page, données structurées) : demande d'Antonin, 2026-12-28. La page À propos décrit le site comme « un regroupement de propriétaires, d'experts et d'entrepreneurs du Québec » (formulation d'Antonin, qui confirme que des experts participent au projet). Ne pas ajouter de noms, de titres ni d'autres détails sur ces personnes sans qu'Antonin les fournisse.

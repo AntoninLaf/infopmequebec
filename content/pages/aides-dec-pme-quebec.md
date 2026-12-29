@@ -2,11 +2,17 @@
 title: "Aides de DEC pour les PME du Québec : les 5 programmes ouverts (IA, tarifs, défense, régions, Est de Montréal)"
 titre_seo: "Aides de DEC pour les PME du Québec : les 5 programmes ouverts"
 description: "Guide des programmes de Développement économique Canada (DEC) ouverts aux PME du Québec : IRIA, IRRT, IRID, MRC vulnérables, Est de Montréal. Taux et conditions."
+court: "Aides de DEC pour les PME"
+resume: "Les cinq programmes fédéraux ouverts : IA, tarifs, défense, régions et Est de Montréal."
+category: subventions
+ordre: 3
+date: 2026-11-27
+updated: 2026-12-28
 ---
 
 Développement économique Canada pour les régions du Québec (**DEC**) est l'agence fédérale de développement régional au Québec. Ce guide réunit les programmes de DEC qui acceptent en ce moment les demandes des PME et que la rédaction a analysés. Pour chacun, il indique la forme d'aide, le taux maximal, les conditions clés et l'échéance connue. Les détails et les sources officielles se trouvent dans l'article lié.
 
-*Mis à jour le 28 décembre 2026. Les taux, montants et dates proviennent des articles liés, vérifiés aux pages officielles de DEC à la date indiquée dans chacun.*
+*Les taux, montants et dates proviennent des articles liés, vérifiés aux pages officielles de DEC à la date indiquée dans chacun.*
 
 ## Les programmes de DEC ouverts aux PME
 

@@ -1,6 +1,6 @@
 ---
 title: À propos d'InfoPME Québec
-description: Qui publie InfoPME Québec, ce que le site couvre et comment les articles sont préparés.
+description: "InfoPME Québec suit les subventions, aides et dates limites des PME du Québec : qui publie le site, ce qu'il couvre, comment les articles sont préparés."
 ---
 
 **InfoPME Québec** suit l'actualité des subventions, programmes d'aide financière, appels d'offres et dates limites qui concernent les petites et moyennes entreprises du Québec.

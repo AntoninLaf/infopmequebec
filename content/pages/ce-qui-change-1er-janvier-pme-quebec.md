@@ -2,11 +2,17 @@
 title: "Ce qui change pour les PME du Québec au 1er janvier 2027 : cotisations, impôt, dividendes, TVQ et carburants"
 titre_seo: "1er janvier 2027 : ce qui change pour les PME du Québec"
 description: "Ce qui change au 1er janvier 2027 pour les PME du Québec : maximums RRQ, RQAP et AE, taux d'impôt de 2,2 %, dividendes, taxe sur les carburants, retour de la TVQ."
+court: "Ce qui change au 1er janvier 2027"
+resume: "Cotisations, impôt, dividendes, TVQ et carburants : les changements pour les PME."
+category: fiscalite
+ordre: 8
+date: 2026-12-21
+updated: 2026-12-21
 ---
 
 Chaque 1er janvier, les plafonds des cotisations sur la paie, les tables d'impôt et plusieurs mesures fiscales changent. Cette page réunit ce qui change pour une PME du Québec au tournant de 2027, avec la date d'entrée en vigueur et la source officielle de chaque mesure. Elle distingue ce qui s'applique déjà de ce qui est seulement annoncé.
 
-*Mis à jour le 21 décembre 2026. Cette page ne remplace pas votre logiciel de paie ni l'avis de votre comptable. Les chiffres de Revenu Québec visent les mesures annoncées avant le 11 décembre 2026.*
+*Cette page ne remplace pas votre logiciel de paie ni l'avis de votre comptable. Les chiffres de Revenu Québec visent les mesures annoncées avant le 11 décembre 2026.*
 
 ## Les changements en un coup d'œil
 

@@ -415,3 +415,10 @@
 ## 2026-12-28 (avec Antonin) — éditeur
 - Mention d'Acteur Social retirée de la page À propos et des données structurées de toutes les pages. Nouvelle formulation : média privé fondé par un entrepreneur de Montréal, pas un site gouvernemental.
 - À propos : formulation remplacée, à la demande d'Antonin, par « un regroupement de propriétaires, d'experts et d'entrepreneurs du Québec ». Antonin confirme que des experts participent au projet et à la vérification.
+
+## 2026-12-28 (soir, avec Antonin) — audit SEO et UI/UX
+- Trouvé et corrigé : 13 pages débordaient sur téléphone (tableaux; jusqu'à 364 px); compte à rebours trop long d'un jour et « dernier jour » jamais affiché; aucun schéma sur les guides, rubriques et le calendrier; aucune image de partage; guides, Fiscalité et Règles absents du menu; `lastmod` du sitemap toujours à la date du jour pour les pages; 23 titres au-delà de 75 caractères avec le nom du site; liens « À lire aussi » concentrés sur les articles récents; contraste insuffisant de l'or en petit texte; montants coupés en fin de ligne.
+- Nouveau : /guides/, /nouvelles/, sommaire dans les guides, pied de page en colonnes, pastille « Terminé » pour les dates passées, page 404 utile, avertissements SEO dans le build, vérification des ancres et des images.
+- Retiré : page vide /categorie/appels-offres/ (noindex, aucun lien). Elle reviendra seule au premier article de cette catégorie.
+- Texte des articles inchangé (comparaison automatique, 29 sur 29). Lighthouse mobile : 100 partout sur 4 gabarits (accessibilité 92-93 avant sur l'accueil et les articles).
+- Guides : date de mise à jour déplacée du texte vers `updated` (dates inchangées).

@@ -7,12 +7,14 @@ Lit content/ et écrit le site complet dans docs/ (servi par GitHub Pages).
 """
 import html
 import json
+import math
 import re
 import shutil
 import sys
 from datetime import date, datetime
 from email.utils import format_datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import markdown
 import yaml
@@ -22,6 +24,8 @@ CONTENT = ROOT / "content"
 OUT = ROOT / "docs"
 CONFIG = yaml.safe_load((ROOT / "site.yml").read_text(encoding="utf-8"))
 BASE = CONFIG["url"].rstrip("/")
+TZ = ZoneInfo("America/Toronto")
+TODAY = datetime.now(TZ).date()  # date de Montréal, pas celle du serveur (UTC)
 
 REQUIRED = ["title", "description", "date", "category", "sources", "verified"]
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
@@ -53,8 +57,52 @@ def read_md(path):
     if not m:
         sys.exit(f"ERREUR : front matter manquant dans {path}")
     meta = yaml.safe_load(m.group(1)) or {}
-    body = markdown.markdown(m.group(2), extensions=["tables", "attr_list", "sane_lists"])
+    md = markdown.Markdown(extensions=["tables", "attr_list", "sane_lists", "toc"],
+                           extension_configs={"toc": {"slugify": lambda v, sep: slugify(v)}})
+    body = responsive_tables(md.convert(m.group(2)))
+    meta["toc"] = [(t["id"], t["name"]) for t in md.toc_tokens if t["level"] == 2]
     return meta, body
+
+
+def iso(d):
+    """Date de publication ISO avec le bon décalage horaire de Montréal (été ou hiver)."""
+    return datetime(d.year, d.month, d.day, 8, tzinfo=TZ).isoformat()
+
+
+def responsive_tables(h):
+    """Tableaux lisibles sur téléphone : en fiches si les cellules sont longues, sinon défilement horizontal."""
+    def one(m):
+        t = m.group(0)
+        heads = [re.sub(r"<[^>]+>", "", x).strip() for x in re.findall(r"<th[^>]*>(.*?)</th>", t, re.S)]
+        cells = [re.sub(r"<[^>]+>", "", x) for x in re.findall(r"<td[^>]*>(.*?)</td>", t, re.S)]
+        long_cells = cells and sum(map(len, cells)) / len(cells) > 22
+        if len(heads) < 3 or (len(heads) == 3 and not long_cells):
+            return f'<div class="tw" tabindex="0" role="region" aria-label="Tableau">{t}</div>' if len(heads) > 2 else t
+
+        def row(r):
+            it = iter(heads)
+            return re.sub(r"<td([^>]*)>(.*?)</td>",
+                          lambda c: f'<td role="cell" data-label="{next(it, "")}"{c.group(1)}><div>{c.group(2)}</div></td>',
+                          r.group(0), flags=re.S).replace("<tr>", '<tr role="row">')
+        t = re.sub(r"<tr>.*?</tr>", row, t, flags=re.S)
+        t = t.replace("<th>", '<th role="columnheader" scope="col">')
+        return t.replace("<table>", '<table class="tc" role="table">', 1)
+    return re.sub(r"<table>.*?</table>", one, h, flags=re.S)
+
+
+NB = "\u00a0"
+
+
+def nbsp(h):
+    """Espaces insécables du français (50 %, 2 M$, 200 000 $, « », : ; ? !, 31 mars) dans le texte, jamais dans les balises."""
+    def fix(t):
+        t = re.sub(r" (?=[%$:;?!»¢])", NB, t)
+        t = t.replace("« ", "«" + NB)
+        t = re.sub(r"(?<=\d) (?=\d{3}(?!\d))", NB, t)
+        t = re.sub(r"(?<=\d) (?=(?:[MkG]\$|h\b))", NB, t)
+        return re.sub(rf"(?<=\d) (?=(?:{'|'.join(MOIS)})\b)|(?<=1er) (?=(?:{'|'.join(MOIS)})\b)", NB, t)
+    parts = re.split(r"(<script.*?</script>|<[^>]+>)", h, flags=re.S)
+    return "".join(x if x.startswith("<") else fix(x) for x in parts)
 
 
 def esc(s):
@@ -65,59 +113,89 @@ FLAG = '<img class="flag" src="/drapeau-quebec.png" alt="" width="45" height="30
 FLAG_FOOT = '<img class="flag-f" src="/drapeau-quebec.png" alt="Drapeau du Québec" width="27" height="18" loading="lazy">'
 
 CSS = """
-:root{--ink:#14171c;--muted:#5d6672;--line:#e2e5ea;--navy:#0f2a4a;--navy-2:#1d3d66;--gold:#b8892b;--gold-bg:#faf5ea;--paper:#fff}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--paper)}
-a{color:var(--navy-2)}a:hover{color:var(--gold)}
-.serif,h1,h2,h3,.brand{font-family:Georgia,"Times New Roman",serif}
+:root{--ink:#14171c;--muted:#5d6672;--line:#e2e5ea;--soft:#f4f6f9;--navy:#0f2a4a;--navy-2:#1d3d66;--gold:#b8892b;--gold-ink:#8a6414;--gold-bg:#faf5ea;--paper:#fff;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;font:17px/1.65 var(--sans);color:var(--ink);background:var(--paper);overflow-wrap:break-word}
+a{color:var(--navy-2);text-underline-offset:2px}a:hover{color:var(--gold-ink)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:2px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;z-index:9;background:#fff;padding:8px 14px}
+h1,h2,h3,.brand{font-family:var(--serif);text-wrap:pretty}
 .wrap{max-width:780px;margin:0 auto;padding:0 20px}
 .topbar{background:var(--navy);color:#cfd8e3;font-size:13px}.topbar .wrap{padding-top:6px;padding-bottom:6px;display:flex;justify-content:space-between;gap:12px}
 header.site{border-bottom:3px double var(--navy)}
-header.site .wrap{text-align:center;padding-top:22px;padding-bottom:0}
-.brand{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:38px;line-height:1;color:var(--navy);text-decoration:none;letter-spacing:-.02em}.brand b{font-weight:inherit}.brand span{color:var(--gold)}.flag{height:.8em;width:auto;flex:none;box-shadow:0 0 0 1px rgba(15,42,74,.25)}.flag-f{height:18px;width:auto;vertical-align:-3px;margin-right:8px;box-shadow:0 0 0 1px rgba(15,42,74,.25)}
-.tag{margin:6px 0 14px;color:var(--muted);font-size:14px;font-style:italic;font-family:Georgia,serif}
-nav.main{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 26px;border-top:1px solid var(--line);padding:10px 0}
-nav.main a{color:var(--ink);text-decoration:none;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}nav.main a:hover{color:var(--gold)}
+header.site .wrap{text-align:center;padding-top:22px}
+.brand{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:38px;line-height:1;color:var(--navy);text-decoration:none;letter-spacing:-.02em}.brand b{font-weight:inherit}.brand span{color:var(--gold)}.flag{height:.8em;width:auto;flex:none;box-shadow:0 0 0 1px rgba(15,42,74,.25)}
+.tag{margin:6px 0 14px;color:var(--muted);font:italic 14px var(--serif)}
+nav.main{display:flex;justify-content:center;flex-wrap:wrap;gap:0 22px;border-top:1px solid var(--line);padding:5px 0}
+nav.main a{color:var(--ink);text-decoration:none;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap;padding:6px 0 4px;border-bottom:2px solid transparent}nav.main a:hover{color:var(--gold-ink)}nav.main a[aria-current]{color:var(--navy);border-color:var(--gold)}
 main{padding:30px 0 48px}
-h1{font-size:34px;line-height:1.18;letter-spacing:-.01em;margin:.15em 0 .45em;color:var(--navy)}
-h2{font-size:24px;line-height:1.3;margin:1.8em 0 .5em;color:var(--navy)}h3{font-size:20px;margin:1.5em 0 .4em}
-.meta{color:var(--muted);font-size:14px}
-.kicker{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--gold);text-decoration:none}
-.section-title{font-family:system-ui,sans-serif;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--navy);border-bottom:2px solid var(--navy);padding-bottom:6px;margin:0 0 4px}
-.retenir{background:var(--gold-bg);border-left:4px solid var(--gold);padding:14px 18px;margin:22px 0;border-radius:2px}
-.retenir h2{margin:0 0 6px;font-size:17px}.retenir ul{margin:0;padding-left:20px}
-.deadline{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:13px;padding:2px 10px;border-radius:2px}
-table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:#f4f6f9;color:var(--navy)}
-.sources{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;font-size:15px}
-.disclaimer{font-size:14px;color:var(--muted);background:#f4f6f9;padding:12px 16px;border-radius:2px}
+h1{font-size:34px;line-height:1.18;letter-spacing:-.01em;margin:.15em 0 .45em;color:var(--navy)}h1.home{font-size:27px;margin-top:0}
+h2{font-size:24px;line-height:1.3;margin:1.8em 0 .5em;color:var(--navy)}h3{font-size:20px;line-height:1.35;margin:1.5em 0 .4em}
+.lead{font-size:18px;color:#333}
+.meta{color:var(--muted);font-size:14px;margin:0 0 12px}
+.kicker{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--gold-ink);text-decoration:none}a.kicker:hover{text-decoration:underline}
+.section-title{font:800 13px var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--navy);border-bottom:2px solid var(--navy);padding-bottom:8px;margin:44px 0 4px}.lead+.section-title{margin-top:28px}
+.deadline{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:13px;line-height:1.5;padding:3px 10px;border-radius:2px}.deadline.done{background:#e7eaef;color:#4a525d}
+.left{font-weight:700;color:var(--gold-ink)}.left.soon{color:#b42318}.deadline .left,.deadline .left.soon{color:#fff}
+.retenir{background:var(--gold-bg);border-left:4px solid var(--gold);padding:16px 20px;margin:22px 0;border-radius:2px}
+.retenir h2{margin:0 0 6px;font-size:18px}.retenir ul{margin:0;padding-left:20px}.retenir li+li{margin-top:6px}
+.toc{border:1px solid var(--line);border-top:3px solid var(--navy);padding:14px 20px;margin:22px 0;font-size:15px}.toc b{font-family:var(--serif);font-size:17px;color:var(--navy)}.toc ol{margin:6px 0 0;padding-left:20px;columns:2;column-gap:32px}.toc li{break-inside:avoid;padding:3px 0}
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px;line-height:1.5}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--soft);color:var(--navy)}
+.tw{overflow-x:auto;margin:16px 0}.tw table{margin:0}
+.sources{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;font-size:15px}.sources li{margin:4px 0}
+.disclaimer{font-size:14px;color:var(--muted);background:var(--soft);padding:12px 16px;border-radius:2px}
 ul.list{list-style:none;padding:0;margin:0}ul.list li{padding:18px 0;border-bottom:1px solid var(--line)}
-ul.list h2,ul.list h3{margin:4px 0 6px;font-size:21px;line-height:1.3}ul.list h2 a,ul.list h3 a{color:var(--ink);text-decoration:none}ul.list h2 a:hover,ul.list h3 a:hover{color:var(--navy-2)}
-ul.list p{margin:0;color:var(--muted);font-size:15px}
+ul.list h2,ul.list h3{margin:3px 0 5px;font-size:21px;line-height:1.3}ul.list h2 a,ul.list h3 a{color:var(--ink);text-decoration:none}ul.list h2 a:hover,ul.list h3 a:hover{color:var(--navy-2);text-decoration:underline}
+ul.list p{margin:0;color:var(--muted);font-size:15px;line-height:1.55}ul.list .meta{font-size:13px;margin:0}ul.list .deadline{margin-top:8px}
 .dl{list-style:none;padding:0;margin:0 0 8px}
 .dl li{display:grid;grid-template-columns:74px 1fr;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
 .dl .day{text-align:center;border:2px solid var(--navy);border-radius:2px;line-height:1.1;padding:6px 0}
-.dl .day b{display:block;font-family:Georgia,serif;font-size:28px;color:var(--navy)}.dl .day small{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.dl a.t{font-family:Georgia,serif;font-size:19px;font-weight:700;color:var(--ink);text-decoration:none;line-height:1.3}.dl a.t:hover{color:var(--navy-2)}
-.left{display:inline-block;margin-top:4px;font-size:13px;font-weight:700;color:var(--gold)}.left.soon{color:#b42318}
-.more{font-size:14px;font-weight:700;text-decoration:none}
-.lead{font-size:18px;color:#333}
-.cal td:first-child{white-space:nowrap;font-weight:600}
-footer.site{border-top:3px double var(--navy);color:var(--muted);font-size:14px;padding:24px 0 40px}
-footer.site a{color:var(--muted)}
-@media(max-width:560px){.topbar span:last-child{display:none}.lead{font-size:16px}.tag{display:none}body{font-size:16px}h1{font-size:27px}.brand{font-size:30px;gap:9px}.dl li{grid-template-columns:60px 1fr;gap:12px}.dl .day b{font-size:22px}}
+.dl .day b{display:block;font-family:var(--serif);font-size:28px;color:var(--navy)}.dl .day small{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.dl a.t{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--ink);text-decoration:none;line-height:1.3}.dl a.t:hover{color:var(--navy-2);text-decoration:underline}.dl p{margin:3px 0 0;font-size:14px;color:var(--muted)}
+.cards{list-style:none;padding:0;margin:16px 0;display:grid;grid-template-columns:1fr 1fr;gap:14px}.cards li{border:1px solid var(--line);border-top:3px solid var(--navy);padding:14px 16px;position:relative}.cards li:hover{border-top-color:var(--gold);background:var(--soft)}
+.cards a{font-family:var(--serif);font-size:18px;font-weight:700;line-height:1.3;color:var(--navy);text-decoration:none}.cards a::after{content:"";position:absolute;inset:0}.cards p{margin:6px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
+.arch{list-style:none;padding:0;margin:0}.arch li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);line-height:1.45}.arch time{color:var(--muted);font-size:14px;padding-top:2px}
+.rel{border-top:3px double var(--navy);margin-top:40px}.rel h2{font-size:20px;margin:22px 0 6px}.rel ul{padding-left:20px;margin:0}.rel li{padding:4px 0}
+.more{display:inline-block;padding:6px 0;font-size:15px;font-weight:700;text-decoration:none}.more:hover{text-decoration:underline}
+footer.site{border-top:3px double var(--navy);background:var(--soft);color:var(--muted);font-size:14px;padding:28px 0 36px}
+footer.site a{color:var(--navy-2);text-decoration:none}footer.site a:hover{text-decoration:underline}
+.fcols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:24px;margin:18px 0}.fcols b{display:block;color:var(--navy);font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}.fcols a{display:block;padding:4px 0}
+.flag-f{height:18px;width:auto;vertical-align:-3px;margin-right:8px;box-shadow:0 0 0 1px rgba(15,42,74,.25)}
+@media(max-width:640px){
+.topbar span:last-child,.tag{display:none}body{font-size:16px}main{padding-top:24px}.lead{font-size:16px}h1{font-size:27px}h1.home{font-size:25px}h2{font-size:22px}
+header.site .wrap{padding-top:18px}.brand{font-size:30px;gap:9px;margin-bottom:14px}nav.main{gap:0 16px}nav.main a{font-size:12px;letter-spacing:.03em;padding-top:8px}
+.dl li{grid-template-columns:60px 1fr;gap:12px;align-items:start}.dl .day b{font-size:22px}.dl a.t{font-size:17px}ul.list h2,ul.list h3{font-size:19px}
+.toc ol{columns:1}.cards{grid-template-columns:1fr}.fcols{grid-template-columns:1fr 1fr}.fcols div:first-child{grid-column:1/-1}.fcols a{padding:6px 0}.arch li{grid-template-columns:1fr;gap:0}
+.tc,.tc tbody,.tc tr,.tc td{display:block;border:0}.tc thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.tc tr{border:1px solid var(--line);border-top:3px solid var(--navy);margin-bottom:14px}.tc td{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding:8px 12px;border-bottom:1px solid var(--line)}.tc td:last-child{border-bottom:0}
+.tc td::before{content:attr(data-label);font-size:13px;font-weight:700;color:var(--muted)}.tc td:first-child{display:block;background:var(--soft);font-weight:700}.tc td:first-child::before{content:none}
+}
+@media print{.topbar,nav.main,footer.site,.rel,.toc{display:none}body{font-size:12pt}}
 """
 
+# Compte à rebours en jours de calendrier, à l'heure de Montréal (0 = dernier jour)
+COUNTDOWN = """<script>(function(){var t=Date.parse(new Date().toLocaleDateString('sv-SE',{timeZone:'America/Toronto'}));document.querySelectorAll('[data-deadline]').forEach(function(e){var n=Math.round((Date.parse(e.dataset.deadline)-t)/864e5);e.textContent=' · '+(n<0?'terminé':n===0?"c'est aujourd'hui":n===1?'il reste 1 jour':'il reste '+n+' jours');if(n<=7)e.classList.add('soon')})})()</script>"""
 
-def layout(title, description, path, body, *, schema=None, og_type="website", noindex=False, seo_title=None):
+GUIDES = []  # rempli par build() avant l'écriture des pages
+
+
+def layout(title, description, path, body, *, schema=None, og_type="website", noindex=False, seo_title=None, active=None):
     url = BASE + path
-    cats = "".join(
-        f'<a href="/categorie/{c["slug"]}/">{esc(c.get("short", c["name"]))}</a>' for c in CONFIG["categories"] if c.get("nav")
-    )
+    active = active or path
+    links = [("/calendrier/", "Dates limites"), ("/guides/", "Guides")] + [
+        (f"/categorie/{c['slug']}/", c.get("short", c["name"])) for c in CONFIG["categories"] if c.get("nav")]
+    nav = "".join(f'<a href="{h}"{" aria-current=" + chr(34) + "page" + chr(34) if h == active else ""}>{esc(n)}</a>' for h, n in links)
     t = seo_title or title  # titre_seo : titre court pour <title> (Google coupe vers 60 caractères)
-    full_title = t if path == "/" else f"{t} | {CONFIG['name']}"
+    suffix = f" | {CONFIG['name']}"
+    full_title = t if path == "/" or len(t + suffix) > 65 else t + suffix
+    if schema:
+        schema = {"@context": "https://schema.org", "@graph": schema}
     schema_tag = (
         f'<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>' if schema else ""
     )
+    fguides = "".join(f'<a href="{g["path"]}">{esc(g["court"])}</a>' for g in GUIDES[:7])
+    fcats = "".join(f'<a href="{h}">{esc(n)}</a>' for h, n in links if h.startswith("/categorie/"))
+    script = COUNTDOWN if "data-deadline" in body else ""
     return f"""<!doctype html>
 <html lang="fr-CA">
 <head>
@@ -130,10 +208,14 @@ def layout(title, description, path, body, *, schema=None, og_type="website", no
 <meta property="og:site_name" content="{esc(CONFIG['name'])}">
 <meta property="og:locale" content="fr_CA">
 <meta property="og:type" content="{og_type}">
-<meta property="og:title" content="{esc(title)}">
+<meta property="og:title" content="{esc(t)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{url}">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{BASE}/partage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{esc(CONFIG['name'])} — {esc(CONFIG['tagline'])}">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="{esc(CONFIG['name'])}" href="/feed.xml">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -143,20 +225,24 @@ def layout(title, description, path, body, *, schema=None, og_type="website", no
 {schema_tag}
 </head>
 <body>
+<a class="skip" href="#contenu">Aller au contenu</a>
 <div class="topbar"><div class="wrap"><span>Subventions · Programmes d'aide · Dates limites</span><span>Sources officielles vérifiées</span></div></div>
 <header class="site"><div class="wrap">
 <a class="brand" href="/">{FLAG}<b>InfoPME<span> Québec</span></b></a>
 <p class="tag">{esc(CONFIG['tagline'])}</p>
-<nav class="main"><a href="/calendrier/">Dates limites</a>{cats}</nav>
+<nav class="main" aria-label="Navigation principale">{nav}</nav>
 </div></header>
-<main><div class="wrap">
-{body}
+<main id="contenu"><div class="wrap">
+{nbsp(body)}
 </div></main>
 <footer class="site"><div class="wrap">
 <p>{FLAG_FOOT}<strong>{esc(CONFIG['name'])}</strong> — {esc(CONFIG['tagline'])}</p>
-<p><a href="/subventions-pme-quebec/">Guide des subventions pour PME</a> · <a href="/a-propos/">À propos</a> · <a href="/politique-editoriale/">Politique éditoriale</a> · <a href="/corrections/">Corrections et contact</a> · <a href="/feed.xml">RSS</a></p>
+<div class="fcols"><div><b>Guides</b>{fguides}<a href="/guides/">Tous les guides</a></div>
+<div><b>Rubriques</b><a href="/calendrier/">Dates limites</a><a href="/nouvelles/">Toutes les nouvelles</a>{fcats}</div>
+<div><b>Le site</b><a href="/a-propos/">À propos</a><a href="/politique-editoriale/">Politique éditoriale</a><a href="/corrections/">Corrections et contact</a><a href="/feed.xml">Fil RSS</a></div></div>
 <p>Information générale seulement. Vérifiez toujours les conditions auprès de l'organisme responsable avant de déposer une demande.</p>
 </div></footer>
+{script}
 </body>
 </html>
 """
@@ -173,10 +259,36 @@ def write(path, content):
 def org_schema():
     return {
         "@type": "NewsMediaOrganization",
+        "@id": BASE + "/#organisation",
         "name": CONFIG["name"],
+        "alternateName": CONFIG["autres_noms"],
         "url": BASE + "/",
+        "logo": {"@type": "ImageObject", "url": BASE + "/logo.png", "width": 512, "height": 512},
         "publishingPrinciples": BASE + "/politique-editoriale/",
         "correctionsPolicy": BASE + "/corrections/",
+    }
+
+
+def crumbs(*items):
+    """Fil d'Ariane schema.org : crumbs((nom, chemin), ...), Accueil ajouté automatiquement."""
+    return {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i, "name": n, "item": BASE + p}
+        for i, (n, p) in enumerate([("Accueil", "/"), *items], 1)]}
+
+
+def article_schema(kind, a, section):
+    return {
+        "@type": kind,
+        "headline": a["title"] if len(a["title"]) <= 110 else a["court"],
+        "description": a["description"],
+        "image": [BASE + "/partage.png"],
+        "datePublished": iso(a["date"]),
+        "dateModified": iso(a["updated"]),
+        "inLanguage": "fr-CA",
+        "mainEntityOfPage": BASE + a["path"],
+        "articleSection": section,
+        "author": {"@type": "Organization", "name": "La rédaction d'InfoPME Québec", "url": BASE + "/a-propos/"},
+        "publisher": org_schema(),
     }
 
 
@@ -200,6 +312,7 @@ def load_articles():
             meta["deadline"] = to_date(meta["deadline"])
         meta["path"] = f"/{meta['slug']}/"
         meta["body"] = body
+        meta["court"] = meta.get("titre_seo") or meta["title"]  # titre des listes, du calendrier et des liens connexes
         arts.append(meta)
     slugs = [a["slug"] for a in arts]
     dupes = {s for s in slugs if slugs.count(s) > 1}
@@ -208,8 +321,74 @@ def load_articles():
     return sorted(arts, key=lambda a: (a["date"], a["updated"]), reverse=True)
 
 
+def load_pages():
+    """Pages fixes. Une page qui a une `category` est un guide : `court`, `date` et `updated` sont alors obligatoires."""
+    cat_slugs = {c["slug"] for c in CONFIG["categories"]}
+    pages = []
+    for p in sorted((CONTENT / "pages").glob("*.md")):
+        meta, body = read_md(p)
+        need = ["title", "description"] + (["court", "date", "updated"] if meta.get("category") else [])
+        missing = [k for k in need if not meta.get(k)]
+        if missing:
+            sys.exit(f"ERREUR : {p.name} — champs manquants : {missing}")
+        meta["path"], meta["body"], meta["guide"] = f"/{p.stem}/", body, bool(meta.get("category"))
+        if meta["guide"]:
+            if meta["category"] not in cat_slugs:
+                sys.exit(f"ERREUR : {p.name} — catégorie inconnue {meta['category']}")
+            if re.search(r"<p><em>Mis à jour le", body):
+                sys.exit(f"ERREUR : {p.name} — la date de mise à jour va dans le champ `updated`, pas dans le texte")
+            meta["date"], meta["updated"] = to_date(meta["date"]), to_date(meta["updated"])
+        pages.append(meta)
+    return pages
+
+
 def cat(slug):
     return next(c for c in CONFIG["categories"] if c["slug"] == slug)
+
+
+def badge(a):
+    """Pastille de date limite : en gris une fois la date passée."""
+    if not a.get("deadline"):
+        return ""
+    if a["deadline"] < TODAY:
+        return f'<span class="deadline done">Terminé depuis le {fr_date(a["deadline"])}</span>'
+    return f'<span class="deadline">Date limite : {fr_date(a["deadline"])}<span class="left" data-deadline="{a["deadline"]}"></span></span>'
+
+
+STOP = set("le la les de des du un une et en au aux pour par sur dans d l à a qu que qui est ce ne pas plus jusqu ou avec entreprise "
+           "entreprises pme québec projet projets programme programmes aide 2026 2027 année date limite".split())
+
+
+def related_articles(a, arts, n=4):
+    """Articles les plus proches par le sujet (mots rares en commun), avec un léger avantage à la même catégorie."""
+    if not hasattr(related_articles, "idf"):
+        toks = {x["slug"]: set(re.findall(r"[a-zà-ÿ0-9]{2,}", f"{x['title']} {x['court']} {x['description']} {' '.join(x.get('retenir') or [])}".lower())) - STOP for x in arts}
+        df = {}
+        for t in toks.values():
+            for w in t:
+                df[w] = df.get(w, 0) + 1
+        related_articles.idf = {w: math.log(len(arts) / c) for w, c in df.items()}
+        related_articles.toks = toks
+    T, idf = related_articles.toks, related_articles.idf
+    norm = lambda t: math.sqrt(sum(idf[w] ** 2 for w in t)) or 1
+
+    def score(x):
+        A, B = T[a["slug"]], T[x["slug"]]
+        return (sum(idf[w] ** 2 for w in A & B) / (norm(A) * norm(B)) + (0.1 if x["category"] == a["category"] else 0)
+                - (0.05 if x.get("deadline") and x["deadline"] < TODAY else 0))
+    return sorted((x for x in arts if x["slug"] != a["slug"]), key=score, reverse=True)[:n]
+
+
+def rel_block(a, arts):
+    """Guides qui citent l'article (sinon guides de la même catégorie), puis articles proches."""
+    guides = [g for g in GUIDES if g["path"] != a["path"] and f'href="{a["path"]}"' in g["body"]]
+    guides += [g for g in GUIDES if g not in guides and g["path"] != a["path"] and g["category"] == a["category"]]
+    out = '<nav class="rel" aria-label="À lire aussi">'
+    if guides:
+        out += "<h2>Guides pratiques</h2><ul>" + "".join(f'<li><a href="{g["path"]}">{esc(g["court"])}</a></li>' for g in guides[:3]) + "</ul>"
+    if arts:
+        out += "<h2>À lire aussi</h2><ul>" + "".join(f'<li><a href="{x["path"]}">{esc(x["court"])}</a></li>' for x in arts) + "</ul>"
+    return out + "</nav>"
 
 
 def article_page(a, arts):
@@ -218,26 +397,16 @@ def article_page(a, arts):
     if a.get("retenir"):
         items = "".join(f"<li>{markdown.markdown(x)[3:-4]}</li>" for x in a["retenir"])
         retenir = f'<aside class="retenir"><h2>Ce qu\'il faut retenir</h2><ul>{items}</ul></aside>'
-    dl = (
-        f' · <span class="deadline">Date limite : {fr_date(a["deadline"])}</span>'
-        if a.get("deadline") else ""
-    )
-    upd = f" · Mis à jour le {fr_date(a['updated'])}" if a["updated"] != a["date"] else ""
+    upd = f" · Mis à jour le <time datetime=\"{a['updated']}\">{fr_date(a['updated'])}</time>" if a["updated"] != a["date"] else ""
+    dl = f"<p>{badge(a)}</p>" if a.get("deadline") else ""
     srcs = "".join(
         f'<li><a href="{esc(s["url"])}" rel="noopener">{esc(s["name"])}</a></li>' for s in a["sources"]
     )
-    related = [x for x in arts if x["slug"] != a["slug"] and x["category"] == a["category"]][:4]
-    if len(related) < 3:
-        related += [x for x in arts if x["slug"] != a["slug"] and x not in related][: 3 - len(related)]
-    rel_html = ""
-    if related:
-        rel_html = "<h2>À lire aussi</h2><ul>" + "".join(
-            f'<li><a href="{x["path"]}">{esc(x["title"])}</a></li>' for x in related
-        ) + "</ul>"
     body = f"""<article>
 <a class="kicker" href="/categorie/{c['slug']}/">{esc(c['name'])}</a>
 <h1>{esc(a['title'])}</h1>
-<p class="meta">Par <a href="/a-propos/">La rédaction</a> · Publié le <time datetime="{a['date']}">{fr_date(a['date'])}</time>{upd}{dl}</p>
+<p class="meta">Par <a href="/a-propos/">La rédaction</a> · Publié le <time datetime="{a['date']}">{fr_date(a['date'])}</time>{upd}</p>
+{dl}
 {retenir}
 {a['body']}
 <div class="sources">
@@ -245,141 +414,193 @@ def article_page(a, arts):
 <ul>{srcs}</ul>
 <p class="disclaimer">Information à titre indicatif. Vérifiez les conditions auprès de l'organisme responsable avant de déposer une demande. Une erreur? <a href="/corrections/">Signalez-la</a>.</p>
 </div>
-{rel_html}
-</article>"""
-    schema = {
-        "@context": "https://schema.org",
-        "@graph": [
-            {
-                "@type": "NewsArticle",
-                "headline": a["title"][:110],
-                "description": a["description"],
-                "datePublished": f"{a['date']}T08:00:00-05:00",
-                "dateModified": f"{a['updated']}T08:00:00-05:00",
-                "inLanguage": "fr-CA",
-                "mainEntityOfPage": BASE + a["path"],
-                "articleSection": c["name"],
-                "author": {"@type": "Organization", "name": "La rédaction d'InfoPME Québec", "url": BASE + "/a-propos/"},
-                "publisher": org_schema(),
-            },
-            {
-                "@type": "BreadcrumbList",
-                "itemListElement": [
-                    {"@type": "ListItem", "position": 1, "name": "Accueil", "item": BASE + "/"},
-                    {"@type": "ListItem", "position": 2, "name": c["name"], "item": f"{BASE}/categorie/{c['slug']}/"},
-                    {"@type": "ListItem", "position": 3, "name": a["title"], "item": BASE + a["path"]},
-                ],
-            },
-        ],
-    }
-    write(a["path"], layout(a["title"], a["description"], a["path"], body, schema=schema, og_type="article", seo_title=a.get("titre_seo")))
+</article>
+{rel_block(a, related_articles(a, arts))}"""
+    sec = f"/categorie/{c['slug']}/"
+    schema = [article_schema("NewsArticle", a, c["name"]), crumbs((c["name"], sec), (a["court"], a["path"]))]
+    write(a["path"], layout(a["title"], a["description"], a["path"], body, schema=schema, og_type="article",
+                            seo_title=a.get("titre_seo"), active=sec))
 
 
-def list_html(arts, h="h2"):
+def fixed_page(m, arts):
+    if not m["guide"]:
+        kind = {"/a-propos/": "AboutPage", "/corrections/": "ContactPage"}.get(m["path"], "WebPage")
+        schema = [{"@type": kind, "name": m["title"], "url": BASE + m["path"], "inLanguage": "fr-CA", "publisher": org_schema()},
+                  crumbs((m["title"], m["path"]))]
+        body = f"<h1>{esc(m['title'])}</h1>{m['body']}"
+        return write(m["path"], layout(m["title"], m["description"], m["path"], body, schema=schema, seo_title=m.get("titre_seo")))
+    toc = ""
+    if len(m["toc"]) >= 4:
+        toc = '<nav class="toc" aria-label="Sommaire"><b>Dans ce guide</b><ol>' + "".join(
+            f'<li><a href="#{i}">{n}</a></li>' for i, n in m["toc"]) + "</ol></nav>"
+    i = m["body"].find("<h2")  # le sommaire vient après l'introduction
+    inner = m["body"][:i] + toc + m["body"][i:] if i > 0 else toc + m["body"]
+    linked = [a for a in arts if f'href="{a["path"]}"' in m["body"]]
+    extra = [] if len(linked) >= 4 else [a for a in arts if a["category"] == m["category"] and a not in linked][:4]
+    body = f"""<article>
+<a class="kicker" href="/guides/">Guide pratique</a>
+<h1>{esc(m['title'])}</h1>
+<p class="meta">Par <a href="/a-propos/">La rédaction</a> · Mis à jour le <time datetime="{m['updated']}">{fr_date(m['updated'])}</time></p>
+{inner}
+<p class="disclaimer">Information à titre indicatif. Vérifiez les conditions auprès de l'organisme responsable. Une erreur? <a href="/corrections/">Signalez-la</a>.</p>
+</article>
+{rel_block(m, extra)}"""
+    schema = [article_schema("Article", m, "Guides"), crumbs(("Guides", "/guides/"), (m["court"], m["path"]))]
+    write(m["path"], layout(m["title"], m["description"], m["path"], body, schema=schema, og_type="article",
+                            seo_title=m.get("titre_seo"), active="/guides/"))
+
+
+def list_html(arts, h="h2", kicker=True):
     out = []
     for a in arts:
         c = cat(a["category"])
-        dl = f' · <span class="deadline">Date limite : {fr_date(a["deadline"])}</span>' if a.get("deadline") else ""
+        k = f'<a class="kicker" href="/categorie/{c["slug"]}/">{esc(c.get("short", c["name"]))}</a> · ' if kicker else ""
+        b = badge(a)
         out.append(
-            f'<li><a class="kicker" href="/categorie/{c["slug"]}/">{esc(c["name"])}</a>'
-            f'<{h}><a href="{a["path"]}">{esc(a["title"])}</a></{h}>'
-            f'<p>{fr_date(a["date"])}{dl} — {esc(a["description"])}</p></li>'
+            f'<li><p class="meta">{k}<time datetime="{a["date"]}">{fr_date(a["date"])}</time></p>'
+            f'<{h}><a href="{a["path"]}">{esc(a["court"])}</a></{h}>'
+            f'<p>{esc(a["description"])}</p>{b}</li>'
         )
     return '<ul class="list">' + "".join(out) + "</ul>"
+
+
+MOIS_C = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
+
+
+def deadlines_html(L):
+    return '<ul class="dl">' + "".join(
+        f'<li><div class="day" aria-hidden="true"><b>{a["deadline"].day}</b><small>{MOIS_C[a["deadline"].month-1]}</small></div>'
+        f'<div><a class="t" href="{a["path"]}">{esc(a["court"])}</a>'
+        f'<p><time datetime="{a["deadline"]}">{fr_date(a["deadline"])}</time><span class="left" data-deadline="{a["deadline"]}"></span></p></div></li>'
+        for a in L) + "</ul>"
+
+
+def cards_html(guides):
+    return '<ul class="cards">' + "".join(
+        f'<li><a href="{g["path"]}">{esc(g["court"])}</a><p>{esc(g.get("resume") or g["description"])}</p></li>' for g in guides) + "</ul>"
+
+
+def collection_schema(name, description, path, items, *parents):
+    return [{"@type": "CollectionPage", "name": name, "description": description, "url": BASE + path, "inLanguage": "fr-CA",
+             "publisher": org_schema(),
+             "mainEntity": {"@type": "ItemList", "itemListElement": [
+                 {"@type": "ListItem", "position": i, "url": BASE + x["path"], "name": x["court"]} for i, x in enumerate(items, 1)]}},
+            crumbs(*parents, (name, path))]
 
 
 def build():
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
-    for f in (ROOT / "static").glob("*"):  # icônes (favicon, apple-touch-icon)
+    for f in (ROOT / "static").glob("*"):  # icônes, logo, image de partage
         shutil.copy(f, OUT / f.name)
-    arts = load_articles()
-    today = date.today()
+    arts, pages = load_articles(), load_pages()
+    GUIDES[:] = sorted([m for m in pages if m["guide"]], key=lambda m: (m.get("ordre", 99), m["path"]))
+    today = TODAY
+    newest = lambda L: max((x["updated"] for x in L), default=None)
 
     for a in arts:
         article_page(a, arts)
+    for m in pages:
+        fixed_page(m, arts)
 
-    # Accueil : dates limites d'abord
-    MOIS_C = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
-    upcoming = sorted([a for a in arts if a.get("deadline") and a["deadline"] >= today], key=lambda a: a["deadline"])[:6]
-    if upcoming:
-        up_html = '<h2 class="section-title">Prochaines dates limites</h2><ul class="dl">' + "".join(
-            f'<li><div class="day"><b>{a["deadline"].day}</b><small>{MOIS_C[a["deadline"].month-1]}</small></div>'
-            f'<div><a class="t" href="{a["path"]}">{esc(a["title"])}</a><br>'
-            f'<span class="left" data-deadline="{a["deadline"]}"></span></div></li>' for a in upcoming
-        ) + '</ul><p><a class="more" href="/calendrier/">Voir tout le calendrier →</a></p>'
-    else:
-        up_html = '<p>Aucune date limite à venir pour le moment.</p>'
-    countdown = """<script>document.querySelectorAll('[data-deadline]').forEach(function(e){var d=new Date(e.dataset.deadline+'T23:59:00'),n=Math.ceil((d-new Date())/864e5);if(n<0){e.textContent='Terminé';return}e.textContent=n===0?'Dernier jour':n===1?'Il reste 1 jour':'Il reste '+n+' jours';if(n<=7)e.classList.add('soon')})</script>"""
-    home = f"""<h1 class="serif" style="font-size:26px;margin-top:0">Les subventions et programmes d'aide pour les PME du Québec, avant la date limite</h1>
-<p class="lead">{esc(CONFIG['intro'])}</p>
-{up_html}
-<h2 class="section-title" style="margin-top:40px">Dernières nouvelles</h2>
-{list_html(arts[:30], "h3")}
-{countdown}"""
-    home_schema = {"@context": "https://schema.org", "@graph": [
-        {"@type": "WebSite", "name": CONFIG["name"], "url": BASE + "/", "inLanguage": "fr-CA"}, org_schema()]}
-    write("/", layout(CONFIG["name"] + " — " + CONFIG["tagline"], CONFIG["description"], "/", home, schema=home_schema))
-
-    # Catégories
-    for c in CONFIG["categories"]:
-        items = [a for a in arts if a["category"] == c["slug"]]
-        body = f"<h1>{esc(c['name'])}</h1><p>{esc(c['description'])}</p>" + (
-            list_html(items) if items else "<p>Aucun article pour le moment.</p>")
-        write(f"/categorie/{c['slug']}/", layout(c["name"], c["description"], f"/categorie/{c['slug']}/", body,
-                                                 noindex=not items))
-
-    # Calendrier des dates limites
     future = sorted([a for a in arts if a.get("deadline") and a["deadline"] >= today], key=lambda a: a["deadline"])
     past = sorted([a for a in arts if a.get("deadline") and a["deadline"] < today], key=lambda a: a["deadline"], reverse=True)
-    rows = lambda L: "".join(
-        f'<tr><td>{fr_date(a["deadline"])}</td><td><a href="{a["path"]}">{esc(a["title"])}</a></td></tr>' for a in L)
-    cal = (f"<h1>Calendrier des dates limites pour les PME du Québec</h1>"
-           f"<p>Les prochaines dates limites des subventions, programmes d'aide et appels de projets couverts par InfoPME Québec, "
-           f"de la plus proche à la plus lointaine. Mis à jour le {fr_date(today)}.</p>"
-           + (f'<table class="cal"><thead><tr><th>Date limite</th><th>Programme</th></tr></thead><tbody>{rows(future)}</tbody></table>'
-              if future else "<p>Aucune date limite à venir pour le moment.</p>")
-           + (f'<h2>Dates limites passées</h2><table class="cal"><tbody>{rows(past)}</tbody></table>' if past else "")
-           + '<p>Pour les échéances fiscales et administratives de l\'année (T4 et relevés 1, impôt, CNESST), voir le <a href="/calendrier-fiscal-pme-quebec/">calendrier fiscal 2027 des PME du Québec</a>.</p>')
-    write("/calendrier/", layout("Calendrier des dates limites — subventions PME Québec",
-                                 "Toutes les prochaines dates limites des subventions et programmes d'aide pour les PME du Québec, en un seul calendrier.",
-                                 "/calendrier/", cal))
 
-    # Pages fixes
-    pages = []
-    for p in sorted((CONTENT / "pages").glob("*.md")):
-        meta, body = read_md(p)
-        path = f"/{p.stem}/"
-        write(path, layout(meta["title"], meta["description"], path, f"<h1>{esc(meta['title'])}</h1>{body}", seo_title=meta.get("titre_seo")))
-        pages.append(path)
+    # Accueil : dates limites d'abord, puis nouvelles, puis guides
+    up_html = (deadlines_html(future[:6]) + '<a class="more" href="/calendrier/">Voir tout le calendrier →</a>'
+               if future else "<p>Aucune date limite à venir pour le moment.</p>")
+    home = f"""<h1 class="home">Les subventions et programmes d'aide pour les PME du Québec, avant la date limite</h1>
+<p class="lead">{esc(CONFIG['intro'])}</p>
+<h2 class="section-title">Prochaines dates limites</h2>
+{up_html}
+<h2 class="section-title">Dernières nouvelles</h2>
+{list_html(arts[:10], "h3")}
+<p><a class="more" href="/nouvelles/">Toutes les nouvelles →</a></p>
+<h2 class="section-title">Guides pratiques</h2>
+{cards_html(GUIDES[:6])}
+<a class="more" href="/guides/">Tous les guides →</a>"""
+    home_schema = [{"@type": "WebSite", "@id": BASE + "/#site", "name": CONFIG["name"], "alternateName": CONFIG["autres_noms"],
+                    "url": BASE + "/", "inLanguage": "fr-CA", "publisher": {"@id": BASE + "/#organisation"}}, org_schema()]
+    write("/", layout(CONFIG["titre_accueil"], CONFIG["description"], "/", home, schema=home_schema))
 
-    write("/404.html", layout("Page introuvable", "Page introuvable.", "/404.html",
-                              '<h1>Page introuvable</h1><p><a href="/">Retour à l\'accueil</a></p>', noindex=True))
+    # Catégories (une catégorie sans article n'a pas de page)
+    cats = [c for c in CONFIG["categories"] if any(a["category"] == c["slug"] for a in arts)]
+    for c in cats:
+        items = [a for a in arts if a["category"] == c["slug"]]
+        gs = [g for g in GUIDES if g["category"] == c["slug"]]
+        path = f"/categorie/{c['slug']}/"
+        body = f"<h1>{esc(c['name'])}</h1><p class=\"lead\">{esc(c['description'])}</p>" + (
+            f'<h2 class="section-title">Guides pratiques</h2>{cards_html(gs)}' if gs else "") + (
+            f'<h2 class="section-title">Nouvelles</h2>{list_html(items, "h3", kicker=False)}')
+        write(path, layout(c["name"], c["description"], path, body, seo_title=c.get("titre_seo"),
+                           schema=collection_schema(c["name"], c["description"], path, gs + items)))
 
-    # Sitemaps
-    urls = [("/", today)] + [(a["path"], a["updated"]) for a in arts] + [("/calendrier/", today)] + \
-           [(f"/categorie/{c['slug']}/", today) for c in CONFIG["categories"] if any(a["category"] == c["slug"] for a in arts)] + \
-           [(p, today) for p in pages]
+    # Guides
+    gd = "Les guides de référence d'InfoPME Québec, tenus à jour : subventions par programme, calendrier fiscal, cotisations, salaire minimum, sigles et révision des aides."
+    write("/guides/", layout("Guides pratiques pour les PME du Québec", gd, "/guides/",
+                             f'<h1>Guides pratiques pour les PME du Québec</h1><p class="lead">{gd}</p>{cards_html(GUIDES)}',
+                             schema=collection_schema("Guides", gd, "/guides/", GUIDES)))
+
+    # Toutes les nouvelles, par mois
+    nd = "Toutes les nouvelles d'InfoPME Québec sur les subventions, programmes d'aide, règles et mesures fiscales qui touchent les PME, classées par mois."
+    nb, month = f'<h1>Toutes les nouvelles</h1><p class="lead">{nd}</p>', None
+    for a in arts:
+        k = (a["date"].year, a["date"].month)
+        if k != month:
+            nb += ("</ul>" if month else "") + f'<h2 class="section-title">{MOIS[k[1]-1]} {k[0]}</h2><ul class="arch">'
+            month = k
+        nb += f'<li><time datetime="{a["date"]}">{fr_date(a["date"]).rsplit(" ", 1)[0]}</time><a href="{a["path"]}">{esc(a["court"])}</a></li>'
+    write("/nouvelles/", layout("Toutes les nouvelles pour les PME du Québec", nd, "/nouvelles/", nb + "</ul>",
+                                schema=collection_schema("Toutes les nouvelles", nd, "/nouvelles/", arts)))
+
+    # Calendrier des dates limites : aussi la page « calendrier des subventions [année] »
+    year = future[0]["deadline"].year if future else today.year
+    cd = f"Calendrier {year} des subventions et programmes d'aide pour les PME du Québec : toutes les prochaines dates limites de dépôt, de la plus proche à la plus lointaine."
+    cal_upd = newest(future + past) or today
+    cal = (f"<h1>Calendrier {year} des dates limites pour les PME du Québec</h1>"
+           f'<p class="meta">Mis à jour le <time datetime="{cal_upd}">{fr_date(cal_upd)}</time></p>'
+           f'<p class="lead">Les prochaines dates limites des subventions, programmes d\'aide et appels de projets couverts par InfoPME Québec, '
+           f"de la plus proche à la plus lointaine.</p>"
+           + '<h2 class="section-title">À venir</h2>'
+           + (deadlines_html(future) if future else "<p>Aucune date limite à venir pour le moment.</p>")
+           + '<h2 class="section-title">Aussi utile</h2><ul>'
+             '<li>Beaucoup de programmes acceptent les demandes en continu : voir le <a href="/subventions-pme-quebec/">guide des subventions pour PME</a>.</li>'
+             '<li>Échéances fiscales et administratives (T4 et relevés 1, impôt, CNESST) : voir le <a href="/calendrier-fiscal-pme-quebec/">calendrier fiscal des PME du Québec</a>.</li></ul>'
+           + ('<h2 class="section-title">Dates limites passées</h2><ul class="arch">' + "".join(
+               f'<li><time datetime="{a["deadline"]}">{fr_date(a["deadline"])}</time><a href="{a["path"]}">{esc(a["court"])}</a></li>' for a in past) + "</ul>" if past else ""))
+    write("/calendrier/", layout(f"Calendrier {year} des dates limites", cd, "/calendrier/", cal,
+                                 seo_title=f"Calendrier des subventions {year} pour PME : dates limites",
+                                 schema=collection_schema("Calendrier des dates limites", cd, "/calendrier/", future)))
+
+    write("/404.html", layout("Page introuvable", "Cette page n'existe pas ou a été déplacée.", "/404.html",
+                              '<h1>Page introuvable</h1><p class="lead">Cette page n\'existe pas ou a été déplacée. Ces pages pourraient vous aider :</p>'
+                              + cards_html(GUIDES[:4]) + '<p><a class="more" href="/calendrier/">Prochaines dates limites →</a><br><a class="more" href="/">Retour à l\'accueil →</a></p>', noindex=True))
+
+    # Sitemaps : lastmod = vraie date de modification (omise si inconnue), sinon Google l'ignore partout
+    urls = [("/", newest(arts + GUIDES))] + [(a["path"], a["updated"]) for a in arts] + \
+           [(m["path"], m["updated"] if m["guide"] else None) for m in pages] + \
+           [("/calendrier/", cal_upd), ("/guides/", newest(GUIDES)), ("/nouvelles/", max(a["date"] for a in arts))] + \
+           [(f"/categorie/{c['slug']}/", newest([a for a in arts if a["category"] == c["slug"]])) for c in cats]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
-        f"<url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
+        f"<url><loc>{BASE}{u}</loc>{f'<lastmod>{d}</lastmod>' if d else ''}</url>\n" for u, d in urls) + "</urlset>\n"
     (OUT / "sitemap.xml").write_text(sm, encoding="utf-8")
 
     recent = [a for a in arts if (today - a["date"]).days <= 2]
     news = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
             'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n' + "".join(
                 f"<url><loc>{BASE}{a['path']}</loc><news:news><news:publication><news:name>{esc(CONFIG['name'])}</news:name>"
-                f"<news:language>fr</news:language></news:publication><news:publication_date>{a['date']}T08:00:00-05:00</news:publication_date>"
+                f"<news:language>fr</news:language></news:publication><news:publication_date>{iso(a['date'])}</news:publication_date>"
                 f"<news:title>{esc(a['title'])}</news:title></news:news></url>\n" for a in recent) + "</urlset>\n")
     (OUT / "news-sitemap.xml").write_text(news, encoding="utf-8")
 
     # RSS
     items = "".join(
         f"<item><title>{esc(a['title'])}</title><link>{BASE}{a['path']}</link><guid>{BASE}{a['path']}</guid>"
-        f"<pubDate>{format_datetime(datetime(a['date'].year, a['date'].month, a['date'].day, 8))}</pubDate>"
+        f"<pubDate>{format_datetime(datetime(a['date'].year, a['date'].month, a['date'].day, 8, tzinfo=TZ))}</pubDate>"
         f"<description>{esc(a['description'])}</description></item>" for a in arts[:30])
-    rss = (f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{esc(CONFIG["name"])}</title>'
-           f"<link>{BASE}/</link><description>{esc(CONFIG['description'])}</description><language>fr-ca</language>{items}</channel></rss>\n")
+    rss = (f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>{esc(CONFIG["name"])}</title>'
+           f"<link>{BASE}/</link><description>{esc(CONFIG['description'])}</description><language>fr-ca</language><atom:link href='{BASE}/feed.xml' rel='self' type='application/rss+xml'/>{items}</channel></rss>\n")
     (OUT / "feed.xml").write_text(rss, encoding="utf-8")
 
     (OUT / "robots.txt").write_text(
@@ -390,19 +611,33 @@ def build():
     (OUT / "CNAME").write_text(CONFIG["domain"] + "\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
 
+    for m in arts + pages:  # avertissements SEO (n'arrêtent pas la génération)
+        t = m.get("titre_seo") or m["title"]
+        if len(t) > 67:
+            print(f"AVERTISSEMENT : {m['path']} — titre de recherche de {len(t)} caractères (ajouter ou raccourcir titre_seo, 65 max.)")
+        if not 90 <= len(m["description"]) <= 165:
+            print(f"AVERTISSEMENT : {m['path']} — description de {len(m['description'])} caractères (viser 140 à 160)")
     check_links()
     print(f"OK — {len(arts)} articles, {len(pages)} pages. Site écrit dans docs/.")
 
 
 def check_links():
+    """Échoue si un lien, une image ou une ancre interne ne mène nulle part."""
     bad = []
+    ids = {}
     for f in OUT.rglob("*.html"):
-        for href in re.findall(r'href="(/[^"#?]*)', f.read_text(encoding="utf-8")):
-            t = OUT / href.lstrip("/")
-            if href.endswith("/"):
+        ids[f] = set(re.findall(r'\bid="([^"]+)"', f.read_text(encoding="utf-8")))
+    for f in OUT.rglob("*.html"):
+        for ref in re.findall(r'(?:href|src)="((?:/|#)[^"]*)"', f.read_text(encoding="utf-8")):
+            path, _, frag = ref.partition("#")
+            path = path.partition("?")[0]
+            t = OUT / path.lstrip("/") if path else f
+            if path.endswith("/"):
                 t = t / "index.html"
             if not t.exists():
-                bad.append(f"{f.relative_to(OUT)} → {href}")
+                bad.append(f"{f.relative_to(OUT)} → {ref}")
+            elif frag and t in ids and frag not in ids[t]:
+                bad.append(f"{f.relative_to(OUT)} → ancre absente {ref}")
     if bad:
         print("ERREUR : liens internes brisés :\n  " + "\n  ".join(sorted(set(bad))))
         sys.exit(1)

@@ -1,7 +1,7 @@
 ---
 title: "Programme Alimentation santé du MAPAQ : jusqu'à 150 000 $ pour améliorer la valeur nutritive de vos aliments, dépôt en continu jusqu'en 2029"
 titre_seo: "Programme Alimentation santé (MAPAQ) : jusqu'à 150 000 $"
-description: "Programme Alimentation santé du MAPAQ : études diagnostiques (70 %, max. 100 000 $) et reformulation d'aliments (60 %, max. 150 000 $). Dépôt en continu jusqu'en 2029."
+description: "Programme Alimentation santé du MAPAQ : études diagnostiques (70 %, max. 100 000 $), reformulation d'aliments (60 %, max. 150 000 $). Dépôt en continu."
 date: 2026-12-28
 category: subventions
 verified: 2026-12-28
