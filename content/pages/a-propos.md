@@ -19,7 +19,7 @@ Les articles d'InfoPME Québec sont rédigés par la rédaction à partir **excl
 
 ## Qui publie le site
 
-InfoPME Québec est un média privé, fondé par un entrepreneur de Montréal pour les propriétaires de PME et les entrepreneurs du Québec. Ce n'est pas un site gouvernemental. Le site est indépendant des organismes dont il parle : aucun programme ne paie pour être couvert.
+InfoPME Québec est un regroupement de propriétaires, d'experts et d'entrepreneurs du Québec. Le site est indépendant des organismes dont il parle : aucun programme ne paie pour être couvert.
 
 ## Nous joindre
 

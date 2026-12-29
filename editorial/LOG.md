@@ -414,3 +414,4 @@
 
 ## 2026-12-28 (avec Antonin) — éditeur
 - Mention d'Acteur Social retirée de la page À propos et des données structurées de toutes les pages. Nouvelle formulation : média privé fondé par un entrepreneur de Montréal, pas un site gouvernemental.
+- À propos : formulation remplacée, à la demande d'Antonin, par « un regroupement de propriétaires, d'experts et d'entrepreneurs du Québec ». Antonin confirme que des experts participent au projet et à la vérification.
