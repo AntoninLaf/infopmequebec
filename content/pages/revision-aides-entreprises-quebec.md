@@ -7,7 +7,7 @@ resume: "Ce qui est aboli, devancé ou à l'étude, avec les dates."
 category: regles
 ordre: 9
 date: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-29
 ---
 
 Depuis novembre 2026, le gouvernement du Québec revoit ses aides aux entreprises. Certaines décisions sont prises, d'autres sont annoncées sans date ni liste de programmes. Cette page fait le suivi, à partir de documents officiels seulement, pour qu'une PME sache ce qui est confirmé et ce qui ne l'est pas.
@@ -25,6 +25,7 @@ Depuis novembre 2026, le gouvernement du Québec revoit ses aides aux entreprise
 | Congé fiscal pour grands projets d'investissement | **Fin devancée** de deux ans | Demande de certificat initial au plus tard le 31 décembre 2027 |
 | Offre de subventions aux entreprises | **En révision** : moins de programmes, programmes simplifiés | Aucune liste ni date publiée |
 | ESSOR et DÉPART | **En vigueur**; leurs cadres normatifs arrivent à échéance | Aides à autoriser au plus tard le 31 mars 2027 |
+| Conseil de l'innovation du Québec (CIQ) | **Financement non reconduit**; ses mandats passent à d'autres organismes, par un comité de transition | Annonce du 18 décembre 2026; aucune date ni organisme précisés |
 
 ## Combien Québec veut-il économiser?
 
@@ -67,6 +68,12 @@ Le gouvernement mise sur la fiscalité plutôt que sur les subventions :
 
 Le taux réduit des petites entreprises, lui, [passe de 3,2 % à 2,2 %](/taux-imposition-pme-quebec-deduction-petite-entreprise/), une mesure annoncée au printemps 2026.
 
+## Qu'arrive-t-il au Conseil de l'innovation du Québec?
+
+Le 18 décembre 2026, le ministre du Développement économique, de l'Innovation et de l'Énergie a annoncé que « le financement du Conseil de l'innovation du Québec (CIQ) n'est pas reconduit ». Un comité sera mis en place pour assurer la transition de ses mandats vers « d'autres organismes déjà bien établis dans l'écosystème de recherche et d'innovation ». Le gouvernement dit vouloir « simplifier davantage le parcours des PME ».
+
+Le communiqué ne nomme ni les organismes qui reprendront les mandats, ni de date, et il ne mentionne aucun programme d'aide aux entreprises qui serait aboli ou transféré. Une PME accompagnée par le CIQ a intérêt à demander à son interlocuteur qui assurera le suivi de son dossier.
+
 ## Chronologie
 
 | Date | Annonce |
@@ -74,6 +81,7 @@ Le taux réduit des petites entreprises, lui, [passe de 3,2 % à 2,2 %](/taux-im
 | 9 novembre 2026 | Fin des prêts pardonnables; analyse de l'ensemble des outils d'aide |
 | 26 novembre 2026 | Annonce de la [commission D'Astous](/commission-dastous-consultation-entreprises-allegement-reglementaire/) sur la simplification administrative |
 | 10 décembre 2026 | Mise à jour économique : abolition du FDE, révision des subventions, fin devancée du C3i et du congé fiscal |
+| 18 décembre 2026 | Financement du Conseil de l'innovation du Québec non reconduit; comité de transition pour transférer ses mandats |
 | À venir | Modalités de la révision; budget 2027-2028 |
 
 ## Notre analyse : ce que les PME doivent savoir
@@ -91,5 +99,6 @@ Pour les programmes ouverts en ce moment, voir notre guide des [subventions pour
 - Ministère des Finances du Québec — [Le point sur la situation économique et financière du Québec, document complet](https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_lepointDec2026.pdf) (décembre 2026, p. B.27 à B.44 et D.49)
 - Cabinet du ministre des Finances — [Communiqué du 10 décembre 2026](https://www.quebec.ca/nouvelles/actualites/details/le-point-sur-la-situation-economique-et-financiere-du-quebec-1-73465)
 - Ministère des Finances du Québec — [Bulletin d'information 2026-9](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/FR/BULFR_2026-9.pdf) (C3i et congé fiscal)
+- Cabinet du ministre du Développement économique, de l'Innovation et de l'Énergie — [Moins de structures, plus de retombées pour nos innovateurs](https://www.quebec.ca/nouvelles/actualites/details/moins-de-structures-plus-de-retombees-pour-nos-innovateurs-quebec-optimise-lecosysteme-de-recherche-et-dinnovation-73609) (18 décembre 2026)
 - Gouvernement du Québec — [Fin des prêts pardonnables aux entreprises](https://www.quebec.ca/nouvelles/actualites/details/le-ministre-du-developpement-economique-de-linnovation-et-de-lenergie-m-stephane-paquet-annonce-la-fin-des-prets-pardonnables-aux-entreprises-72960) (9 novembre 2026)
 - Les échéances des programmes viennent de leurs cadres normatifs, cités dans chaque article lié.

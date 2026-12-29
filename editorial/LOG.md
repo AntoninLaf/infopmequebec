@@ -422,3 +422,11 @@
 - Retiré : page vide /categorie/appels-offres/ (noindex, aucun lien). Elle reviendra seule au premier article de cette catégorie.
 - Texte des articles inchangé (comparaison automatique, 29 sur 29). Lighthouse mobile : 100 partout sur 4 gabarits (accessibilité 92-93 avant sur l'accueil et les articles).
 - Guides : date de mise à jour déplacée du texte vers `updated` (dates inchangées).
+
+## 2026-12-29
+- Signalements (GitHub Issues) : aucun.
+- Mises à jour : /revision-aides-entreprises-quebec/ — Conseil de l'innovation du Québec : financement non reconduit, comité de transition vers « d'autres organismes déjà bien établis » (communiqué MEIE no 73609 du 18 déc. 2026, relu en entier; aucun organisme, aucune date ni aucun programme pour PME nommés, dit dans la page). Ligne au tableau, section, chronologie, source; `updated` 2026-12-29. /mise-a-jour-economique-quebec-2026-pme/ : nouvelle fiscale de Revenu Québec du 15 déc. 2026 ajoutée en source (C3i avant le 1er janv. 2028, congé fiscal au 31 déc. 2027, biens exclus : concordent avec l'article); `verified` 2026-12-29, sans `updated`.
+- Publié : rien (aucune nouvelle vérifiable pour les PME). Ressource de référence de la semaine déjà publiée le 28 déc. (/aides-exportation-tarifs-douaniers-pme-quebec/).
+- Fonds régional de transformation alimentaire : page de DEC encore refusée (PROVENANCE_REQUIRED). L'accueil de DEC le montre « Accepte les demandes » (simple fiche, sans modalités). Article inchangé.
+- Veille : salaire minimum 2027, aucune annonce officielle; CanExport PME toujours fermé, aucune date 2027-2028; PSCE volet 2, aucun guide plus récent que juillet/septembre 2026; DEC et Québec.ca (appels de projets) par recherche : rien de nouveau. Liste des nouvelles de Québec.ca refusée.
+- IndexNow : workflows du 29 déc. (01 h 34 et 01 h 37 UTC) réussis. Celui de ce push à vérifier au prochain passage.

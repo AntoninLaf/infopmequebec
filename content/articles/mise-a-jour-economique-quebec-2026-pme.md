@@ -5,7 +5,7 @@ description: "Mise à jour du 10 décembre 2026 : Amortissement immédiat des bi
 date: 2026-12-10
 updated: 2026-12-18
 category: fiscalite
-verified: 2026-12-18
+verified: 2026-12-29
 retenir:
   - "L'**Amortissement immédiat** harmonise l'impôt du Québec avec la **Mégadéduction à la productivité** fédérale : passation en charges immédiate de la plupart des biens amortissables **acquis à compter du 15 septembre 2026** (4,4 G$ sur cinq ans selon le gouvernement)."
   - "**C3i** : le bien doit être acquis **avant le 1er janvier 2028** (au lieu du 1er janvier 2030). **Congé fiscal pour grands projets** : demande de certificat initial au plus tard le **31 décembre 2027** (au lieu de 2029)."
@@ -19,6 +19,8 @@ sources:
     url: "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/FR/BULFR_2026-9.pdf"
   - name: "Ministère des Finances du Québec — Le point sur la situation économique et financière du Québec, document complet (décembre 2026)"
     url: "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_lepointDec2026.pdf"
+  - name: "Revenu Québec — Harmonisation avec la mesure relative à l'instauration de la Mégadéduction à la productivité et annonce de mesures fiscales québécoises connexes (nouvelle fiscale du 15 décembre 2026)"
+    url: "https://www.revenuquebec.ca/fr/salle-de-presse/nouvelles-fiscales/details/2026-12-15/harmonisation-avec-la-mesure-relative-a-linstauration-de-la-megadeduction-a-la-productivite-et-annonce-de-mesures-fiscales-quebecoises-connexes/"
 ---
 
 Le ministre des Finances, Nicolas Marceau, a présenté le 10 décembre 2026 « Le point sur la situation économique et financière du Québec ». Pour les PME, quatre annonces comptent : une version québécoise de la déduction immédiate des investissements, la fin anticipée de deux mesures fiscales, l'abolition du Fonds de développement économique (FDE) et une baisse temporaire de la taxe sur les carburants. Le ministère des Finances a précisé les règles fiscales le même jour dans son bulletin d'information 2026-9.
