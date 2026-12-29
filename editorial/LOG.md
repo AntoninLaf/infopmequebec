@@ -411,3 +411,6 @@
 - Fonds régional de transformation alimentaire : page de DEC encore refusée (PROVENANCE_REQUIRED). Ne pas confondre avec le volet « Fonds pour la sécurité alimentaire » de l'IRRT (aucun lien établi par les sources). Article inchangé.
 - Veille : salaire minimum 2027, aucune annonce officielle trouvée. DEC par recherche : rien de nouveau hors IRRT. Québec.ca (appels de projets) : rien de nouveau. Contournement confirmé : les pages s'ouvrent quand elles sortent d'abord dans une recherche web dans la même session.
 - IndexNow : dernier workflow réussi le 23 déc. (51336983919); celui de ce push à vérifier au prochain passage.
+
+## 2026-12-28 (avec Antonin) — éditeur
+- Mention d'Acteur Social retirée de la page À propos et des données structurées de toutes les pages. Nouvelle formulation : média privé fondé par un entrepreneur de Montréal, pas un site gouvernemental.

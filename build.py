@@ -177,7 +177,6 @@ def org_schema():
         "url": BASE + "/",
         "publishingPrinciples": BASE + "/politique-editoriale/",
         "correctionsPolicy": BASE + "/corrections/",
-        "parentOrganization": {"@type": "Organization", "name": CONFIG["publisher"]},
     }
 
 
