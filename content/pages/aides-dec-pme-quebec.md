@@ -7,7 +7,7 @@ resume: "Les cinq programmes fédéraux ouverts : IA, tarifs, défense, régions
 category: subventions
 ordre: 3
 date: 2026-11-27
-updated: 2026-12-28
+updated: 2026-12-30
 ---
 
 Développement économique Canada pour les régions du Québec (**DEC**) est l'agence fédérale de développement régional au Québec. Ce guide réunit les programmes de DEC qui acceptent en ce moment les demandes des PME et que la rédaction a analysés. Pour chacun, il indique la forme d'aide, le taux maximal, les conditions clés et l'échéance connue. Les détails et les sources officielles se trouvent dans l'article lié.
@@ -30,7 +30,7 @@ Aucune de ces cinq pages officielles ne fixe de montant maximal par projet, sauf
 
 **Vous exportez et subissez les droits de douane.** L'[IRRT](/irrt-dec-reponse-tarifaire-pme-quebec-liquidites-2-millions/) est le seul programme de ce guide qui offre une aide non remboursable aux PME : jusqu'à 2 M$ (petites entreprises) ou 5 M$ (entreprises de 50 à 499 ETP) pour couvrir une partie des salaires et des frais fixes, pendant au plus 12 mois. Elle exige un chiffre d'affaires d'au moins 1 M$ et une entreprise constituée en société. Sous ce seuil, le [PAUPME – Tarifs douaniers](/paupme-tarifs-douaniers-pret-150000-admissibilite/) de Québec, offert par les MRC, est l'autre porte.
 
-**Vous voulez intégrer l'intelligence artificielle.** L'[IRIA](/iria-dec-intelligence-artificielle-pme-quebec/) finance jusqu'à 50 % des coûts, sous forme d'aide remboursable. Les coûts ne sont admissibles qu'à partir du dépôt de la demande : déposez avant de signer avec un fournisseur.
+**Vous voulez intégrer l'intelligence artificielle.** L'[IRIA](/iria-dec-intelligence-artificielle-pme-quebec/) finance jusqu'à 50 % des coûts, sous forme d'aide remboursable. Les coûts ne sont admissibles qu'à partir du dépôt de la demande : déposez avant de signer avec un fournisseur. Le commerce de détail, la restauration, le transport et la construction domiciliaire font partie des exemples de clients non admissibles, et l'achat de logiciels d'IA prêts à l'emploi n'est pas financé sans personnalisation et intégration importantes.
 
 **Vous fournissez, ou voulez fournir, l'industrie de la défense.** L'[IRID](/irid-dec-defense-pme-quebec-contribution-remboursable/) offre le taux le plus élevé pour une PME (75 %), à condition de démontrer que le projet répond à un besoin des Forces armées canadiennes, de l'OTAN ou d'un pays allié. Au Québec, son enveloppe est de 64,9 M$ sur trois ans.
 
