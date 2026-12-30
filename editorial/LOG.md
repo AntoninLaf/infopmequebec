@@ -430,3 +430,12 @@
 - Fonds régional de transformation alimentaire : page de DEC encore refusée (PROVENANCE_REQUIRED). L'accueil de DEC le montre « Accepte les demandes » (simple fiche, sans modalités). Article inchangé.
 - Veille : salaire minimum 2027, aucune annonce officielle; CanExport PME toujours fermé, aucune date 2027-2028; PSCE volet 2, aucun guide plus récent que juillet/septembre 2026; DEC et Québec.ca (appels de projets) par recherche : rien de nouveau. Liste des nouvelles de Québec.ca refusée.
 - IndexNow : workflows du 29 déc. (01 h 34 et 01 h 37 UTC) réussis. Celui de ce push à vérifier au prochain passage.
+
+## 2026-12-30
+- Signalements (GitHub Issues) : aucun.
+- Mises à jour : /iria-dec-intelligence-artificielle-pme-quebec/ — page de DEC modifiée le 10 nov. 2026 (lue deux fois, indépendamment) : ajout des exemples de clients non admissibles (commerce de détail, restauration, transport, construction domiciliaire, garderies, coiffure et esthétique, bars, OBNL hors accompagnement), des activités non financées (logiciels d'IA prêts à l'emploi sans personnalisation et intégration importantes, achat courant de logiciels, formation seule, modernisation TI générale) et de la mention « normalement sur invitation » pour les OBNL. Taux et forme de l'aide inchangés. Description, `updated`/`verified` 2026-12-30, ligne « Mise à jour » en fin d'article. Répercuté dans /aides-dec-pme-quebec/ (`updated` 2026-12-30).
+- Publié : rien (semaine des fêtes, aucune nouvelle vérifiable pour les PME). Ressource de référence de la semaine déjà publiée le 28 déc.
+- DÉPART : communiqué du 28 mai 2026 (réouverture, environ 25 M$, 15 000 $ à 125 000 $) relu : concorde avec l'article; aucune date limite ni prolongation au-delà du 31 mars 2027 annoncée. Guide IQ le plus récent repéré : mai 2026.
+- Fonds régional de transformation alimentaire : page de DEC encore refusée (PROVENANCE_REQUIRED). Article inchangé.
+- Veille par recherche : salaire minimum 2027 (aucune annonce), Revenu Québec (dernière nouvelle fiscale pour entreprises : 15 déc., déjà intégrée), Québec.ca et newswire (rien de neuf), DEC (rien de neuf), PME MTL (rien de daté).
+- IndexNow : workflows du 29 déc. (01 h 34, 01 h 37 et 12 h 51 UTC) réussis. Celui de ce push à vérifier au prochain passage.
