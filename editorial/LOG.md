@@ -439,3 +439,11 @@
 - Fonds régional de transformation alimentaire : page de DEC encore refusée (PROVENANCE_REQUIRED). Article inchangé.
 - Veille par recherche : salaire minimum 2027 (aucune annonce), Revenu Québec (dernière nouvelle fiscale pour entreprises : 15 déc., déjà intégrée), Québec.ca et newswire (rien de neuf), DEC (rien de neuf), PME MTL (rien de daté).
 - IndexNow : workflows du 29 déc. (01 h 34, 01 h 37 et 12 h 51 UTC) réussis. Celui de ce push à vérifier au prochain passage.
+
+## 2026-12-31
+- Signalements (GitHub Issues) : aucun.
+- Mises à jour : aucune nécessaire. Programme services-conseils (MAPAQ) : date de dépôt des contrats le 1er janvier 2027, article exact aujourd'hui; à passer en « prochaine année » au prochain passage (voir PLAN, 0a).
+- Publié : rien (veille de jour férié, aucune nouvelle vérifiable pour les PME). Ressource de référence de la semaine déjà publiée le 28 déc.
+- Veille par recherche : salaire minimum 2027 (aucune annonce officielle); Québec.ca (aucun communiqué pour les PME après le no 73609 du 18 déc.); DEC (rien de nouveau). Communiqué IQ « 4 G$ » (no 73376) revu : déjà noté le 7 déc., bilan de grand V, pas un nouveau programme. Fonds régional de transformation alimentaire : page de DEC encore refusée (PROVENANCE_REQUIRED); article inchangé.
+- IndexNow : workflow du 30 déc. (12 h 51 UTC) réussi. Celui de ce push à vérifier au prochain passage.
+- Rappel : rapport mensuel de décembre au premier passage de janvier (RAPPORTS.md + notification à Antonin).
