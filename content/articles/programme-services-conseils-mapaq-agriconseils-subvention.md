@@ -1,16 +1,17 @@
 ---
-title: "Programme services-conseils du MAPAQ : jusqu'à 30 000 $ pour les entreprises agricoles et artisanales, contrats à déposer d'ici le 1er janvier 2027"
+title: "Programme services-conseils du MAPAQ : jusqu'à 30 000 $ pour les entreprises agricoles et artisanales, dépôt jusqu'au 15 janvier 2027 selon Québec.ca"
 titre_seo: "Programme services-conseils (MAPAQ) : 50 à 75 %, max. 30 000 $"
-description: "Agriconseils rembourse de 50 % à 75 % des services-conseils agricoles et de transformation artisanale, max. 30 000 $. Contrats à déposer d'ici le 1er janvier."
+description: "Agriconseils rembourse de 50 % à 75 % des services-conseils agricoles et artisanaux, max. 30 000 $. Québec.ca : dépôt jusqu'au 15 janvier 2027."
 date: 2026-12-16
+updated: 2027-01-01
 category: subventions
-deadline: 2027-01-01
-verified: 2026-12-16
+deadline: 2027-01-15
+verified: 2027-01-01
 retenir:
   - "Le programme couvre **50 % ou 75 %** du coût admissible de services-conseils, selon le domaine."
   - "Le maximum est de **30 000 $ par entreprise** pour la durée du programme, ou de **40 000 $** pour la relève agricole et les entreprises biologiques."
   - "Il vise les **exploitations agricoles** et les **transformateurs alimentaires artisanaux** de dix employés ou moins, dans toutes les régions."
-  - "Le texte du programme et le guide demandent le dépôt des contrats **au plus tard le 1er janvier**; la page Québec.ca parle du **15 janvier**. Visez la première date."
+  - "La page Québec.ca indique un dépôt en continu **jusqu'au 15 janvier** de chaque année; le guide fixe au **1er janvier** le dépôt des contrats et au **15 janvier** celui des factures. Confirmez auprès de votre réseau régional."
   - "Le programme prend fin le **31 mars 2028**, ou plus tôt si les crédits sont épuisés."
 sources:
   - name: "Québec.ca — Programme services-conseils (page mise à jour le 15 décembre 2026)"
@@ -24,7 +25,7 @@ sources:
   - name: "Réseau Agriconseils Estrie — Offre d'aide financière 2026-2027 (PDF)"
     url: "https://agriconseils.qc.ca/wp-content/uploads/2026/06/11-OAF_RE_2026-2027.pdf"
 ---
-Les entreprises agricoles et les transformateurs alimentaires artisanaux du Québec peuvent faire payer de 50 % à 75 % du coût d'un conseiller par le **Programme services-conseils** du ministère de l'Agriculture, des Pêcheries et de l'Alimentation (MAPAQ). L'aide atteint 30 000 $ par entreprise pour la durée du programme. Pour l'année en cours, les contrats signés avec un conseiller doivent être déposés au réseau Agriconseils de la région au plus tard le 1er janvier 2027, selon le texte du programme.
+Les entreprises agricoles et les transformateurs alimentaires artisanaux du Québec peuvent faire payer de 50 % à 75 % du coût d'un conseiller par le **Programme services-conseils** du ministère de l'Agriculture, des Pêcheries et de l'Alimentation (MAPAQ). L'aide atteint 30 000 $ par entreprise pour la durée du programme. Pour l'année en cours, la page Québec.ca indique que les projets peuvent être déposés jusqu'au 15 janvier 2027; le texte du programme et le guide fixaient plutôt au 1er janvier le dépôt des contrats.
 
 ## Qui est admissible?
 
@@ -92,10 +93,12 @@ Le contrat doit être reçu **dans les 30 jours suivant sa signature** pour que 
 
 ## Notre analyse : ce que les PME doivent savoir
 
-**Appelez votre réseau avant les Fêtes.** Le 1er janvier est un jour férié et il reste peu de jours ouvrables. Si votre contrat n'est pas prêt, demandez au réseau à quel moment il acceptera les suivants : le programme se poursuit jusqu'au 31 mars 2028, sous réserve des crédits disponibles.
+**Appelez votre réseau dès la reprise.** La date du 1er janvier prévue au guide pour les contrats est passée; la page Québec.ca maintient le 15 janvier. Demandez à votre réseau s'il accepte encore votre contrat cette année ou à quel moment il acceptera les suivants : le programme se poursuit jusqu'au 31 mars 2028, sous réserve des crédits disponibles.
 
 **Vous n'avez pas à avancer la subvention.** L'aide est déduite de la facture. Pour un plan d'affaires de 8 000 $ avant taxes subventionné à 50 %, l'entreprise paierait 4 000 $, plus les taxes.
 
 **Transformateurs : vérifiez votre statut d'abord.** C'est la direction régionale du MAPAQ qui valide le caractère artisanal. Au-delà de dix employés, vous n'êtes plus admissible à ce titre.
 
 **Servez-vous-en pour préparer un plus gros projet.** Un diagnostic ou un plan d'affaires peut appuyer une autre demande, comme celle du [Programme de développement territorial et sectoriel](/programme-developpement-territorial-sectoriel-mapaq-subvention/), ouvert jusqu'au 11 janvier 2027 dans cinq régions. Pour les autres secteurs, voyez notre guide des [subventions pour PME au Québec](/subventions-pme-quebec/).
+
+**Mise à jour (1er janvier 2027)** : la date du 1er janvier indiquée au guide pour les contrats est passée; la page Québec.ca, revérifiée, indique toujours un dépôt jusqu'au 15 janvier de chaque année. Date limite affichée et conseils ajustés.

@@ -85,9 +85,9 @@ L'année 2027 est la dernière pour le **crédit d'impôt relatif à l'investiss
 
 | Date | Échéance |
 |---|---|
-| 1er janvier 2027 | Programme services-conseils du MAPAQ : dépôt des contrats de service au réseau Agriconseils, selon le texte du programme ([article](/programme-services-conseils-mapaq-agriconseils-subvention/)) |
 | 11 janvier 2027 | Programme de développement territorial et sectoriel du MAPAQ, sous-volet 2.2 : fin de l'appel de projets ([article](/programme-developpement-territorial-sectoriel-mapaq-subvention/)) |
 | 15 janvier 2027 | Employeurs qui versent leurs retenues à Revenu Québec chaque trimestre : paiement d'octobre à décembre 2026 |
+| 15 janvier 2027 | Programme services-conseils du MAPAQ : fin du dépôt des projets selon la page Québec.ca (le guide fixait au 1er janvier le dépôt des contrats) ([article](/programme-services-conseils-mapaq-agriconseils-subvention/)) |
 
 Les autres échéances de l'année (T4 et relevés 1, solde d'impôt, CNESST) sont dans notre [calendrier fiscal 2027 des PME](/calendrier-fiscal-pme-quebec/), et les dates limites des programmes d'aide dans notre [calendrier des dates limites](/calendrier/). Pour le sens des sigles, voir notre [lexique](/sigles-programmes-aide-pme-quebec/).
 

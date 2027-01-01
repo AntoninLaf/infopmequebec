@@ -7,7 +7,7 @@ resume: "T4 et relevé 1, impôt, acomptes, retenues et CNESST : toutes les date
 category: fiscalite
 ordre: 5
 date: 2026-12-11
-updated: 2026-12-23
+updated: 2027-01-01
 ---
 
 Ce calendrier réunit les principales échéances fiscales et administratives de 2027 pour une PME du Québec et son propriétaire : feuillets T4 et relevés 1, retenues à la source, impôt des travailleurs autonomes et des sociétés, déclaration des salaires à la CNESST. Il ajoute les échéances des mesures et des programmes d'aide que nous suivons. Chaque date vient d'une page officielle de l'Agence du revenu du Canada (ARC), de Revenu Québec ou de la CNESST, citée en bas de page.
@@ -84,9 +84,9 @@ Tout employeur ayant un établissement au Québec et au moins un travailleur doi
 | Date | Mesure ou programme | Ce qui se passe |
 |---|---|---|
 | Du 21 décembre 2026 au 31 décembre 2027 | Taxe sur les carburants | Baisse de 7 ¢/L ([mise à jour économique du Québec](/mise-a-jour-economique-quebec-2026-pme/)) |
-| 1er janvier 2027 | Programme services-conseils (MAPAQ), volet 1 | Dépôt des contrats de service au réseau Agriconseils; la page Québec.ca indique plutôt le 15 janvier ([article](/programme-services-conseils-mapaq-agriconseils-subvention/)) |
 | Après le 31 décembre 2026 | Dividendes non déterminés | Crédit d'impôt du Québec réduit à 2,69 % du montant majoré ([article](/taux-imposition-pme-quebec-deduction-petite-entreprise/)) |
 | 11 janvier 2027 | Développement territorial et sectoriel (MAPAQ), sous-volet 2.2 | Fin de l'appel de projets bioalimentaires dans cinq régions ([article](/programme-developpement-territorial-sectoriel-mapaq-subvention/)) |
+| 15 janvier 2027 | Programme services-conseils (MAPAQ), volet 1 | Fin du dépôt des projets selon la page Québec.ca; le guide fixait au 1er janvier le dépôt des contrats et au 15 janvier celui des factures ([article](/programme-services-conseils-mapaq-agriconseils-subvention/)) |
 | 15 février 2027 | TVQ sur certains aliments, le papier hygiénique et les mouchoirs | Les commerçants perçoivent de nouveau la taxe ([article](/retour-tvq-aliments-papier-hygienique-commercants-quebec/)) |
 | 1er février 2027 | Appel SIITEC emballages | Dernier jour, selon PRIMA, pour contacter un conseiller et valider l'admissibilité ([article](/siitec-etude-faisabilite-emballage-economie-circulaire-subvention/)) |
 | 17 février 2027 | Appel SIITEC emballages | Dépôt des études de faisabilité en économie circulaire (midi selon la page de PRIMA, 17 h selon le guide) ([article](/siitec-etude-faisabilite-emballage-economie-circulaire-subvention/)) |
