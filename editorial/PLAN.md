@@ -33,7 +33,7 @@ Ce qui gagne, par ordre de rendement :
 3. Les noms et sigles de programmes peu couverts (PAPDE, PDTS, IRRT).
 Ce qui ne gagne pas encore : ESSOR, PSCE et les termes génériques (autorité insuffisante). Ne pas y mettre plus d'une mise à jour par mois.
 À faire :
-- **Salaire minimum 2027 : priorité absolue de janvier.** Dernières annonces : 22 et 31 janvier. Vérifier la page des nouvelles du ministère du Travail à chaque passage dès le 15 janvier. Le jour de l'annonce : page /salaire-minimum-quebec/ (titre avec le nouveau taux, tableau par semaine, mois et année), cotisations, calendrier fiscal, ce qui change, et un article de nouvelle.
+- **Salaire minimum 2027 : priorité absolue de janvier.** Dernières annonces : 22 et 31 janvier. Vérifier la page des nouvelles du ministère du Travail à chaque passage dès le 15 janvier. Aucune tâche planifiée supplémentaire (refusée par Antonin le 2027-01-01) : la routine quotidienne suffit. Le jour de l'annonce : page /salaire-minimum-quebec/ (titre avec le nouveau taux, tableau par semaine, mois et année), cotisations, calendrier fiscal, ce qui change, et un article de nouvelle.
 - Commission D'Astous : revérifier les deux pages de Québec.ca chaque semaine (date de fin, rapport, rencontres).
 - « priorités locales emploi été canada » (22 impressions) : section à ajouter à l'article EEC si une source officielle le permet.
 - « mapaq subvention » (15 impressions, position 25) : quatre articles MAPAQ publiés; envisager un guide « Subventions du MAPAQ pour les entreprises ».

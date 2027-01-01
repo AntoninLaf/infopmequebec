@@ -465,3 +465,4 @@
 - /calendrier-fiscal-pme-quebec/ : date de la Déclaration des salaires confirmée par le guide 2026 de la CNESST (avant le 15 mars 2027; pénalité de 25 $ à 2 500 $). Le PDF garde l'ancien nom de fichier (guide-declaration-salaires2025.pdf).
 - /ce-qui-change-1er-janvier-pme-quebec/ : CNESST ajoutée.
 - Titres de recherche seulement : TVQ, impôt des PME, PSCE.
+- Antonin a demandé l'indexation de /calendrier-fiscal-pme-quebec/ et de /paupme-tarifs-douaniers-pret-150000-admissibilite/ dans Search Console : vérifier leurs impressions dans l'export de février. Il ne veut pas de tâche planifiée supplémentaire; le bilan avec lui reste mensuel.
