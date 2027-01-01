@@ -466,3 +466,9 @@
 - /ce-qui-change-1er-janvier-pme-quebec/ : CNESST ajoutée.
 - Titres de recherche seulement : TVQ, impôt des PME, PSCE.
 - Antonin a demandé l'indexation de /calendrier-fiscal-pme-quebec/ et de /paupme-tarifs-douaniers-pret-150000-admissibilite/ dans Search Console : vérifier leurs impressions dans l'export de février. Il ne veut pas de tâche planifiée supplémentaire; le bilan avec lui reste mensuel.
+
+## 2027-01-01 (après-midi, avec Antonin) — trois outils
+- Nouveau : trouveur de subventions (23 programmes, données dans data/programmes.yml, tirées des articles vérifiés), calculateur du coût d'un employé 2027 (data/taux-paie.yml, 300 cas comparés à un calcul de référence, 0 écart), événements pour entrepreneurs (data/evenements.yml, 12 événements confirmés par l'organisateur ou le lieu), index /outils/, abonnements d'agenda .ics.
+- Sources des événements : cciquebec.ca, strategiespme.com, zonemembre.entrechefspme.com, startupfest.com, convention.qc.ca (ACRGTQ); salons industriels : annonce des dates dans le Magazine MCI du Groupe Pageau, l'organisateur (le site groupepageau.com n'affichait pas les dates : à revérifier au printemps).
+- Accueil : question d'accroche et section Outils; menu : Outils; encadré d'outil sous les articles et les guides.
+- Règles de mise à jour ajoutées à CLAUDE.md.

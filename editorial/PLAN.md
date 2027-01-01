@@ -26,6 +26,12 @@ Le site francophone le plus fiable et le plus rapide pour savoir quelles aides f
 5. **Ressource citable** : « Calendrier des subventions 2027 » = la page /calendrier/ (titre et année automatiques depuis le 2026-12-28). Ne pas créer une deuxième page : elle lui ferait concurrence. L'enrichir en ajoutant le champ `deadline` aux articles.
 6. Catégorie règles : hausse du salaire minimum 2027 dès l'annonce officielle (requête « salaire minimum québec 2027 » déjà vue).
 
+## Outils (lancés le 2027-01-01) — à mesurer dans l'export de février
+- /trouver-subvention-pme/ : requêtes visées « trouver une subvention », « subvention pour petite entreprise québec », « aide financière pme ».
+- /calculateur-cout-employe-quebec/ : « coût d'un employé », « charges sociales employeur québec 2027 », « calculateur cotisations employeur ».
+- /evenements-entrepreneurs-quebec/ : « événements entrepreneurs québec 2027 », « salon pme 2027 ». Pistes à confirmer chez l'organisateur : congrès sur le leadership féminin de la CCIQ (29-30 avril, Centre des congrès de Québec), congrès de la CEGQ (février), Franchise Expo Montréal (3-4 avril), Sommet du repreneuriat, Startup Montréal, C2 Montréal, Interface, salons et congrès de Laval, du Saguenay, de l'Outaouais, de la Mauricie et de l'Abitibi.
+- Si un outil n'a aucune impression après trois mois, revoir son titre et ses liens internes avant d'en créer un autre.
+
 ## Search Console — bilan du 2027-01-01 (détail dans RAPPORTS.md, fichiers dans editorial/gsc/2027-01-01/)
 Ce qui gagne, par ordre de rendement :
 1. **Expliquer une nouvelle mesure ou un nouvel organisme du gouvernement dans les 24 à 48 h** (Commission D'Astous : 51 clics). Les gens cherchent « c'est quoi », « qu'est-ce que » et le nom écrit sans accent ni apostrophe. Commencer l'article par une définition, avec un sous-titre « Qu'est-ce que…? ».

@@ -1,0 +1,18 @@
+# Taux du calculateur /calculateur-cout-employe-quebec/. À mettre à jour chaque décembre, dès que Revenu Québec,
+# Ottawa et la CNESST publient l'année suivante. Mêmes chiffres que content/pages/cotisations-employeur-quebec.md.
+annee: 2027
+verifie: 2027-01-01
+rrq: {taux: 0.063, exemption: 3500, max_gains: 76700, max_cotisation: 4611.60}
+rrq2: {taux: 0.04, plafond: 87400, max_cotisation: 428.00}
+rqap: {taux: 0.00602, max_gains: 106000}
+ae: {taux_employe: 0.0129, multiple: 1.4, max_gains: 70800, max_employe: 913.32}
+fss:
+  seuil_bas: 1000000
+  seuil_haut: 7800000
+  taux_max: 4.26
+  autres: {taux_bas: 1.65, a: 1.2662, b: 0.3838}
+  primaire_manufacturier: {taux_bas: 1.25, a: 0.8074, b: 0.4426}
+cnt: {taux: 0.0006, max_gains: 106000}
+cnesst: {taux_moyen: 1.71, max_gains: 106000}
+salaire_minimum: 16.60
+fdrcmo_seuil: 2000000

@@ -1,0 +1,148 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InfoPME Quebec//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:InfoPME Québec : événements
+X-WR-TIMEZONE:America/Toronto
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:quebec-2027-perspectives-economiques-et-politiques-2027-01-14@infopmequ
+ ebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Québec 2027 : perspectives économiques et politiques
+LOCATION:Le Diamant\, Québec
+DESCRIPTION:https://cciquebec.ca/activites/quebec-2027-perspectives-economi
+ ques-et-politiques/
+URL:https://cciquebec.ca/activites/quebec-2027-perspectives-economiques-et-
+ politiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:congres-de-l-acrgtq-2027-02-02@infopmequebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:Congrès de l'ACRGTQ
+LOCATION:Centre des congrès de Québec\, Québec
+DESCRIPTION:https://www.convention.qc.ca/en/event-calendar/acrgtq-conventio
+ n-2027/
+URL:https://www.convention.qc.ca/en/event-calendar/acrgtq-convention-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:forum-repreneuriat-2027-02-09@infopmequebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Forum repreneuriat
+LOCATION:Centre des congrès de Québec\, Québec
+DESCRIPTION:https://cciquebec.ca/activites/forum-repreneuriat-2027/
+URL:https://cciquebec.ca/activites/forum-repreneuriat-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:votre-transmission-d-entreprise-se-prepare-aujourd-hui-2027-02-24@infop
+ mequebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Votre transmission d'entreprise se prépare aujourd'hui
+LOCATION:1228\, rue Nobel\, Boucherville
+DESCRIPTION:https://zonemembre.entrechefspme.com/events/315269
+URL:https://zonemembre.entrechefspme.com/events/315269
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:le-printemps-entrepreneur-es-2027-03-23@infopmequebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Le Printemps entrepreneur.es
+LOCATION:Hôtel Le Bonne Entente\, Québec
+DESCRIPTION:https://cciquebec.ca/activites/le-printemps-entrepreneur-es/
+URL:https://cciquebec.ca/activites/le-printemps-entrepreneur-es/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:salon-industriel-du-bas-saint-laurent-2027-04-06@infopmequebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270408
+SUMMARY:Salon industriel du Bas-Saint-Laurent
+LOCATION:Rimouski
+DESCRIPTION:https://www.groupepageau.com/
+URL:https://www.groupepageau.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:foire-de-l-emploi-et-carriere-2027-04-16@infopmequebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270418
+SUMMARY:Foire de l'emploi et carrière
+LOCATION:Centre de foires (ExpoCité)\, Québec
+DESCRIPTION:https://foireemploi.com/devenir-exposant/
+URL:https://foireemploi.com/devenir-exposant/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grand-rassemblement-annuel-d-entrechefs-pme-2027-04-26@infopmequebec.co
+ m
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270428
+SUMMARY:Grand rassemblement annuel d'EntreChefs PME
+LOCATION:900\, rue De La Gauchetière Ouest\, Montréal
+DESCRIPTION:https://zonemembre.entrechefspme.com/events/291983
+URL:https://zonemembre.entrechefspme.com/events/291983
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:salon-industriel-de-l-estrie-2027-05-11@infopmequebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270513
+SUMMARY:Salon industriel de l'Estrie
+LOCATION:Sherbrooke
+DESCRIPTION:https://www.groupepageau.com/
+URL:https://www.groupepageau.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:startupfest-2027-07-07@infopmequebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270710
+SUMMARY:Startupfest
+LOCATION:Montréal
+DESCRIPTION:https://startupfest.com/the-event
+URL:https://startupfest.com/the-event
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:salon-industriel-de-terrebonne-2027-10-20@infopmequebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271022
+SUMMARY:Salon industriel de Terrebonne
+LOCATION:Terrebonne
+DESCRIPTION:https://www.groupepageau.com/
+URL:https://www.groupepageau.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:strategies-pme-2027-11-16@infopmequebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271118
+SUMMARY:Stratégies PME
+LOCATION:Palais des congrès de Montréal\, Montréal
+DESCRIPTION:https://www.strategiespme.com/
+URL:https://www.strategiespme.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

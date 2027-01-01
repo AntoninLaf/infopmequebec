@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InfoPME Quebec//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:InfoPME Québec : dates limites
+X-WR-TIMEZONE:America/Toronto
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:programme-developpement-territorial-sectoriel-mapaq-subvention@infopmeq
+ uebec.com
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Date limite : PDTS du MAPAQ : jusqu'à 50 000 $\, demande d'ici le 
+ 11 janvier
+DESCRIPTION:https://infopmequebec.com/programme-developpement-territorial-s
+ ectoriel-mapaq-subvention/
+URL:https://infopmequebec.com/programme-developpement-territorial-sectoriel
+ -mapaq-subvention/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:programme-services-conseils-mapaq-agriconseils-subvention@infopmequebec
+ .com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Date limite : Programme services-conseils (MAPAQ) : 50 à 75 %\, ma
+ x. 30 000 $
+DESCRIPTION:https://infopmequebec.com/programme-services-conseils-mapaq-agr
+ iconseils-subvention/
+URL:https://infopmequebec.com/programme-services-conseils-mapaq-agriconseil
+ s-subvention/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:siitec-etude-faisabilite-emballage-economie-circulaire-subvention@infop
+ mequebec.com
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Date limite : SIITEC emballages : 50 000 $ par étude\, dépôt le 
+ 17 février
+DESCRIPTION:https://infopmequebec.com/siitec-etude-faisabilite-emballage-ec
+ onomie-circulaire-subvention/
+URL:https://infopmequebec.com/siitec-etude-faisabilite-emballage-economie-c
+ irculaire-subvention/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:critm-pso-innovation-transformation-metallique-subvention@infopmequebec
+ .com
+DTSTAMP:20261222T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Date limite : CRITM\, 35e appel PSO : jusqu'à 1\,5 M$\, dépôt le
+  19 février
+DESCRIPTION:https://infopmequebec.com/critm-pso-innovation-transformation-m
+ etallique-subvention/
+URL:https://infopmequebec.com/critm-pso-innovation-transformation-metalliqu
+ e-subvention/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -14,10 +14,13 @@ import sys
 from datetime import date, datetime
 from email.utils import format_datetime
 from pathlib import Path
+from types import SimpleNamespace
 from zoneinfo import ZoneInfo
 
 import markdown
 import yaml
+
+import outils
 
 ROOT = Path(__file__).resolve().parent
 CONTENT = ROOT / "content"
@@ -174,15 +177,15 @@ header.site .wrap{padding-top:18px}.brand{font-size:30px;gap:9px;margin-bottom:1
 """
 
 # Compte à rebours en jours de calendrier, à l'heure de Montréal (0 = dernier jour)
-COUNTDOWN = """<script>(function(){var t=Date.parse(new Date().toLocaleDateString('sv-SE',{timeZone:'America/Toronto'}));document.querySelectorAll('[data-deadline]').forEach(function(e){var n=Math.round((Date.parse(e.dataset.deadline)-t)/864e5);e.textContent=' · '+(n<0?'terminé':n===0?"c'est aujourd'hui":n===1?'il reste 1 jour':'il reste '+n+' jours');if(n<=7)e.classList.add('soon')})})()</script>"""
+COUNTDOWN = """<script>(function(){var t=Date.parse(new Date().toLocaleDateString('sv-SE',{timeZone:'America/Toronto'}));document.querySelectorAll('[data-deadline]').forEach(function(e){var n=Math.round((Date.parse(e.dataset.deadline)-t)/864e5),m=e.dataset.mot||'il reste',f=e.dataset.fin;e.textContent=' · '+(n<0?(f&&Date.parse(f)>=t?'en cours':'terminé'):n===0?"c'est aujourd'hui":n===1?m+' 1 jour':m+' '+n+' jours');if(n<=7&&!f)e.classList.add('soon')})})()</script>"""
 
 GUIDES = []  # rempli par build() avant l'écriture des pages
 
 
-def layout(title, description, path, body, *, schema=None, og_type="website", noindex=False, seo_title=None, active=None):
+def layout(title, description, path, body, *, schema=None, og_type="website", noindex=False, seo_title=None, active=None, css="", js=""):
     url = BASE + path
     active = active or path
-    links = [("/calendrier/", "Dates limites"), ("/guides/", "Guides")] + [
+    links = [("/calendrier/", "Dates limites"), ("/outils/", "Outils"), ("/guides/", "Guides")] + [
         (f"/categorie/{c['slug']}/", c.get("short", c["name"])) for c in CONFIG["categories"] if c.get("nav")]
     nav = "".join(f'<a href="{h}"{" aria-current=" + chr(34) + "page" + chr(34) if h == active else ""}>{esc(n)}</a>' for h, n in links)
     t = seo_title or title  # titre_seo : titre court pour <title> (Google coupe vers 60 caractères)
@@ -194,6 +197,7 @@ def layout(title, description, path, body, *, schema=None, og_type="website", no
         f'<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>' if schema else ""
     )
     fguides = "".join(f'<a href="{g["path"]}">{esc(g["court"])}</a>' for g in GUIDES[:7])
+    ftools = "".join(f'<a href="{o["path"]}">{esc(o["court"])}</a>' for o in outils.OUTILS)
     fcats = "".join(f'<a href="{h}">{esc(n)}</a>' for h, n in links if h.startswith("/categorie/"))
     script = COUNTDOWN if "data-deadline" in body else ""
     return f"""<!doctype html>
@@ -221,7 +225,7 @@ def layout(title, description, path, body, *, schema=None, og_type="website", no
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#0f2a4a">
-<style>{CSS}</style>
+<style>{CSS}{outils.CSS_BASE}{css}</style>
 {schema_tag}
 </head>
 <body>
@@ -238,11 +242,11 @@ def layout(title, description, path, body, *, schema=None, og_type="website", no
 <footer class="site"><div class="wrap">
 <p>{FLAG_FOOT}<strong>{esc(CONFIG['name'])}</strong> — {esc(CONFIG['tagline'])}</p>
 <div class="fcols"><div><b>Guides</b>{fguides}<a href="/guides/">Tous les guides</a></div>
-<div><b>Rubriques</b><a href="/calendrier/">Dates limites</a><a href="/nouvelles/">Toutes les nouvelles</a>{fcats}</div>
+<div><b>Outils gratuits</b>{ftools}<b style="margin-top:16px">Rubriques</b><a href="/calendrier/">Dates limites</a><a href="/nouvelles/">Toutes les nouvelles</a>{fcats}</div>
 <div><b>Le site</b><a href="/a-propos/">À propos</a><a href="/politique-editoriale/">Politique éditoriale</a><a href="/corrections/">Corrections et contact</a><a href="/feed.xml">Fil RSS</a></div></div>
 <p>Information générale seulement. Vérifiez toujours les conditions auprès de l'organisme responsable avant de déposer une demande.</p>
 </div></footer>
-{script}
+{script}{js}
 </body>
 </html>
 """
@@ -415,6 +419,7 @@ def article_page(a, arts):
 <p class="disclaimer">Information à titre indicatif. Vérifiez les conditions auprès de l'organisme responsable avant de déposer une demande. Une erreur? <a href="/corrections/">Signalez-la</a>.</p>
 </div>
 </article>
+{outils.tool_box(a['category'])}
 {rel_block(a, related_articles(a, arts))}"""
     sec = f"/categorie/{c['slug']}/"
     schema = [article_schema("NewsArticle", a, c["name"]), crumbs((c["name"], sec), (a["court"], a["path"]))]
@@ -444,6 +449,7 @@ def fixed_page(m, arts):
 {inner}
 <p class="disclaimer">Information à titre indicatif. Vérifiez les conditions auprès de l'organisme responsable. Une erreur? <a href="/corrections/">Signalez-la</a>.</p>
 </article>
+{outils.tool_box(m['category'])}
 {rel_block(m, extra)}"""
     schema = [article_schema("Article", m, "Guides"), crumbs(("Guides", "/guides/"), (m["court"], m["path"]))]
     write(m["path"], layout(m["title"], m["description"], m["path"], body, schema=schema, og_type="article",
@@ -508,12 +514,15 @@ def build():
     past = sorted([a for a in arts if a.get("deadline") and a["deadline"] < today], key=lambda a: a["deadline"], reverse=True)
 
     # Accueil : dates limites d'abord, puis nouvelles, puis guides
-    up_html = (deadlines_html(future[:6]) + '<a class="more" href="/calendrier/">Voir tout le calendrier →</a>'
+    up_html = (deadlines_html(future[:5]) + '<a class="more" href="/calendrier/">Voir tout le calendrier →</a>'
                if future else "<p>Aucune date limite à venir pour le moment.</p>")
     home = f"""<h1 class="home">Les subventions et programmes d'aide pour les PME du Québec, avant la date limite</h1>
 <p class="lead">{esc(CONFIG['intro'])}</p>
+{outils.chips_home()}
 <h2 class="section-title">Prochaines dates limites</h2>
 {up_html}
+<h2 class="section-title">Outils gratuits</h2>
+{cards_html(outils.OUTILS)}
 <h2 class="section-title">Dernières nouvelles</h2>
 {list_html(arts[:10], "h3")}
 <p><a class="more" href="/nouvelles/">Toutes les nouvelles →</a></p>
@@ -564,14 +573,40 @@ def build():
            f"de la plus proche à la plus lointaine.</p>"
            + '<h2 class="section-title">À venir</h2>'
            + (deadlines_html(future) if future else "<p>Aucune date limite à venir pour le moment.</p>")
+           + outils.agenda_box("dates-limites.ics", "ces dates limites")
            + '<h2 class="section-title">Aussi utile</h2><ul>'
              '<li>Beaucoup de programmes acceptent les demandes en continu : voir le <a href="/subventions-pme-quebec/">guide des subventions pour PME</a>.</li>'
+             '<li>Salons, forums et congrès : voir les <a href="/evenements-entrepreneurs-quebec/">événements pour entrepreneurs au Québec</a>.</li>'
              '<li>Échéances fiscales et administratives (T4 et relevés 1, impôt, CNESST) : voir le <a href="/calendrier-fiscal-pme-quebec/">calendrier fiscal des PME du Québec</a>.</li></ul>'
            + ('<h2 class="section-title">Dates limites passées</h2><ul class="arch">' + "".join(
                f'<li><time datetime="{a["deadline"]}">{fr_date(a["deadline"])}</time><a href="{a["path"]}">{esc(a["court"])}</a></li>' for a in past) + "</ul>" if past else ""))
     write("/calendrier/", layout(f"Calendrier {year} des dates limites", cd, "/calendrier/", cal,
                                  seo_title=f"Calendrier des subventions {year} pour PME : dates limites",
                                  schema=collection_schema("Calendrier des dates limites", cd, "/calendrier/", future)))
+
+    # Outils (outils.py, données dans data/)
+    ctx = SimpleNamespace(today=today, fr_date=fr_date, mois=MOIS, mois_c=MOIS_C, tables=responsive_tables,
+                          by_slug={x["path"].strip("/"): x for x in arts + GUIDES})
+    tools = [outils.trouveur(ctx), outils.calculateur(ctx), outils.evenements(ctx)]
+    for o in tools:
+        app = {"@type": "WebApplication", "name": o["title"], "url": BASE + o["path"], "description": o["desc"], "inLanguage": "fr-CA",
+               "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "isAccessibleForFree": True,
+               "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CAD"}, "publisher": org_schema()}
+        page = {"@type": "WebPage", "name": o["title"], "url": BASE + o["path"], "description": o["desc"], "inLanguage": "fr-CA", "publisher": org_schema()}
+        write(o["path"], layout(o["title"], o["desc"], o["path"], o["body"], seo_title=o["seo"], active="/outils/", css=outils.CSS_OUTIL, js=o["js"],
+                                schema=[app if o["js"] else page, crumbs(("Outils", "/outils/"), (o["court"], o["path"]))]))
+    od = "Outils gratuits pour les PME du Québec : trouver une subvention, calculer le coût d'un employé en 2027 et repérer les événements pour entrepreneurs."
+    write("/outils/", layout("Outils gratuits pour les PME du Québec", od, "/outils/",
+                             f'<h1>Outils gratuits pour les PME du Québec</h1><p class="lead">Sans inscription. Vos réponses ne sont ni envoyées ni enregistrées.</p>{cards_html(outils.OUTILS)}'
+                             f'<h2 class="section-title">Aussi utile</h2>{cards_html([dict(path="/calendrier/", court="Calendrier des dates limites", resume="Toutes les prochaines dates de dépôt, à ajouter à votre agenda.")] + [g for g in GUIDES if g["path"] in ("/calendrier-fiscal-pme-quebec/", "/cotisations-employeur-quebec/", "/subventions-pme-quebec/")])}',
+                             schema=collection_schema("Outils gratuits", od, "/outils/", outils.OUTILS)))
+
+    # Agendas à abonnement (Outlook, Apple, Google)
+    (OUT / "dates-limites.ics").write_bytes(outils.ics("InfoPME Québec : dates limites", [
+        (a["slug"], a["deadline"], a["deadline"], "Date limite : " + a["court"], "", BASE + a["path"], a["updated"]) for a in future]).encode("utf-8"))
+    (OUT / "evenements.ics").write_bytes(outils.ics("InfoPME Québec : événements", [
+        (slugify(e["nom"]) + "-" + str(e["debut"]), e["debut"], e.get("fin") or e["debut"], e["nom"],
+         ", ".join(x for x in (e.get("lieu"), e["ville"]) if x), e["url"], e["verifie"]) for e in outils.evenements_a_venir(ctx)[0]]).encode("utf-8"))
 
     write("/404.html", layout("Page introuvable", "Cette page n'existe pas ou a été déplacée.", "/404.html",
                               '<h1>Page introuvable</h1><p class="lead">Cette page n\'existe pas ou a été déplacée. Ces pages pourraient vous aider :</p>'
@@ -580,6 +615,7 @@ def build():
     # Sitemaps : lastmod = vraie date de modification (omise si inconnue), sinon Google l'ignore partout
     urls = [("/", newest(arts + GUIDES))] + [(a["path"], a["updated"]) for a in arts] + \
            [(m["path"], m["updated"] if m["guide"] else None) for m in pages] + \
+           [(o["path"], o["updated"]) for o in tools] + [("/outils/", newest(tools))] + \
            [("/calendrier/", cal_upd), ("/guides/", newest(GUIDES)), ("/nouvelles/", max(a["date"] for a in arts))] + \
            [(f"/categorie/{c['slug']}/", newest([a for a in arts if a["category"] == c["slug"]])) for c in cats]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
@@ -611,6 +647,9 @@ def build():
     (OUT / "CNAME").write_text(CONFIG["domain"] + "\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
 
+    for o in tools:
+        if len(o["seo"]) > 67 or not 90 <= len(o["desc"]) <= 165:
+            print(f"AVERTISSEMENT : {o['path']} — titre {len(o['seo'])}, description {len(o['desc'])} caractères")
     for m in arts + pages:  # avertissements SEO (n'arrêtent pas la génération)
         t = m.get("titre_seo") or m["title"]
         if len(t) > 67:

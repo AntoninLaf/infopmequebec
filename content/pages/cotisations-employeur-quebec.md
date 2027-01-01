@@ -29,7 +29,7 @@ Chaque année, les maximums des cotisations sur la paie changent au 1er janvier.
 
 ## Combien coûtent les charges sociales d'un employé en 2027?
 
-Voici notre calcul, à partir des taux de 2027, pour trois salaires annuels. Il vise un employé à temps plein toute l'année, dans une PME dont la masse salariale totale est de 1 million de dollars ou moins, hors des secteurs primaire et manufacturier.
+Pour un autre salaire ou votre propre taux de CNESST, utilisez notre [calculateur du coût d'un employé](/calculateur-cout-employe-quebec/). Voici notre calcul, à partir des taux de 2027, pour trois salaires annuels. Il vise un employé à temps plein toute l'année, dans une PME dont la masse salariale totale est de 1 million de dollars ou moins, hors des secteurs primaire et manufacturier.
 
 | Cotisation de l'employeur | Salaire de 40 000 $ | Salaire de 60 000 $ | Salaire de 90 000 $ |
 |---|---|---|---|
