@@ -447,3 +447,12 @@
 - Veille par recherche : salaire minimum 2027 (aucune annonce officielle); Québec.ca (aucun communiqué pour les PME après le no 73609 du 18 déc.); DEC (rien de nouveau). Communiqué IQ « 4 G$ » (no 73376) revu : déjà noté le 7 déc., bilan de grand V, pas un nouveau programme. Fonds régional de transformation alimentaire : page de DEC encore refusée (PROVENANCE_REQUIRED); article inchangé.
 - IndexNow : workflow du 30 déc. (12 h 51 UTC) réussi. Celui de ce push à vérifier au prochain passage.
 - Rappel : rapport mensuel de décembre au premier passage de janvier (RAPPORTS.md + notification à Antonin).
+
+## 2027-01-01
+- Signalements (GitHub Issues) : aucun.
+- Mises à jour : /programme-services-conseils-mapaq-agriconseils-subvention/ — date du 1er janvier (contrats, guide) passée; page Québec.ca revérifiée (mise à jour le 15 déc. 2026, copie du 31 déc.) : volet 1 « en continu jusqu'au 15 janvier de chaque année »; volet 2 jusqu'au 15 février, au plus tard le 15 décembre 2027; volet 3 sans appel en cours. Titre, description, « À retenir », lead, analyse, `deadline` 2027-01-15, `updated`/`verified` 2027-01-01, ligne « Mise à jour ». Répercuté : pilier /subventions-pme-quebec/, calendrier fiscal (`updated` 2027-01-01), ce qui change au 1er janvier.
+- Publié : rien (jour de l'An, aucune nouvelle vérifiable). Ressource de référence de la semaine déjà publiée le 28 déc.
+- Rapport mensuel de décembre rédigé (RAPPORTS.md); export Search Console de décembre non reçu (dossier gsc/ et Google Drive vérifiés). Notification envoyée à Antonin.
+- Veille par recherche : salaire minimum 2027 (aucune annonce officielle), DEC (rien de nouveau), Fonds régional de transformation alimentaire (aucune page officielle dans les résultats, seulement un site tiers; article inchangé).
+- IndexNow : workflows du 30 déc. réussis (dernier IndexNow 52753671939). Celui de ce push à vérifier au prochain passage.
+

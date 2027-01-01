@@ -1,5 +1,32 @@
 # Rapports mensuels
 
+## Décembre 2026 (rapport du 2027-01-01)
+
+### Publication
+- **12 articles** publiés en décembre (17 en novembre), plus **8 guides et ressources de référence** : page ESSOR (7 déc.), calendrier fiscal 2027 (11 déc.), lexique des sigles (11 déc.), cotisations de l'employeur (14 déc.), salaire minimum (15 déc.), suivi de la révision des aides (18 déc.), ce qui change au 1er janvier (21 déc.), comparatif des aides à l'exportation et aux tarifs (28 déc.). Objectif d'une ressource de référence par semaine tenu depuis la demande d'Antonin du 11 déc.
+- Articles par catégorie : subventions 6 (PDTS et services-conseils du MAPAQ, Fonds régional de transformation alimentaire, CRITM PSO, SIITEC emballages, Alimentation santé), fiscalité 3 (mise à jour économique, retour de la TVQ, taux de 2,2 % de la DPE), règles 2 (commission D'Astous, règlement sur la violence à caractère sexuel), emploi 1 (Subvention salariale de Services Québec). Appels d'offres : 0. Total du site : 29 articles, 10 guides.
+- Aucune publication les jours sans nouvelle vérifiable (24, 25, 29-31 déc.) : règle du « zéro plutôt que du remplissage » appliquée.
+
+### Mises à jour et corrections
+- Mises à jour de fond : EEC et festivals passés en « période terminée » (3-4 déc.), Est de Montréal (+30 M$, 3 déc.), IRRT (1er et 28 déc. : 5 M$ pour les 50 à 499 ETP, volet sécurité alimentaire), mise à jour économique (document complet, 11 et 18 déc.), retour de la TVQ (21 déc.), révision des aides (Conseil de l'innovation, 29 déc.), IRIA (exclusions, 30 déc.), services-conseils du MAPAQ (1er janv. : date du 15 janvier).
+- Signalements des lecteurs : aucun en décembre.
+- Travaux avec Antonin : titres de recherche courts (`titre_seo`, 4 déc.), aucune sollicitation de liens (4 déc.), audit SEO et UI/UX (28 déc. : 13 pages qui débordaient sur téléphone corrigées, schémas sur les guides, /guides/ et /nouvelles/, Lighthouse mobile 100), retrait de la mention de l'éditeur (28 déc.).
+
+### Search Console
+- Export de décembre non reçu au moment du rapport (aucun fichier dans editorial/gsc/ après celui du 4 déc., rien trouvé dans Google Drive). Bilan fait sans lui; il sera lu dès son dépôt.
+- Rappel du dernier export (8 nov. au 2 déc.) : 1 053 impressions, 9 clics, position moyenne d'environ 10; gains sur les sigles de programmes (PAPDE, IRIA, IRRT, EEC en positions 5 à 9), termes génériques loin derrière (45 à 62).
+- IndexNow : workflow réussi à chaque push vérifié (dernier : 30 déc.).
+
+### Ce qui fonctionne
+- La couche de référence est en place (calendriers, taux, lexique, suivis, comparatif), mise à jour à la même URL : c'est elle qui doit gagner les recherches permanentes et les liens spontanés.
+- Filon repéré : les appels des regroupements sectoriels de recherche (CRITM, PRIMA, CRIBIQ) et les programmes du MAPAQ, peu couverts ailleurs et liés à une date limite.
+
+### Ce qui change en janvier
+- Salaire minimum 2027 : mise à jour de /salaire-minimum-quebec/, des cotisations et du calendrier fiscal le jour de l'annonce (annoncé fin janvier les années passées).
+- Bascules prévues : PDTS après le 11 janvier, services-conseils après le 15 janvier; guetter les dates PSCE volet 2 du printemps et une réouverture de CanExport PME.
+- Ressources de la file : aides pour démarrer une entreprise, pilier subventions salariales; article sur l'autorisation des aides ESSOR et DÉPART avant le 31 mars 2027 si la révision des aides ne change pas la donne.
+- Dès l'arrivée de l'export Search Console : retravailler titres et descriptions des pages en positions 3 à 15.
+
 ## Novembre 2026 (rapport du 2026-12-01)
 
 ### Publication
