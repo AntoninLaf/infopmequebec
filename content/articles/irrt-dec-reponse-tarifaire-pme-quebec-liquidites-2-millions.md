@@ -1,14 +1,14 @@
 ---
 title: "Initiative régionale de réponse tarifaire (DEC) : jusqu'à 5 M$ non remboursables en liquidités pour les entreprises touchées par les tarifs"
-titre_seo: "IRRT de DEC : 2 M$ à 5 M$ en liquidités pour les PME touchées"
+titre_seo: "IRRT de DEC : jusqu'à 5 M$ en liquidités pour les PME touchées"
 description: "IRRT de DEC : liquidités non remboursables jusqu'à 2 M$ (petites) ou 5 M$ (moyennes entreprises), aide aux projets et volet sécurité alimentaire. Critères."
 date: 2026-11-12
-updated: 2026-12-28
+updated: 2027-01-01
 category: subventions
 verified: 2026-12-28
 retenir:
   - "L'**Initiative régionale de réponse tarifaire (IRRT)** de DEC **accepte les demandes** en continu; aucune date limite de dépôt n'est publiée."
-  - "Soutien de la liquidité **non remboursable** : jusqu'à **2 M$** pour une petite entreprise (jusqu'à 49 ETP) et jusqu'à **5 M$** pour une entreprise de taille moyenne (50 à 499 ETP), jusqu'à 50 % des coûts admissibles, pendant au plus **12 mois**, au plus tard le **31 mars 2028**."
+  - "Soutien de la liquidité **non remboursable** : jusqu'à **2 M$** pour une petite entreprise (jusqu'à 49 ETP) et jusqu'à **5 M$** pour une entreprise de taille moyenne (50 à 499 ETP), jusqu'à 50 % des coûts admissibles, sans dépasser la moitié de la masse salariale ni le besoin de trésorerie prévu, pendant au plus **12 mois**, au plus tard le **31 mars 2028**."
   - "Projets de réorientation : jusqu'à **1 M$ non remboursable** (50 % des coûts) ou **plus de 1 M$ remboursable sans intérêt** (75 % des coûts), terminés au plus tard le **31 mars 2029**."
   - "Admissibilité : entreprise à but lucratif constituée en société au Québec, **chiffre d'affaires d'au moins 1 M$**, viable avant l'imposition des droits de douane et touchée par ceux-ci (ex. **25 % du chiffre d'affaires** en biens finalement exportés vers les États-Unis)."
   - "Volet **Fonds pour la sécurité alimentaire** : projets d'entreprises qui renforcent la sécurité alimentaire, sans avoir à démontrer d'effet des droits de douane; coûts admissibles depuis le **11 juin 2026** au plus tôt, projets terminés au plus tard le **31 mars 2028**."
@@ -27,9 +27,9 @@ Selon la page officielle de DEC, l'entreprise doit :
 - avoir généré un **chiffre d'affaires annuel d'au moins 1 M$** au cours d'un ou des deux derniers exercices financiers;
 - avoir été **viable avant l'imposition des droits de douane** (selon la foire aux questions, les entreprises établies après le 21 mars 2025 peuvent être examinées au cas par cas);
 - démontrer qu'elle est touchée par les droits de douane, en répondant à au moins un des critères suivants :
-  - exercer ses activités dans un secteur touché par les droits de douane imposés en vertu de l'article 338 ou 232;
-  - tirer **au moins 25 % de son chiffre d'affaires** de biens finalement exportés vers les **États-Unis**;
-  - subir les répercussions des droits de douane ou de l'incertitude qu'ils créent (hausse du coût des intrants, perturbation de la chaîne d'approvisionnement, perte de revenus ou de clients).
+    - exercer ses activités dans un secteur touché par les droits de douane imposés en vertu de l'article 338 ou 232;
+    - tirer **au moins 25 % de son chiffre d'affaires** de biens finalement exportés vers les **États-Unis**;
+    - subir les répercussions des droits de douane ou de l'incertitude qu'ils créent (hausse du coût des intrants, perturbation de la chaîne d'approvisionnement, perte de revenus ou de clients).
 
 Selon la foire aux questions, l'entreprise est normalement un fabricant, un fournisseur ou une entreprise à valeur ajoutée.
 

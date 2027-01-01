@@ -1,5 +1,13 @@
 # Plan éditorial et SEO
 
+## À vérifier en premier (suite des tests du 2027-01-01)
+1. **DÉPART et ESSOR (1A, 1B/1C, volet 2, guide)** : sources vérifiées en novembre et décembre, aides à faire autoriser d'ici le 31 mars 2027. Relire les pages d'Investissement Québec, mettre `verified` à jour. Chercher une liste officielle des 25 MRC de DÉPART et la définition d'« impact budgétaire ».
+2. **Subvention salariale** : rouvrir le guide (version du 3 mars 2026) et confirmer le taux de 50 %; l'outil de lecture a servi une copie de 2023 qui indique 40 %.
+3. **Salons industriels du Groupe Pageau** : trouver la page officielle qui affiche dates, lieu et heures, et remplacer le lien d'accueil; sinon retirer les trois fiches au printemps.
+4. **Panorama** : lire la page complète d'Investissement Québec (taux, secteurs, chiffre d'affaires).
+5. PDTS : la limite entre « achat de matériel » (admis) et « immobilisations » (exclues). Festivals : l'objet des volets 3 et 4. Acomptes de Revenu Québec et CO-17 au calendrier fiscal. Décrets : lesquels visent d'autres régions que Montréal.
+6. Nom du ministère : « Développement économique, Innovation et Énergie » depuis l'automne 2026; les sources plus anciennes gardent leur titre d'origine.
+
 ## Positionnement
 Le site francophone le plus fiable et le plus rapide pour savoir quelles aides financières une PME québécoise peut demander maintenant, et avant quand.
 
@@ -54,8 +62,9 @@ Publiées :
 - /revision-aides-entreprises-quebec/ (2026-12-18) : suivi daté de la révision des aides (prêts pardonnables, FDE, C3i, subventions, échéances des cadres). **À mettre à jour à chaque annonce**, sinon au 1er de chaque mois; surveiller surtout l'après-31 mars 2027 d'ESSOR et de DÉPART.
 - /aides-exportation-tarifs-douaniers-pme-quebec/ (2026-12-28) : comparatif PSCE, CanExport PME, IRRT, PAUPME. **À revoir chaque mois** et dès l'annonce des périodes PSCE du printemps 2027 ou d'une réouverture de CanExport PME. À compléter : FORCE et Panorama (IQ) après lecture de leurs pages officielles.
 - /ce-qui-change-1er-janvier-pme-quebec/ (2026-12-21) : changements du tournant 2027 (paie, impôt, dividendes, taxes, échéances de janvier). **À mettre à jour en janvier** : salaire minimum 2027, plan TVQ biens usagés, mesures annoncées après le 11 déc. (page RQ). Refaire à la même URL en décembre 2027 pour 2028.
+- /aide-demarrer-reprendre-entreprise-quebec/ (2027-01-01) : Réseau accès PME, FLI, Repreneuriat Québec, aides terminées. À compléter seulement avec des sources officielles lues : Futurpreneur, PME MTL (Montréal n'est pas sur la liste des FLI), BDC, Evol.
 File (par ordre de valeur estimée) :
-4. **Aides pour démarrer une entreprise au Québec** (Soutien au travail autonome, Futurpreneur, PME MTL, fonds locaux, BDC) : forte demande permanente; seulement les programmes vérifiés.
+4. **Financer une jeune entreprise techno au Québec** (PARI du CNRC, RS&DE, CDAEIA, PME MTL, IRIA) : manque relevé par les tests du 2027-01-01.
 5. **Pilier Subventions salariales et aide à l'embauche** (Services Québec, EEC, Productivité-Compétences, aides ciblées) : requêtes visibles (subvention salariale 12-64).
 8. **Amortissement immédiat / Mégadéduction : guide pratique** quand la loi fédérale est adoptée (biens, catégories, exemples officiels), sans cannibaliser l'article de la mise à jour.
 

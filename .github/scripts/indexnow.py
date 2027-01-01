@@ -25,7 +25,7 @@ else:
         if m:
             urls.append(f"{base}/{m.group(2)}/")
     outils = {"data/programmes.yml": "trouver-subvention-pme", "data/taux-paie.yml": "calculateur-cout-employe-quebec",
-              "data/evenements.yml": "evenements-entrepreneurs-quebec"}
+              "data/evenements.yml": "evenements-entrepreneurs-quebec", "data/echeances.yml": "calendrier"}
     urls += [f"{base}/{outils[f]}/" for f in changed if f in outils]
     if any(f.startswith("content/articles/") for f in changed):
         urls += [f"{base}/", f"{base}/calendrier/"]

@@ -3,11 +3,13 @@ title: "Transformation métallique : le CRITM finance jusqu'à 40 % d'un projet 
 titre_seo: "CRITM, 35e appel PSO : jusqu'à 1,5 M$, dépôt le 19 février"
 description: "35e appel à projets PSO du CRITM : jusqu'à 40 % des dépenses, max. 1,5 M$ par projet, pour la R-D en transformation des métaux. Date limite : 19 février 2027."
 date: 2026-12-22
+updated: 2027-01-01
 category: subventions
+pour: "recherche sur la transformation des métaux, avec une institution de recherche"
 deadline: 2027-02-19
 verified: 2026-12-22
 retenir:
-  - "Le **35e appel à projets PSO** du CRITM, en collaboration avec le ministère de l'Économie, de l'Innovation et de l'Énergie, a pour date limite le **19 février 2027** (aucune heure indiquée)."
+  - "Le **35e appel à projets PSO** du CRITM, en collaboration avec le ministère du Développement économique, de l'Innovation et de l'Énergie, a pour date limite le **19 février 2027** (aucune heure indiquée)."
   - "Il finance des projets de **recherche et développement** en transformation métallique, menés par une **entreprise** avec une **institution de recherche reconnue**, qui dépose la demande."
   - "Avec une PME (249 employés ou moins au niveau mondial), le CRITM finance jusqu'à **40 % des dépenses admissibles**; la PME doit fournir au moins **20 % du projet en espèces**."
   - "Maximum de **1,5 M$ par projet (500 000 $ par an)**, sur au plus **36 mois**."
@@ -16,7 +18,7 @@ sources:
   - name: "CRITM — Guide des 33e, 34e et 35e appels à projets PSO 2026-2027 (mis à jour le 13 août 2026, PDF)"
     url: "https://www.critm.ca/wp-content/uploads/2026/09/33e_34e_35e_Appels_2026-2027_PSO_Guide.pdf"
 ---
-Les entreprises de la transformation des métaux ont jusqu'au 19 février 2027 pour faire financer un projet de recherche avec une institution de recherche reconnue. Le **Consortium de recherche et d'innovation en transformation métallique** (CRITM) lance son 35e appel à projets dans le cadre du programme de soutien aux organismes de recherche et de développement (PSO), en collaboration avec le ministère de l'Économie, de l'Innovation et de l'Énergie (MEIE). Avec une PME au projet, l'aide peut atteindre 40 % des dépenses admissibles et 1,5 M$.
+Les entreprises de la transformation des métaux ont jusqu'au 19 février 2027 pour faire financer un projet de recherche avec une institution de recherche reconnue. Le **Consortium de recherche et d'innovation en transformation métallique** (CRITM) lance son 35e appel à projets dans le cadre du programme de soutien aux organismes de recherche et de développement (PSO), en collaboration avec le ministère du Développement économique, de l'Innovation et de l'Énergie (MEIE). Avec une PME au projet, l'aide peut atteindre 40 % des dépenses admissibles et 1,5 M$.
 
 ## Qui est admissible?
 
@@ -67,7 +69,7 @@ Le guide ne précise pas le délai de réponse. Les personnes-ressources du CRIT
 
 ## Notre analyse : ce que les PME doivent savoir
 
-**Ce n'est pas une subvention que la PME demande seule.** Le dossier passe par un chercheur. Si vous n'avez pas déjà un partenaire de recherche, huit semaines, c'est court : commencez par là.
+**Ce n'est pas une subvention que la PME demande seule.** Le dossier passe par un chercheur. Si vous n'avez pas déjà un partenaire de recherche, commencez par là : le dépôt est le 19 février 2027.
 
 **Prévoyez l'argent comptant.** Une PME doit mettre au moins 20 % du projet en espèces. Le temps de vos employés ne remplace pas cette part.
 

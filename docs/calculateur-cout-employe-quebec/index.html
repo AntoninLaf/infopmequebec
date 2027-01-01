@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Calculateur du coût d&#x27;un employé au Québec en 2027</title>
-<meta name="description" content="Calculez le coût réel d&#x27;un employé au Québec en 2027 : salaire, RRQ, RQAP, assurance-emploi, FSS, normes du travail et CNESST. Gratuit, sans inscription.">
+<meta name="description" content="Calculez le coût réel d&#x27;un employé au Québec en 2027 : salaire, pourboires, RRQ, RQAP, assurance-emploi, FSS, normes du travail et CNESST. Gratuit.">
 <link rel="canonical" href="https://infopmequebec.com/calculateur-cout-employe-quebec/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:site_name" content="InfoPME Québec">
 <meta property="og:locale" content="fr_CA">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Calculateur du coût d&#x27;un employé au Québec en 2027">
-<meta property="og:description" content="Calculez le coût réel d&#x27;un employé au Québec en 2027 : salaire, RRQ, RQAP, assurance-emploi, FSS, normes du travail et CNESST. Gratuit, sans inscription.">
+<meta property="og:description" content="Calculez le coût réel d&#x27;un employé au Québec en 2027 : salaire, pourboires, RRQ, RQAP, assurance-emploi, FSS, normes du travail et CNESST. Gratuit.">
 <meta property="og:url" content="https://infopmequebec.com/calculateur-cout-employe-quebec/">
 <meta property="og:image" content="https://infopmequebec.com/partage.png">
 <meta property="og:image:width" content="1200">
@@ -26,95 +26,107 @@
 <style>
 :root{--ink:#14171c;--muted:#5d6672;--line:#e2e5ea;--soft:#f4f6f9;--navy:#0f2a4a;--navy-2:#1d3d66;--gold:#b8892b;--gold-ink:#8a6414;--gold-bg:#faf5ea;--paper:#fff;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
-body{margin:0;font:17px/1.65 var(--sans);color:var(--ink);background:var(--paper);overflow-wrap:break-word}
+body{margin:0;font:1.0625rem/1.65 var(--sans);color:var(--ink);background:var(--paper);overflow-wrap:break-word}
 a{color:var(--navy-2);text-underline-offset:2px}a:hover{color:var(--gold-ink)}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:2px}
+:focus-visible{outline:3px solid var(--gold-ink);outline-offset:2px;border-radius:2px}
 .skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;z-index:9;background:#fff;padding:8px 14px}
-h1,h2,h3,.brand{font-family:var(--serif);text-wrap:pretty}
+h1,h2,h3,.brand{font-family:var(--serif);text-wrap:pretty}.nw{white-space:nowrap}.em{display:inline-block;max-width:100%;overflow-wrap:anywhere}
 .wrap{max-width:780px;margin:0 auto;padding:0 20px}
-.topbar{background:var(--navy);color:#cfd8e3;font-size:13px}.topbar .wrap{padding-top:6px;padding-bottom:6px;display:flex;justify-content:space-between;gap:12px}
-header.site{border-bottom:3px double var(--navy)}
-header.site .wrap{text-align:center;padding-top:22px}
-.brand{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:38px;line-height:1;color:var(--navy);text-decoration:none;letter-spacing:-.02em}.brand b{font-weight:inherit}.brand span{color:var(--gold)}.flag{height:.8em;width:auto;flex:none;box-shadow:0 0 0 1px rgba(15,42,74,.25)}
-.tag{margin:6px 0 14px;color:var(--muted);font:italic 14px var(--serif)}
+.topbar{background:var(--navy);color:#cfd8e3;font-size:0.8125rem}.topbar .wrap{padding-top:6px;padding-bottom:6px;display:flex;justify-content:space-between;gap:12px}
+.site-h{border-bottom:3px double var(--navy)}
+.site-h .wrap{text-align:center;padding-top:22px}
+.brand{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:2.375rem;line-height:1;color:var(--navy);text-decoration:none;letter-spacing:-.02em}.brand b{font-weight:inherit}.brand span{color:var(--gold)}.flag{height:.8em;width:auto;flex:none;box-shadow:0 0 0 1px rgba(15,42,74,.25)}
+.tag{margin:6px 0 14px;color:var(--muted);font:italic 0.875rem var(--serif)}
 nav.main{display:flex;justify-content:center;flex-wrap:wrap;gap:0 22px;border-top:1px solid var(--line);padding:5px 0}
-nav.main a{color:var(--ink);text-decoration:none;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap;padding:6px 0 4px;border-bottom:2px solid transparent}nav.main a:hover{color:var(--gold-ink)}nav.main a[aria-current]{color:var(--navy);border-color:var(--gold)}
+nav.main a{color:var(--ink);text-decoration:none;font-size:0.8125rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap;padding:6px 0 4px;border-bottom:2px solid transparent}nav.main a:hover{color:var(--gold-ink)}nav.main a[aria-current]{color:var(--navy);border-color:var(--gold)}
 main{padding:30px 0 48px}
-h1{font-size:34px;line-height:1.18;letter-spacing:-.01em;margin:.15em 0 .45em;color:var(--navy)}h1.home{font-size:27px;margin-top:0}
-h2{font-size:24px;line-height:1.3;margin:1.8em 0 .5em;color:var(--navy)}h3{font-size:20px;line-height:1.35;margin:1.5em 0 .4em}
-.lead{font-size:18px;color:#333}
-.meta{color:var(--muted);font-size:14px;margin:0 0 12px}
-.kicker{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--gold-ink);text-decoration:none}a.kicker:hover{text-decoration:underline}
-.section-title{font:800 13px var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--navy);border-bottom:2px solid var(--navy);padding-bottom:8px;margin:44px 0 4px}.lead+.section-title{margin-top:28px}
-.deadline{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:13px;line-height:1.5;padding:3px 10px;border-radius:2px}.deadline.done{background:#e7eaef;color:#4a525d}
+h1{font-size:2.125rem;line-height:1.18;letter-spacing:-.01em;margin:.15em 0 .45em;color:var(--navy)}h1.home{font-size:1.6875rem;margin-top:0}
+h2{font-size:1.5rem;line-height:1.3;margin:1.8em 0 .5em;color:var(--navy)}h3{font-size:1.25rem;line-height:1.35;margin:1.5em 0 .4em}
+.lead{font-size:1.125rem;color:#333}
+.meta{color:var(--muted);font-size:0.875rem;margin:0 0 12px}
+.kicker{display:inline-block;font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--gold-ink);text-decoration:none}a.kicker{padding:4px 0}a.kicker:hover{text-decoration:underline}
+.section-title{font:800 0.8125rem var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--navy);border-bottom:2px solid var(--navy);padding-bottom:8px;margin:44px 0 4px}.lead+.section-title{margin-top:28px}
+.deadline{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:0.8125rem;line-height:1.5;padding:3px 10px;border-radius:2px}.deadline.done{background:#e7eaef;color:#4a525d}
 .left{font-weight:700;color:var(--gold-ink)}.left.soon{color:#b42318}.deadline .left,.deadline .left.soon{color:#fff}
 .retenir{background:var(--gold-bg);border-left:4px solid var(--gold);padding:16px 20px;margin:22px 0;border-radius:2px}
-.retenir h2{margin:0 0 6px;font-size:18px}.retenir ul{margin:0;padding-left:20px}.retenir li+li{margin-top:6px}
-.toc{border:1px solid var(--line);border-top:3px solid var(--navy);padding:14px 20px;margin:22px 0;font-size:15px}.toc b{font-family:var(--serif);font-size:17px;color:var(--navy)}.toc ol{margin:6px 0 0;padding-left:20px;columns:2;column-gap:32px}.toc li{break-inside:avoid;padding:3px 0}
-table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px;line-height:1.5}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--soft);color:var(--navy)}
+.retenir h2{margin:0 0 6px;font-size:1.125rem}.retenir ul{margin:0;padding-left:20px}.retenir li+li{margin-top:6px}
+.toc{border:1px solid var(--line);border-top:3px solid var(--navy);padding:14px 20px;margin:22px 0;font-size:0.9375rem}.toc b{font-family:var(--serif);font-size:1.0625rem;color:var(--navy)}.toc ol{margin:6px 0 0;padding-left:20px;columns:2;column-gap:32px}.toc li{break-inside:avoid;padding:3px 0}
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:0.9375rem;line-height:1.5}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--soft);color:var(--navy)}
 .tw{overflow-x:auto;margin:16px 0}.tw table{margin:0}
-.sources{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;font-size:15px}.sources li{margin:4px 0}
-.disclaimer{font-size:14px;color:var(--muted);background:var(--soft);padding:12px 16px;border-radius:2px}
+.sources{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;font-size:0.9375rem}.sources li{margin:4px 0}
+.disclaimer{font-size:0.875rem;color:var(--muted);background:var(--soft);padding:12px 16px;border-radius:2px}
 ul.list{list-style:none;padding:0;margin:0}ul.list li{padding:18px 0;border-bottom:1px solid var(--line)}
-ul.list h2,ul.list h3{margin:3px 0 5px;font-size:21px;line-height:1.3}ul.list h2 a,ul.list h3 a{color:var(--ink);text-decoration:none}ul.list h2 a:hover,ul.list h3 a:hover{color:var(--navy-2);text-decoration:underline}
-ul.list p{margin:0;color:var(--muted);font-size:15px;line-height:1.55}ul.list .meta{font-size:13px;margin:0}ul.list .deadline{margin-top:8px}
+ul.list h2,ul.list h3{margin:3px 0 5px;font-size:1.3125rem;line-height:1.3}ul.list h2 a,ul.list h3 a{color:var(--ink);text-decoration:none}ul.list h2 a:hover,ul.list h3 a:hover{color:var(--navy-2);text-decoration:underline}
+ul.list p{margin:0;color:var(--muted);font-size:0.9375rem;line-height:1.55}ul.list .meta{font-size:0.8125rem;margin:0}ul.list .deadline{margin-top:8px}
 .dl{list-style:none;padding:0;margin:0 0 8px}
 .dl li{display:grid;grid-template-columns:74px 1fr;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
 .dl .day{text-align:center;border:2px solid var(--navy);border-radius:2px;line-height:1.1;padding:6px 0}
-.dl .day b{display:block;font-family:var(--serif);font-size:28px;color:var(--navy)}.dl .day small{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.dl a.t{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--ink);text-decoration:none;line-height:1.3}.dl a.t:hover{color:var(--navy-2);text-decoration:underline}.dl p{margin:3px 0 0;font-size:14px;color:var(--muted)}
+.dl .day b{display:block;font-family:var(--serif);font-size:1.75rem;color:var(--navy)}.dl .day small{font-size:0.6875rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.dl a.t{font-family:var(--serif);font-size:1.1875rem;font-weight:700;color:var(--ink);text-decoration:none;line-height:1.3}.dl a.t:hover{color:var(--navy-2);text-decoration:underline}.dl p{margin:3px 0 0;font-size:0.875rem;color:var(--muted)}.dl .nt{color:#734c00;font-weight:600}.nt{color:#734c00}[hidden]{display:none!important}
 .cards{list-style:none;padding:0;margin:16px 0;display:grid;grid-template-columns:1fr 1fr;gap:14px}.cards li{border:1px solid var(--line);border-top:3px solid var(--navy);padding:14px 16px;position:relative}.cards li:hover{border-top-color:var(--gold);background:var(--soft)}
-.cards a{font-family:var(--serif);font-size:18px;font-weight:700;line-height:1.3;color:var(--navy);text-decoration:none}.cards a::after{content:"";position:absolute;inset:0}.cards p{margin:6px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
-.arch{list-style:none;padding:0;margin:0}.arch li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);line-height:1.45}.arch time{color:var(--muted);font-size:14px;padding-top:2px}
-.rel{border-top:3px double var(--navy);margin-top:40px}.rel h2{font-size:20px;margin:22px 0 6px}.rel ul{padding-left:20px;margin:0}.rel li{padding:4px 0}
-.more{display:inline-block;padding:6px 0;font-size:15px;font-weight:700;text-decoration:none}.more:hover{text-decoration:underline}
-footer.site{border-top:3px double var(--navy);background:var(--soft);color:var(--muted);font-size:14px;padding:28px 0 36px}
+.cards a{font-family:var(--serif);font-size:1.125rem;font-weight:700;line-height:1.3;color:var(--navy);text-decoration:none}.cards a::after{content:"";position:absolute;inset:0}.cards p{margin:6px 0 0;font-size:0.875rem;line-height:1.5;color:var(--muted)}
+.arch{list-style:none;padding:0;margin:0}.arch li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);line-height:1.45}.arch time{color:var(--muted);font-size:0.875rem;padding-top:2px}
+.rel{border-top:3px double var(--navy);margin-top:40px}.rel h2{font-size:1.25rem;margin:22px 0 6px}.rel ul{padding-left:20px;margin:0}.rel li{padding:4px 0}
+.more{display:inline-block;padding:6px 0;font-size:0.9375rem;font-weight:700;text-decoration:none}.more:hover{text-decoration:underline}
+footer.site{border-top:3px double var(--navy);background:var(--soft);color:var(--muted);font-size:0.875rem;padding:28px 0 36px}
 footer.site a{color:var(--navy-2);text-decoration:none}footer.site a:hover{text-decoration:underline}
-.fcols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:24px;margin:18px 0}.fcols b{display:block;color:var(--navy);font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}.fcols a{display:block;padding:4px 0}
+.fcols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:24px;margin:18px 0}.fcols b{display:block;color:var(--navy);font-size:0.75rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}.fcols a{display:block;padding:4px 0}.fil{font-size:0.875rem;margin:0 0 6px;color:var(--muted)}.fil a{display:inline-block;padding:3px 0}.fil .kicker{font-size:0.75rem}
 .flag-f{height:18px;width:auto;vertical-align:-3px;margin-right:8px;box-shadow:0 0 0 1px rgba(15,42,74,.25)}
 @media(max-width:640px){
-.topbar span:last-child,.tag{display:none}body{font-size:16px}main{padding-top:24px}.lead{font-size:16px}h1{font-size:27px}h1.home{font-size:25px}h2{font-size:22px}
-header.site .wrap{padding-top:18px}.brand{font-size:30px;gap:9px;margin-bottom:14px}nav.main{gap:0 16px}nav.main a{font-size:12px;letter-spacing:.03em;padding-top:8px}
-.dl li{grid-template-columns:60px 1fr;gap:12px;align-items:start}.dl .day b{font-size:22px}.dl a.t{font-size:17px}ul.list h2,ul.list h3{font-size:19px}
+.topbar span:first-child,.tag{display:none}.topbar .wrap{justify-content:center}body{font-size:1rem}main{padding-top:24px}.lead{font-size:1rem}h1{font-size:1.6875rem}h1.home{font-size:1.5625rem}h2{font-size:1.375rem}
+.site-h .wrap{padding-top:18px}.brand{font-size:1.875rem;gap:9px;margin-bottom:14px}nav.main{gap:0 14px;justify-content:space-evenly}nav.main a{font-size:0.78125rem;letter-spacing:0;padding:10px 1px 8px}
+.dl li{grid-template-columns:60px 1fr;gap:12px;align-items:start}.dl .day b{font-size:1.375rem}.dl a.t{font-size:1.0625rem}ul.list h2,ul.list h3{font-size:1.1875rem}
 .toc ol{columns:1}.cards{grid-template-columns:1fr}.fcols{grid-template-columns:1fr 1fr}.fcols div:first-child{grid-column:1/-1}.fcols a{padding:6px 0}.arch li{grid-template-columns:1fr;gap:0}
 .tc,.tc tbody,.tc tr,.tc td{display:block;border:0}.tc thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .tc tr{border:1px solid var(--line);border-top:3px solid var(--navy);margin-bottom:14px}.tc td{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding:8px 12px;border-bottom:1px solid var(--line)}.tc td:last-child{border-bottom:0}
-.tc td::before{content:attr(data-label);font-size:13px;font-weight:700;color:var(--muted)}.tc td:first-child{display:block;background:var(--soft);font-weight:700}.tc td:first-child::before{content:none}
+.tc td::before{content:attr(data-label);font-size:0.8125rem;font-weight:700;color:var(--muted)}.tc td:first-child{display:block;background:var(--soft);font-weight:700}.tc td:first-child::before{content:none}.t2 td{display:block}.t2 td::before{content:none}
+@supports (content:"a"/""){.tc td::before{content:attr(data-label)/""}.tc td:first-child::before,.t2 td::before{content:none}}
+th,td{overflow-wrap:anywhere;hyphens:auto}.tw th,.tw td{overflow-wrap:normal;hyphens:manual}
 }
-@media print{.topbar,nav.main,footer.site,.rel,.toc{display:none}body{font-size:12pt}}
+@media(max-width:300px){.fcols{grid-template-columns:1fr}}
+@media(forced-colors:active){nav.main a:not([aria-current]){border-color:Canvas}}
+@media print{.topbar,nav.main,footer.site,.rel,.toc,.box,.hook,.skip,.fil{display:none}body{font-size:10.5pt;line-height:1.45}main{padding:12px 0}h1{font-size:20pt}h2{font-size:14pt}h1,h2,h3{break-after:avoid}tr,li,.retenir{break-inside:avoid}.wrap{max-width:none}
+.sources a::after,.src a::after{content:" (" attr(href) ")";font-size:8.5pt;overflow-wrap:anywhere}}
 
 .hook{margin:20px 0 0}.hook p{margin:0 0 8px;font-weight:700;color:var(--navy)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
-.chips a,.chips label{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:1px solid #b9c2cf;border-radius:20px;background:#fff;color:var(--navy);font-size:15px;font-weight:600;line-height:1.25;text-decoration:none;cursor:pointer}
+.chips a,.chips label{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:1px solid #b9c2cf;border-radius:20px;background:#fff;color:var(--navy);font-size:0.9375rem;font-weight:600;line-height:1.25;text-decoration:none;cursor:pointer}
 .chips a:hover,.chips label:hover{border-color:var(--navy);background:var(--soft)}
-.box{border:1px solid var(--line);border-top:3px solid var(--gold);background:var(--gold-bg);padding:16px 20px;margin:32px 0 0}.box b{display:block;font:700 19px/1.3 var(--serif);color:var(--navy)}.box p{margin:4px 0 8px;font-size:15px}.box a{font-weight:700}.lk{border:0;background:none;padding:4px 0;font:700 15px var(--sans);color:var(--navy-2);text-decoration:underline;cursor:pointer}.lk:hover{color:var(--gold-ink)}
-@media(max-width:640px){.chips a,.chips label{font-size:14px;padding:6px 12px}}
+.ag{margin:4px 0 0;font-size:0.875rem;color:var(--muted)}.ag a{display:inline-block;padding:4px 2px}.box code{display:inline-block;background:#fff;border:1px solid var(--line);padding:4px 8px;font-size:0.875rem;user-select:all;overflow-wrap:anywhere}
+.box{border:1px solid var(--line);border-top:3px solid var(--gold);background:var(--gold-bg);padding:16px 20px;margin:32px 0 0}.box b{display:block;font:700 1.1875rem/1.3 var(--serif);color:var(--navy)}.box p{margin:4px 0 8px;font-size:0.9375rem}.box a{font-weight:700;display:inline-block;padding:3px 0}.lk{border:0;background:none;padding:4px 0;font:700 0.9375rem var(--sans);color:var(--navy-2);text-decoration:underline;cursor:pointer}.lk:hover{color:var(--gold-ink)}
+@media(max-width:640px){.chips a,.chips label{font-size:0.875rem;padding:6px 12px}}
 
-.chips input{position:absolute;opacity:0;width:1px;height:1px}.chips input:checked+label{background:var(--navy);border-color:var(--navy);color:#fff}.chips input:focus-visible+label{outline:3px solid var(--gold);outline-offset:2px}
-.f{background:var(--soft);border-top:3px solid var(--navy);padding:18px 20px 20px;margin:20px 0}.f fieldset{border:0;padding:0;margin:0 0 16px;min-width:0}.f legend,.f .l{display:block;font-weight:700;color:var(--navy);font-size:15px;padding:0;margin-bottom:6px}
-.fg{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}.f select,.f input[type=text]{width:100%;min-height:44px;padding:8px 10px;border:1px solid #8d98a7;border-radius:3px;background:#fff;color:var(--ink);font:16px var(--sans)}
-.f .h{display:block;color:var(--muted);font-size:13px;line-height:1.45;margin-top:4px}.f summary{cursor:pointer;font-weight:700;color:var(--navy);font-size:15px;padding:8px 0;margin-bottom:4px}.ck{display:flex;gap:10px;align-items:center;min-height:40px;font-size:15px;margin-top:10px}.ck input{width:20px;height:20px;flex:none;margin:0;accent-color:var(--navy)}
-.btn{min-height:40px;padding:6px 14px;border:1px solid var(--navy);border-radius:3px;background:#fff;color:var(--navy);font:700 14px var(--sans);cursor:pointer}.btn:hover{background:var(--navy);color:#fff}
-.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:22px 0 8px}.bar h2{margin:0;font:700 20px/1.3 var(--serif);color:var(--navy)}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}.chips input:checked+label{background:var(--navy);border-color:var(--navy);color:#fff}.chips input:focus-visible+label{outline:3px solid var(--gold-ink);outline-offset:2px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.err{display:block;color:#b42318;font-size:0.875rem;font-weight:600;line-height:1.45;margin-top:4px}#resultats:focus{outline:0}.f input[aria-invalid=true]{border:2px solid #b42318}
+.f{background:var(--soft);border-top:3px solid var(--navy);padding:18px 20px 20px;margin:20px 0}.f fieldset{border:0;padding:0;margin:0 0 16px;min-width:0}.f legend,.f .l{display:block;font-weight:700;color:var(--navy);font-size:0.9375rem;padding:0;margin-bottom:6px}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px}.f select,.f input[type=text]{width:100%;min-height:44px;padding:8px 10px;border:1px solid #707c8d;border-radius:3px;background:#fff;color:var(--ink);font:1rem var(--sans)}
+.f .h{display:block;color:var(--muted);font-size:0.8125rem;line-height:1.45;margin-top:4px}.f summary{cursor:pointer;font-weight:700;color:var(--navy);font-size:0.9375rem;padding:8px 0;margin-bottom:4px}.ck{display:flex;gap:10px;align-items:center;min-height:40px;font-size:0.9375rem;margin-top:10px}.ck input{width:20px;height:20px;flex:none;margin:0;accent-color:var(--navy)}
+.btn{min-height:40px;padding:6px 14px;border:1px solid var(--navy);border-radius:3px;background:#fff;color:var(--navy);font:700 0.875rem var(--sans);cursor:pointer}.btn:hover{background:var(--navy);color:#fff}
+.bar{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin:0 0 12px}.bar h2{margin:0;font:700 1.25rem/1.3 var(--serif);color:var(--navy);flex:1 1 auto}.bar .go{font-weight:700;font-size:0.9375rem;padding:8px 0}
+@media(min-height:520px){.bar,.big{position:sticky;bottom:0;z-index:2}html{scroll-padding-bottom:9.5rem}}
+.vos{font-size:0.9375rem;color:var(--muted);margin:0 0 12px}.vos .lk{font-size:0.9375rem;font-weight:400}.rep,.vide{background:var(--gold-bg);border-left:4px solid var(--gold);padding:12px 16px;margin:0 0 14px;font-size:0.9375rem}
+.ec{border:1px solid var(--line);padding:6px 16px;margin:16px 0;font-size:0.9375rem}.ec summary{cursor:pointer;font-weight:700;color:var(--navy);padding:8px 0}.ec ul{margin:0 0 10px;padding-left:20px}.ec li{margin:4px 0}
 .res{list-style:none;padding:0;margin:0}.res>li{border:1px solid var(--line);border-left:4px solid var(--navy);padding:14px 18px;margin:0 0 12px}.res>li.ferme{border-left-color:#b9c2cf}.res>li[hidden]{display:none}
-.res h3{margin:2px 0 4px;font-size:19px}.res h3 a{color:var(--navy);text-decoration:none}.res h3 a:hover{text-decoration:underline}.res p{margin:4px 0 0;font-size:15px;line-height:1.5}.res .org{font-size:13px;color:var(--muted);margin:0}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.tg{font-size:13px;font-weight:700;line-height:1.5;padding:2px 9px;border-radius:2px;background:#e7eaef;color:#39424e}.tg.ok{background:#e3f1e7;color:#1b5e33}.tg.wa{background:#fdf0d5;color:#734c00}.tg[hidden]{display:none}
-.big{background:var(--navy);color:#fff;padding:18px 20px;margin:20px 0 0}.big b{display:block;font:700 38px/1.15 var(--serif)}.big span{color:#cfd8e3;font-size:15px}.warn{background:#fdf0d5;color:#734c00;padding:10px 14px;margin:0;font-size:15px}
+.res h3{margin:2px 0 4px;font-size:1.1875rem}.res h3 a{color:var(--navy);text-decoration:none}.res h3 a:hover{text-decoration:underline}.res p{margin:4px 0 0;font-size:0.9375rem;line-height:1.5}.res .org{font-size:0.8125rem;color:var(--muted);margin:0}.res .etat{margin:2px 0 8px;display:flex;flex-wrap:wrap;gap:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.tg{font-size:0.8125rem;font-weight:700;line-height:1.5;padding:2px 9px;border-radius:2px;background:#e7eaef;color:#39424e}.tg.ok{background:#e3f1e7;color:#1b5e33}.tg.wa{background:#fdf0d5;color:#734c00}.tg[hidden]{display:none}
+.big{background:var(--navy);color:#fff;padding:14px 20px;margin:20px 0 0}.big h2{margin:0;font:400 0.9375rem/1.4 var(--sans);color:#cfd8e3}.big b{display:block;font:700 2.125rem/1.15 var(--serif)}.big span{color:#cfd8e3;font-size:0.9375rem}.calc small{display:block;color:var(--muted);font-size:0.8125rem;line-height:1.4}.warn{background:#fdf0d5;color:#734c00;padding:10px 14px;margin:0;font-size:0.9375rem}
 .calc td:last-child,.calc th:last-child{text-align:right;white-space:nowrap}.calc tr.tot td{font-weight:700;background:var(--gold-bg)}
-.ev{list-style:none;padding:0;margin:0}.ev li{display:grid;grid-template-columns:74px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}.ev .day{text-align:center;border:2px solid var(--navy);border-radius:2px;line-height:1.1;padding:6px 0;align-self:start}.ev .day b{display:block;font-family:var(--serif);font-size:28px;color:var(--navy)}.ev .day small{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.ev h3{margin:0 0 2px;font-size:19px}.ev p{margin:3px 0 0;font-size:15px;line-height:1.5}.ev .meta{font-size:14px;margin:0}
-@media(max-width:640px){.fg{grid-template-columns:1fr}.f{margin-left:-20px;margin-right:-20px}.ev li{grid-template-columns:60px 1fr;gap:12px}.ev .day b{font-size:22px}.big b{font-size:32px}}
+.ev{list-style:none;padding:0;margin:0}.ev li{display:grid;grid-template-columns:74px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}.ev .day{text-align:center;border:2px solid var(--navy);border-radius:2px;line-height:1.1;padding:6px 0;align-self:start}.ev .day b{display:block;font-family:var(--serif);font-size:1.75rem;color:var(--navy)}.ev .day small{font-size:0.6875rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.ev h3{margin:0 0 2px;font-size:1.1875rem}.ev p{margin:3px 0 0;font-size:0.9375rem;line-height:1.5}.ev .meta{font-size:0.875rem;margin:0}
+@media(max-width:640px){.fg{grid-template-columns:1fr}.f{margin-left:-20px;margin-right:-20px}.ev li{grid-template-columns:60px 1fr;gap:12px}.ev .day b{font-size:1.375rem}.big{margin-left:-20px;margin-right:-20px;padding:10px 20px}.big b{font-size:1.625rem}.big span,.big h2{font-size:0.875rem}.bar{margin-left:-20px;margin-right:-20px;padding:8px 20px}.bar h2{font-size:1.0625rem}}
+@media(forced-colors:active){.chips input:checked+label{forced-color-adjust:none;background:Highlight;color:HighlightText;border-color:Highlight}.tg{border:1px solid CanvasText}}
+@media print{.f,.btn,.go,.ec,.ag{display:none!important}.bar,.big{position:static}.big{border:1px solid #000;color:#000;background:none}.big h2,.big span{color:#000}.res>li,.ev li{break-inside:avoid}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Combien coûte un employé au Québec en 2027?", "url": "https://infopmequebec.com/calculateur-cout-employe-quebec/", "description": "Calculez le coût réel d'un employé au Québec en 2027 : salaire, RRQ, RQAP, assurance-emploi, FSS, normes du travail et CNESST. Gratuit, sans inscription.", "inLanguage": "fr-CA", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CAD"}, "publisher": {"@type": "NewsMediaOrganization", "@id": "https://infopmequebec.com/#organisation", "name": "InfoPME Québec", "alternateName": ["InfoPME", "Info PME Québec", "Info PME"], "url": "https://infopmequebec.com/", "logo": {"@type": "ImageObject", "url": "https://infopmequebec.com/logo.png", "width": 512, "height": 512}, "publishingPrinciples": "https://infopmequebec.com/politique-editoriale/", "correctionsPolicy": "https://infopmequebec.com/corrections/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://infopmequebec.com/"}, {"@type": "ListItem", "position": 2, "name": "Outils", "item": "https://infopmequebec.com/outils/"}, {"@type": "ListItem", "position": 3, "name": "Calculateur du coût d'un employé", "item": "https://infopmequebec.com/calculateur-cout-employe-quebec/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Combien coûte un employé au Québec en 2027?", "url": "https://infopmequebec.com/calculateur-cout-employe-quebec/", "description": "Calculez le coût réel d'un employé au Québec en 2027 : salaire, pourboires, RRQ, RQAP, assurance-emploi, FSS, normes du travail et CNESST. Gratuit.", "inLanguage": "fr-CA", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CAD"}, "publisher": {"@type": "NewsMediaOrganization", "@id": "https://infopmequebec.com/#organisation", "name": "InfoPME Québec", "alternateName": ["InfoPME", "Info PME Québec", "Info PME"], "url": "https://infopmequebec.com/", "logo": {"@type": "ImageObject", "url": "https://infopmequebec.com/logo.png", "width": 512, "height": 512}, "publishingPrinciples": "https://infopmequebec.com/politique-editoriale/", "correctionsPolicy": "https://infopmequebec.com/corrections/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://infopmequebec.com/"}, {"@type": "ListItem", "position": 2, "name": "Outils", "item": "https://infopmequebec.com/outils/"}, {"@type": "ListItem", "position": 3, "name": "Calculateur du coût d'un employé", "item": "https://infopmequebec.com/calculateur-cout-employe-quebec/"}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<div class="topbar"><div class="wrap"><span>Subventions · Programmes d'aide · Dates limites</span><span>Sources officielles vérifiées</span></div></div>
-<header class="site"><div class="wrap">
+<header><div class="topbar"><div class="wrap"><span>Subventions · Programmes d'aide · Dates limites</span><span>Sources officielles vérifiées</span></div></div>
+<div class="site-h"><div class="wrap">
 <a class="brand" href="/"><img class="flag" src="/drapeau-quebec.png" alt="" width="45" height="30"><b>InfoPME<span> Québec</span></b></a>
 <p class="tag">L&#x27;actualité des subventions et programmes d&#x27;aide pour les PME du Québec</p>
 <nav class="main" aria-label="Navigation principale"><a href="/calendrier/">Dates limites</a><a href="/outils/" aria-current="page">Outils</a><a href="/guides/">Guides</a><a href="/categorie/subventions/">Subventions</a><a href="/categorie/emploi/">Emploi</a><a href="/categorie/numerique/">Numérique</a><a href="/categorie/fiscalite/">Fiscalité</a><a href="/categorie/regles/">Règles</a></nav>
-</div></header>
+</div></div></header>
 <main id="contenu"><div class="wrap">
 <article>
 <a class="kicker" href="/outils/">Outil gratuit</a>
@@ -123,60 +135,78 @@ header.site .wrap{padding-top:18px}.brand{font-size:30px;gap:9px;margin-bottom:1
 <form class="f" id="calc">
 <fieldset><legend>Je connais</legend><ul class="chips"><li><input type="radio" name="mode" id="m-a" value="a" checked><label for="m-a">Le salaire annuel</label></li><li><input type="radio" name="mode" id="m-h" value="h"><label for="m-h">Le taux horaire</label></li></ul></fieldset>
 <div class="fg">
-<label id="l-a"><span class="l">Salaire annuel brut ($)</span><input type="text" inputmode="decimal" name="annuel" value="50 000" autocomplete="off"></label>
-<label id="l-h" hidden><span class="l">Taux horaire ($)</span><input type="text" inputmode="decimal" name="taux" value="25,00" autocomplete="off"></label>
-<label><span class="l">Heures par semaine</span><input type="text" inputmode="decimal" name="heures" value="40" autocomplete="off"></label>
-<label><span class="l">Masse salariale totale de l'entreprise</span><select name="masse"><option value="0">1 M$ ou moins</option><option value="x">Entre 1 M$ et 7,8 M$</option><option value="7800000">7,8 M$ ou plus</option></select></label>
-<label id="l-m" hidden><span class="l">Montant de la masse salariale ($)</span><input type="text" inputmode="decimal" name="montant" value="2 000 000" autocomplete="off"></label>
-<label><span class="l">Votre taux CNESST ($ par 100 $)</span><input type="text" inputmode="decimal" name="cnesst" value="1,71" autocomplete="off"><span class="h">1,71 $ est le taux moyen de 2027. Le vôtre vous est envoyé par la CNESST.</span></label>
+<div id="l-a"><label class="l" for="i-annuel">Salaire annuel brut ($)</label><input type="text" inputmode="decimal" name="annuel" id="i-annuel" value="50 000" autocomplete="off" aria-describedby="e-annuel"><span class="err" id="e-annuel" hidden></span></div>
+<div id="l-h" hidden><label class="l" for="i-taux">Taux horaire ($)</label><input type="text" inputmode="decimal" name="taux" id="i-taux" value="25,00" autocomplete="off" aria-describedby="e-taux"><span class="err" id="e-taux" hidden></span><button class="lk" type="button" id="smin">Mettre le salaire minimum (<span id="smt">16,60</span> $)</button></div>
+<div><label class="l" for="i-heures">Heures par semaine</label><input type="text" inputmode="decimal" name="heures" id="i-heures" value="40" autocomplete="off" aria-describedby="e-heures"><span class="err" id="e-heures" hidden></span></div>
+<div><label class="l" for="i-masse">Masse salariale totale de l'entreprise</label><select name="masse" id="i-masse" aria-describedby="h-masse"><option value="0">1 M$ ou moins</option><option value="x">Entre 1 M$ et 7,8 M$</option><option value="7800000">7,8 M$ ou plus</option></select><span class="h" id="h-masse">Tous les salaires versés dans l'année, y compris par les employeurs associés au vôtre.</span></div>
+<div id="l-m" hidden><label class="l" for="i-montant">Montant de la masse salariale ($)</label><input type="text" inputmode="decimal" name="montant" id="i-montant" value="2 000 000" autocomplete="off" aria-describedby="h-montant e-montant"><span class="err" id="e-montant" hidden></span><span class="h" id="h-montant">« 3,4 M$ » ou « 3 400 000 ».</span></div>
+<div><label class="l" for="i-cnesst">Votre taux CNESST ($ par 100 $)</label><input type="text" inputmode="decimal" name="cnesst" id="i-cnesst" value="1,71" autocomplete="off" aria-describedby="h-cnesst e-cnesst"><span class="err" id="e-cnesst" hidden></span><span class="h" id="h-cnesst">1,71 $ est le taux moyen de 2027. La CNESST vous envoie le vôtre. Pas encore employeur? Gardez le taux moyen.</span></div>
 </div>
-<label class="ck"><input type="checkbox" name="prim" value="1">Mon entreprise est du secteur primaire ou manufacturier</label>
+<label class="ck"><input type="checkbox" name="pb" value="1">Cette personne reçoit des pourboires</label>
+<div id="l-p" hidden style="max-width:340px"><label class="l" for="i-pourb">Pourboires déclarés par semaine ($)</label><input type="text" inputmode="decimal" name="pourb" id="i-pourb" value="0" autocomplete="off" aria-describedby="h-pourb e-pourb"><span class="err" id="e-pourb" hidden></span><span class="h" id="h-pourb">Les clients les paient, mais vous versez des cotisations sur ces montants.</span></div>
+<label class="ck"><input type="checkbox" name="prim" value="1">Mon entreprise est du secteur primaire ou manufacturier (plus de 50 % de la masse salariale)</label>
 <span class="h">Vos chiffres ne sont ni envoyés ni enregistrés.</span>
 </form>
 <p class="warn" id="alerte" hidden></p>
-<div class="big" aria-live="polite"><span>Coût total par année</span><b id="tot">55 843,50 $</b><span id="sous">soit 4 653,62 $ par mois et 26,85 $ par heure payée</span></div>
+<p class="vh" role="status" id="dit"></p>
+<div class="big"><h2>Coût total par année</h2><b id="tot">55 843,50 $</b><span id="sous">soit 4 653,62 $ par mois et 26,85 $ par heure payée</span></div>
 <table class="calc"><thead><tr><th>Élément</th><th>Par année</th></tr></thead><tbody>
-<tr><td>Salaire brut</td><td id="c-sal">50 000,00 $</td></tr><tr><td>RRQ (Régime de rentes du Québec)</td><td id="c-rrq">2 929,50 $</td></tr><tr><td>RQAP (assurance parentale)</td><td id="c-rqap">301,00 $</td></tr><tr><td>Assurance-emploi</td><td id="c-ae">903,00 $</td></tr><tr><td>FSS (Fonds des services de santé)</td><td id="c-fss">825,00 $</td></tr><tr><td>Normes du travail</td><td id="c-cnt">30,00 $</td></tr><tr><td>CNESST (santé et sécurité du travail)</td><td id="c-cnesst">855,00 $</td></tr>
+<tr><td>Salaire brut</td><td id="c-sal">50 000,00 $</td></tr><tr id="r-pb" hidden><td>Pourboires déclarés<small>Payés par les clients : ils ne comptent pas dans votre coût, mais les taux ci-dessous s'y appliquent aussi.</small></td><td id="c-pb">0,00 $</td></tr><tr><td>RRQ (Régime de rentes du Québec)<small>6,3 % du salaire entre 3 500 $ et 76 700 $, puis 4 % jusqu'à 87 400 $</small></td><td id="c-rrq">2 929,50 $</td></tr><tr><td>RQAP (assurance parentale)<small>0,602 % du salaire, jusqu'à 106 000 $</small></td><td id="c-rqap">301,00 $</td></tr><tr><td>Assurance-emploi<small>1,4 fois la cotisation de l'employé (1,29 %), jusqu'à 70 800 $ de salaire</small></td><td id="c-ae">903,00 $</td></tr><tr><td>FSS (Fonds des services de santé)<small><span id="tf">1,65</span> % du salaire, sans maximum</small></td><td id="c-fss">825,00 $</td></tr><tr><td>Normes du travail<small>0,06 % du salaire, jusqu'à 106 000 $</small></td><td id="c-cnt">30,00 $</td></tr><tr><td>CNESST (santé et sécurité du travail)<small><span id="ts">1,71</span> $ par 100 $ de salaire, jusqu'à 106 000 $</small></td><td id="c-cnesst">855,00 $</td></tr>
 <tr class="tot"><td>Cotisations de l'employeur (<span id="pct">11,7</span> % du salaire)</td><td id="c-tot">5 843,50 $</td></tr></tbody></table>
-<p class="meta" id="note">Taux du FSS utilisé : <span id="tf">1,65</span> %.<span id="fd" hidden> Votre masse salariale dépasse 2 M$ : vous devez aussi consacrer 1 % de celle-ci à la formation, ou verser la différence au Fonds de la main-d'œuvre (FDRCMO).</span></p>
+<p class="warn" id="fd" hidden>Si votre propre masse salariale dépasse 2 M$, vous devez aussi en consacrer 1 % à la formation, ou verser la différence au Fonds de la main-d'œuvre (FDRCMO).</p>
+<p class="meta">Chaque taux, avec sa source officielle, est dans notre page <a href="/cotisations-employeur-quebec/">cotisations de l'employeur au Québec en 2027</a>.</p>
 <h2>Exemples pour quatre salaires en 2027</h2>
 <p>Calcul pour une entreprise dont la masse salariale est de 1 M$ ou moins, hors des secteurs primaire et manufacturier, au taux moyen de la CNESST.</p>
-<table class="tc" role="table"><thead><tr role="row"><th role="columnheader" scope="col">Salaire annuel</th><th role="columnheader" scope="col">Cotisations de l'employeur</th><th role="columnheader" scope="col">Part du salaire</th><th role="columnheader" scope="col">Coût total</th></tr></thead><tbody><tr role="row"><td role="cell" data-label="Salaire annuel"><div>40 000 $</div></td><td role="cell" data-label="Cotisations de l'employeur"><div>4 630,70 $</div></td><td role="cell" data-label="Part du salaire"><div>11,6 %</div></td><td role="cell" data-label="Coût total"><div>44 630,70 $</div></td></tr><tr role="row"><td role="cell" data-label="Salaire annuel"><div>60 000 $</div></td><td role="cell" data-label="Cotisations de l'employeur"><div>7 056,30 $</div></td><td role="cell" data-label="Part du salaire"><div>11,8 %</div></td><td role="cell" data-label="Coût total"><div>67 056,30 $</div></td></tr><tr role="row"><td role="cell" data-label="Salaire annuel"><div>80 000 $</div></td><td role="cell" data-label="Cotisations de l'employeur"><div>9 239,85 $</div></td><td role="cell" data-label="Part du salaire"><div>11,5 %</div></td><td role="cell" data-label="Coût total"><div>89 239,85 $</div></td></tr><tr role="row"><td role="cell" data-label="Salaire annuel"><div>100 000 $</div></td><td role="cell" data-label="Cotisations de l'employeur"><div>10 340,25 $</div></td><td role="cell" data-label="Part du salaire"><div>10,3 %</div></td><td role="cell" data-label="Coût total"><div>110 340,25 $</div></td></tr></tbody></table>
-<h2>Ce que le calcul comprend</h2>
-<p>Le calculateur applique les taux et maximums de 2027 du RRQ, du RQAP, de l'assurance-emploi, du Fonds des services de santé (FSS), des normes du travail et de la CNESST. Chaque taux, avec sa source officielle, est expliqué dans notre page <a href="/cotisations-employeur-quebec/">cotisations de l'employeur au Québec</a>.</p>
-<h2>Ce qu'il ne comprend pas</h2>
+<table class="tc" role="table"><thead><tr role="row"><th role="columnheader" scope="col">Salaire annuel</th><th role="columnheader" scope="col">Cotisations de l'employeur</th><th role="columnheader" scope="col">Part du salaire</th><th role="columnheader" scope="col">Coût total</th></tr></thead><tbody><tr role="row"><td role="rowheader" data-label="Salaire annuel"><div>40 000 $</div></td><td role="cell" data-label="Cotisations de l'employeur"><div>4 630,70 $</div></td><td role="cell" data-label="Part du salaire"><div>11,6 %</div></td><td role="cell" data-label="Coût total"><div>44 630,70 $</div></td></tr><tr role="row"><td role="rowheader" data-label="Salaire annuel"><div>60 000 $</div></td><td role="cell" data-label="Cotisations de l'employeur"><div>7 056,30 $</div></td><td role="cell" data-label="Part du salaire"><div>11,8 %</div></td><td role="cell" data-label="Coût total"><div>67 056,30 $</div></td></tr><tr role="row"><td role="rowheader" data-label="Salaire annuel"><div>80 000 $</div></td><td role="cell" data-label="Cotisations de l'employeur"><div>9 239,85 $</div></td><td role="cell" data-label="Part du salaire"><div>11,5 %</div></td><td role="cell" data-label="Coût total"><div>89 239,85 $</div></td></tr><tr role="row"><td role="rowheader" data-label="Salaire annuel"><div>100 000 $</div></td><td role="cell" data-label="Cotisations de l'employeur"><div>10 340,25 $</div></td><td role="cell" data-label="Part du salaire"><div>10,3 %</div></td><td role="cell" data-label="Coût total"><div>110 340,25 $</div></td></tr></tbody></table>
+<h2>Salaire minimum et pourboires</h2>
+<p>Le salaire minimum est de 16,60 $ l'heure, et de 13,30 $ pour les salariés au pourboire. Le taux change d'habitude le 1er mai. Dans certains métiers, comme l'entretien d'édifices publics à Montréal, un décret impose un salaire plus élevé : voyez notre page <a href="/salaire-minimum-quebec/">salaire minimum au Québec</a>.</p>
+<p>L'employeur doit <a href="https://www.revenuquebec.ca/fr/entreprises/mesures-particulieres/exploitant-dun-etablissement-de-restauration/" rel="noopener">ajouter les pourboires au salaire de base</a> pour calculer ses cotisations. Le calculateur le fait si vous cochez la case. En restauration et en hôtellerie, un <a href="https://www.revenuquebec.ca/fr/citoyens/declaration-de-revenus/produire-votre-declaration-de-revenus/comment-remplir-votre-declaration-de-revenus/aide-par-ligne/451-a-480-remboursement-ou-solde-a-payer/ligne-462/point-10/" rel="noopener">crédit d'impôt remboursable</a> peut vous rendre les cotisations payées sur les pourboires : il n'est pas déduit ici.</p>
+<h2>Ce que le calcul ne comprend pas</h2>
 <ul>
 <li>Les assurances collectives, le régime de retraite, l'équipement, la formation et le recrutement.</li>
 <li>Le remplacement pendant les vacances et les congés. Le coût est calculé par heure payée, pas par heure travaillée.</li>
-<li>Les cas particuliers : employé exempté d'une cotisation, année incomplète, congé de cotisation au FSS, entreprise de compétence fédérale. Votre logiciel de paie ou votre comptable donne le montant exact.</li>
+<li>Les cas particuliers : employé exempté d'une cotisation, année incomplète, congé de cotisation au FSS, pourboires attribués par l'employeur (exemptés du RQAP), entreprise de compétence fédérale. Votre logiciel de paie ou votre comptable donne le montant exact.</li>
 </ul>
 <h2>Comment réduire ce coût?</h2>
 <ul>
-<li>La <a href="/subvention-salariale-services-quebec-embauche-pme/">subvention salariale de Services Québec</a> peut rembourser jusqu'à 50 % du salaire pendant 30 semaines en général, pour une personne admissible.</li>
-<li><a href="/emplois-ete-canada-2027-date-limite/">Emplois d'été Canada</a> aide les entreprises de 50 employés ou moins à embaucher des jeunes l'été.</li>
+<li>La <a href="/subvention-salariale-services-quebec-embauche-pme/">subvention salariale de Services Québec</a> peut rembourser jusqu'à 50 % du salaire, sans dépasser le salaire minimum par heure, pendant 30 semaines en général. Elle vise l'embauche d'une personne qui a de la difficulté à trouver ou à garder un emploi, à temps plein ou à temps partiel (15 heures ou plus par semaine).</li>
+<li><a href="/emplois-ete-canada-2027-date-limite/">Emplois d'été Canada</a> aide les entreprises de 50 employés ou moins à embaucher des jeunes l'été. Les demandes pour l'été 2027 sont terminées depuis le 3 décembre 2026.</li>
 <li>D'autres aides existent selon votre secteur et votre région : <a href="/trouver-subvention-pme/">trouvez une subvention</a>.</li>
 </ul>
 <p class="disclaimer">Estimation à titre indicatif, à partir des taux officiels vérifiés le 1er janvier 2027. Une erreur? <a href="/corrections/">Signalez-la</a>.</p>
 </article>
 </div></main>
 <footer class="site"><div class="wrap">
-<p><img class="flag-f" src="/drapeau-quebec.png" alt="Drapeau du Québec" width="27" height="18" loading="lazy"><strong>InfoPME Québec</strong> — L&#x27;actualité des subventions et programmes d&#x27;aide pour les PME du Québec</p>
-<div class="fcols"><div><b>Guides</b><a href="/subventions-pme-quebec/">Guide des subventions pour PME au Québec</a><a href="/programme-essor-investissement-quebec/">Programme ESSOR d&#x27;Investissement Québec</a><a href="/aides-dec-pme-quebec/">Aides de DEC pour les PME</a><a href="/aides-exportation-tarifs-douaniers-pme-quebec/">Aides à l&#x27;exportation et aux PME touchées par les tarifs</a><a href="/calendrier-fiscal-pme-quebec/">Calendrier fiscal 2027 des PME</a><a href="/cotisations-employeur-quebec/">Cotisations de l&#x27;employeur en 2027</a><a href="/salaire-minimum-quebec/">Salaire minimum au Québec</a><a href="/guides/">Tous les guides</a></div>
+<p><img class="flag-f" src="/drapeau-quebec.png" alt="Drapeau du Québec" width="27" height="18" loading="lazy"><a href="/"><strong>InfoPME Québec</strong></a> — L&#x27;actualité des subventions et programmes d&#x27;aide pour les PME du Québec</p>
+<div class="fcols"><div><b>Guides</b><a href="/subventions-pme-quebec/">Guide des subventions pour PME au Québec</a><a href="/programme-essor-investissement-quebec/">Programme ESSOR d&#x27;Investissement Québec</a><a href="/aides-dec-pme-quebec/">Aides de DEC pour les PME</a><a href="/aides-exportation-tarifs-douaniers-pme-quebec/">Aides à l&#x27;exportation et aux PME touchées par les tarifs</a><a href="/aide-demarrer-reprendre-entreprise-quebec/">Démarrer, reprendre ou vendre une entreprise</a><a href="/calendrier-fiscal-pme-quebec/">Calendrier fiscal 2027 des PME</a><a href="/cotisations-employeur-quebec/">Cotisations de l&#x27;employeur en 2027</a><a href="/guides/">Tous les guides</a></div>
 <div><b>Outils gratuits</b><a href="/trouver-subvention-pme/">Trouver une subvention</a><a href="/calculateur-cout-employe-quebec/">Calculateur du coût d&#x27;un employé</a><a href="/evenements-entrepreneurs-quebec/">Événements pour entrepreneurs</a><b style="margin-top:16px">Rubriques</b><a href="/calendrier/">Dates limites</a><a href="/nouvelles/">Toutes les nouvelles</a><a href="/categorie/subventions/">Subventions</a><a href="/categorie/emploi/">Emploi</a><a href="/categorie/numerique/">Numérique</a><a href="/categorie/fiscalite/">Fiscalité</a><a href="/categorie/regles/">Règles</a></div>
-<div><b>Le site</b><a href="/a-propos/">À propos</a><a href="/politique-editoriale/">Politique éditoriale</a><a href="/corrections/">Corrections et contact</a><a href="/feed.xml">Fil RSS</a></div></div>
+<div><b>Le site</b><a href="/">Accueil</a><a href="/sigles-programmes-aide-pme-quebec/">Sigles et mots à connaître</a><a href="/a-propos/">À propos</a><a href="/politique-editoriale/">Politique éditoriale</a><a href="/corrections/">Corrections et contact</a><a href="/feed.xml">Fil RSS</a><a href="#contenu">Haut de la page ↑</a></div></div>
 <p>Information générale seulement. Vérifiez toujours les conditions auprès de l'organisme responsable avant de déposer une demande.</p>
 </div></footer>
-<script>(function(){var T={"annee":2027,"rrq":{"taux":0.063,"exemption":3500,"max_gains":76700,"max_cotisation":4611.6},"rrq2":{"taux":0.04,"plafond":87400,"max_cotisation":428.0},"rqap":{"taux":0.00602,"max_gains":106000},"ae":{"taux_employe":0.0129,"multiple":1.4,"max_gains":70800,"max_employe":913.32},"fss":{"seuil_bas":1000000,"seuil_haut":7800000,"taux_max":4.26,"autres":{"taux_bas":1.65,"a":1.2662,"b":0.3838},"primaire_manufacturier":{"taux_bas":1.25,"a":0.8074,"b":0.4426}},"cnt":{"taux":0.0006,"max_gains":106000},"cnesst":{"taux_moyen":1.71,"max_gains":106000},"salaire_minimum":16.6,"fdrcmo_seuil":2000000},f=document.getElementById('calc'),$=function(i){return document.getElementById(i)},E=f.elements;
-function num(s){s=String(s).replace(/[\s\u00a0\u202f$]/g,'');var v=s.lastIndexOf(','),p=s.lastIndexOf('.');if(v>p){s=s.replace(/\./g,'');s=/^\d{1,3}(,\d{3})+$/.test(s)?s.replace(/,/g,''):s.replace(',','.')}else{s=s.replace(/,/g,'');if(/^\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'')}var n=parseFloat(s);return isFinite(n)&&n>0?n:0}
-function r(x){return Math.floor(x*100+.5+1e-7)/100}function fr(x,d){d=d===undefined?2:d;var p=x.toFixed(d).split('.');return p[0].replace(/\B(?=(\d{3})+$)/g,'\u00a0')+(d?','+p[1]:'')}
-function maj(){var h=E.mode.value==='h',hs=num(E.heures.value)||40;$('l-a').hidden=h;$('l-h').hidden=!h;$('l-m').hidden=E.masse.value!=='x';
-var S=r(h?num(E.taux.value)*hs*52:num(E.annuel.value)),M=E.masse.value==='x'?num(E.montant.value):+E.masse.value,c=num(E.cnesst.value),g=T.fss[E.prim.checked?'primaire_manufacturier':'autres'],F=T.fss;
-var a=Math.min(r(Math.max(Math.min(S,T.rrq.max_gains)-T.rrq.exemption,0)*T.rrq.taux),T.rrq.max_cotisation),b=Math.min(r(Math.max(Math.min(S,T.rrq2.plafond)-T.rrq.max_gains,0)*T.rrq2.taux),T.rrq2.max_cotisation);
+<script>(function(){var T={"annee":2027,"rrq":{"taux":0.063,"exemption":3500,"max_gains":76700,"max_cotisation":4611.6},"rrq2":{"taux":0.04,"plafond":87400,"max_cotisation":428.0},"rqap":{"taux":0.00602,"max_gains":106000},"ae":{"taux_employe":0.0129,"multiple":1.4,"max_gains":70800,"max_employe":913.32},"fss":{"seuil_bas":1000000,"seuil_haut":7800000,"taux_max":4.26,"autres":{"taux_bas":1.65,"a":1.2662,"b":0.3838},"primaire_manufacturier":{"taux_bas":1.25,"a":0.8074,"b":0.4426}},"cnt":{"taux":0.0006,"max_gains":106000},"cnesst":{"taux_moyen":1.71,"max_gains":106000},"salaire_minimum":16.6,"salaire_minimum_pourboire":13.3,"fdrcmo_seuil":2000000},f=document.getElementById('calc'),$=function(i){return document.getElementById(i)},E=f.elements,NB='\u00a0',tm,dernier='';
+/* lit(texte, simple) : null si vide, NaN si incompris. « 3,4 M$ », « 50k », « 50 000,00 », « 50,000.00 ». simple : taux et heures, la virgule est toujours une décimale. */
+function lit(s,simple){s=String(s).toLowerCase().replace(/[\s\u00a0\u202f$]/g,'').replace(/(\/|par)?(h|heures?|an|année|semaine|sem)\.?$/,'').replace(/[.,]$/,'');if(!s)return null;var q=s.match(/^(\d{1,3})h(\d{2})$/);if(q&&simple)return +q[1]+q[2]/60;var m=s.match(/^([\d.,]+)(k|mille|m|millions?)?$/);if(!m)return NaN;
+var n=m[1],x=m[2]?(m[2]==='k'||m[2]==='mille'?1e3:1e6):1;if(simple||x>1)return /^\d*([.,]\d+)?$/.test(n)?parseFloat(n.replace(',','.'))*x:NaN;
+if(/^\d+$/.test(n))return +n;if(/^\d{1,3}(,\d{3})+(\.\d{1,2})?$/.test(n))return parseFloat(n.replace(/,/g,''));if(/^\d{1,3}(\.\d{3})+(,\d{1,2})?$/.test(n))return parseFloat(n.replace(/\./g,'').replace(',','.'));return /^\d+[.,]\d{1,2}$/.test(n)?parseFloat(n.replace(',','.')):NaN}
+function r(x){return Math.floor(x*100+.5+1e-7)/100}function fr(x,d){d=d===undefined?2:d;var p=x.toFixed(d).split('.');return p[0].replace(/\B(?=(\d{3})+$)/g,NB)+(d?','+p[1]:'')}
+function maj(fin){var h=E.mode.value==='h',pb=E.pb.checked,x=E.masse.value==='x',er={},SM=pb?T.salaire_minimum_pourboire:T.salaire_minimum;
+$('l-a').hidden=h;$('l-h').hidden=!h;$('l-m').hidden=!x;$('l-p').hidden=!pb;$('smt').textContent=fr(SM);
+function lu(k,simple,min,max,msg){var v=lit(E[k].value,simple);if(v===null||!(v>=min&&v<=max)){er[k]=msg;return 0}return v}
+var hs=lu('heures',1,1,168,'Entrez un nombre d\u2019heures entre 1 et 168.'),S=h?r(lu('taux',1,1,2000,'Entrez un taux horaire, par exemple 25,50.')*hs*52):r(lu('annuel',0,500,1e7,'Entrez un salaire annuel en chiffres, par exemple 50'+NB+'000.')),
+P=pb?r(lu('pourb',0,0,20000,'Entrez un montant par semaine, par exemple 300.')*52):0,M=+E.masse.value,c=lit(E.cnesst.value,1);
+if(x){M=lit(E.montant.value);if(M&&M<=10)M*=1e6;if(!(M>=T.fss.seuil_bas&&M<=T.fss.seuil_haut))er.montant='Entrez un montant entre 1 et 7,8 millions, par exemple 3'+NB+'400'+NB+'000. Sinon, changez la réponse précédente.'}
+var moy=c===null;if(moy)c=T.cnesst.taux_moyen;else if(!(c>0&&c<=60))er.cnesst='Entrez un taux, par exemple 1,71.';
+clearTimeout(tm);tm=setTimeout(function(){dire(er)},fin?0:900);['annuel','taux','heures','montant','cnesst','pourb'].forEach(function(k){if(!er[k]){$('e-'+k).hidden=true;$('e-'+k).textContent='';E[k].removeAttribute('aria-invalid')}});
+if(Object.keys(er).length){['tot','c-sal','c-tot','c-rrq','c-rqap','c-ae','c-fss','c-cnt','c-cnesst'].forEach(function(i){$(i).textContent='\u2014'});$('pct').textContent='\u2014';$('sous').textContent='Un champ est à corriger.';$('alerte').hidden=true;$('fd').hidden=true;return}
+var B=r(S+P),F=T.fss,g=F[E.prim.checked?'primaire_manufacturier':'autres'],a=Math.min(r(Math.max(Math.min(B,T.rrq.max_gains)-T.rrq.exemption,0)*T.rrq.taux),T.rrq.max_cotisation),b=Math.min(r(Math.max(Math.min(B,T.rrq2.plafond)-T.rrq.max_gains,0)*T.rrq2.taux),T.rrq2.max_cotisation);
 var tf=M<=F.seuil_bas?g.taux_bas:M>=F.seuil_haut?F.taux_max:r(g.a+g.b*M/1e6);
-var L={rrq:r(a+b),rqap:r(Math.min(S,T.rqap.max_gains)*T.rqap.taux),ae:r(Math.min(r(Math.min(S,T.ae.max_gains)*T.ae.taux_employe),T.ae.max_employe)*T.ae.multiple),fss:r(S*tf/100),cnt:r(Math.min(S,T.cnt.max_gains)*T.cnt.taux),cnesst:r(Math.min(S,T.cnesst.max_gains)*c/100)},t=0,k;
-for(k in L){t+=L[k];$('c-'+k).textContent=fr(L[k])+'\u00a0$'}t=r(t);$('c-sal').textContent=fr(S)+'\u00a0$';$('c-tot').textContent=fr(t)+'\u00a0$';$('pct').textContent=S?fr(100*t/S,1):'0';$('tf').textContent=fr(tf);
-$('tot').textContent=fr(S+t)+'\u00a0$';$('sous').textContent='soit '+fr((S+t)/12)+'\u00a0$ par mois et '+fr((S+t)/52/hs)+'\u00a0$ par heure payée';$('fd').hidden=M<=T.fdrcmo_seuil;
-var w=S/52/hs,al=$('alerte');al.hidden=!(S&&w<T.salaire_minimum-.005);al.textContent='Ce salaire équivaut à '+fr(w)+'\u00a0$ l\u2019heure, sous le taux général du salaire minimum ('+fr(T.salaire_minimum)+'\u00a0$). Un taux différent existe pour les salariés au pourboire.'}
-f.addEventListener('input',maj);f.addEventListener('change',maj);f.addEventListener('submit',function(e){e.preventDefault()});maj()})()</script>
+var L={rrq:r(a+b),rqap:r(Math.min(B,T.rqap.max_gains)*T.rqap.taux),ae:r(Math.min(r(Math.min(B,T.ae.max_gains)*T.ae.taux_employe),T.ae.max_employe)*T.ae.multiple),fss:r(B*tf/100),cnt:r(Math.min(B,T.cnt.max_gains)*T.cnt.taux),cnesst:r(Math.min(B,T.cnesst.max_gains)*c/100)},t=0,k;
+for(k in L){t+=L[k];$('c-'+k).textContent=fr(L[k])+NB+'$'}t=r(t);$('c-sal').textContent=fr(S)+NB+'$';$('r-pb').hidden=!P;$('c-pb').textContent=fr(P)+NB+'$';$('c-tot').textContent=fr(t)+NB+'$';$('pct').textContent=fr(100*t/S,1);$('tf').textContent=fr(tf);$('ts').textContent=fr(c);
+$('tot').textContent=fr(S+t)+NB+'$';$('sous').textContent='soit '+fr((S+t)/12)+NB+'$ par mois et '+fr((S+t)/52/hs)+NB+'$ par heure payée';$('fd').hidden=M<=T.fdrcmo_seuil;
+var w=S/52/hs,al=$('alerte');al.hidden=w>=SM-.005;al.textContent=al.hidden?'':'Attention : ce salaire équivaut à '+fr(w)+NB+'$ l\u2019heure, sous le salaire minimum '+(pb?'des salariés au pourboire':'général')+' ('+fr(SM)+NB+'$).'+(pb?'':' Si la personne reçoit des pourboires, cochez la case : son minimum est de '+fr(T.salaire_minimum_pourboire)+NB+'$.')}
+function dire(er){var k,m,p1;for(k in er){$('e-'+k).textContent=er[k];$('e-'+k).hidden=false;E[k].setAttribute('aria-invalid','true');m=er[k];if(!p1)p1=$('e-'+k)}if(p1)p1.scrollIntoView({block:'nearest'});
+m=m||'Coût total : '+$('tot').textContent+' par année, '+$('sous').textContent+'. '+$('alerte').textContent+($('fd').hidden?'':' '+$('fd').textContent);if(dernier&&m!==dernier)$('dit').textContent=m;dernier=m}
+f.addEventListener('input',function(){maj()});f.addEventListener('change',function(){maj(1)});f.addEventListener('submit',function(e){e.preventDefault();maj(1)});f.addEventListener('focusin',function(e){if(e.target.type==='text')setTimeout(function(){e.target.select()},0)});
+$('smin').addEventListener('click',function(){E.taux.value=fr(E.pb.checked?T.salaire_minimum_pourboire:T.salaire_minimum);maj(1)});addEventListener('pageshow',function(){maj(1)});maj(1)})()</script>
 </body>
 </html>

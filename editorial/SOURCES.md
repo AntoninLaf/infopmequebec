@@ -81,3 +81,6 @@ Format : source — ce qu'on y cherche — dernière vérification
 - IRRT (DEC, réponse tarifaire) — article 2026-11-12
 - Appel de projets d'innovation collaboratifs, secteurs stratégiques (MEIE) — vérifié 2026-11-12, fermé (1er avril 2026)
 - Programme Innovation Bois / FORET — vérifiés 2026-11-11, non couverts (fermé / très ciblé)
+- Québec.ca, Fonds locaux d'investissement, Réseau accès PME et repreneuriat (pages citées dans /aide-demarrer-reprendre-entreprise-quebec/) — 2027-01-01
+- Investissement Québec, FORCE (https://www.investquebec.com/fr/financement/programmes-gouvernementaux/force) — 2027-01-01; Panorama (https://www.investquebec.com/fr/financement/prets/panorama) — extrait seulement, à relire
+- Revenu Québec, masse salariale totale (FSS) et exploitant d'un établissement de restauration (pourboires) — 2027-01-01

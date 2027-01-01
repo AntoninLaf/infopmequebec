@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InfoPME Quebec//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Québec 2027 : perspectives économiques et politiques (17 h 
+ à 21 h)
+X-WR-TIMEZONE:America/Toronto
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:quebec-2027-perspectives-economiques-et-politiques-2027-01-14@infopmequ
+ ebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Québec 2027 : perspectives économiques et politiques (17 h à 21 
+ h)
+LOCATION:Le Diamant\, Québec
+DESCRIPTION:Heures : 17 h à 21 h\nSoirée de conférences sur les tendance
+ s et les enjeux économiques de l'année.\nOrganisateur : Chambre de comme
+ rce et d'industrie de Québec\nhttps://cciquebec.ca/activites/quebec-2027-
+ perspectives-economiques-et-politiques/
+URL:https://cciquebec.ca/activites/quebec-2027-perspectives-economiques-et-
+ politiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

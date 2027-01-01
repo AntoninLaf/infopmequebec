@@ -3,6 +3,7 @@ title: "ESSOR volet 2 : prêts, garanties et subventions pour les projets d'inve
 titre_seo: "ESSOR volet 2 : prêt ou subvention pour investir 100 000 $ et plus"
 description: "ESSOR volet 2 : prêt, garantie ou subvention pour les investissements de 100 000 $ et plus (équipement, logiciels, bâtiments). Autorisation d'ici le 31 mars 2027."
 date: 2026-11-16
+updated: 2027-01-01
 category: subventions
 verified: 2026-11-16
 retenir:
@@ -73,6 +74,8 @@ Ne sont pas admissibles, entre autres : les dépenses faites **avant la date de 
 | Report du remboursement du capital | Jusqu'à 5 ans après le premier déboursement |
 | Frais | Honoraires de gestion d'au moins 0,5 % de l'aide; honoraires annuels de garantie d'au moins 0,5 % du montant garanti |
 
+L'**impact budgétaire** est ce que l'aide coûte au gouvernement, pas le montant du prêt. Les documents publics ne donnent pas la formule qui fait passer de l'un à l'autre : demandez à Investissement Québec, au 1 844 474-6367, quel prêt correspond à votre projet.
+
 Pour le calcul du cumul, une aide non remboursable compte pour 100 % de sa valeur et les autres aides, pour 50 %. L'aide ESSOR ne peut pas être combinée à un autre programme du ministère, y compris ceux du Fonds du développement économique.
 
 Une enveloppe de 15 M$ est prévue pour les entreprises à activités saisonnières de certaines régions (Côte-Nord, Gaspésie–Îles-de-la-Madeleine, Bas-Saint-Laurent et une partie de la Capitale-Nationale); au plus 15 % de cette enveloppe peut servir à des aides non remboursables.
@@ -95,6 +98,10 @@ La demande doit notamment comprendre les états financiers des trois dernières 
 
 **Le seuil de 20 % d'actifs compte pour les petits projets.** Pour une entreprise existante, le projet doit en principe faire croître d'au moins 20 % les actifs immobilisés de l'établissement. Calculez ce ratio avant de monter votre dossier.
 
-**Le délai est court.** Avec une autorisation exigée au plus tard le 31 mars 2027 et l'analyse d'un projet d'investissement qui prend du temps, un dossier déposé tard dans l'hiver risque de ne pas être traité sous les règles actuelles. Pour les entreprises touchées par les tarifs américains, le [PAUPME](/paupme-tarifs-douaniers-pret-150000-admissibilite/) et l'[IRRT de DEC](/irrt-dec-reponse-tarifaire-pme-quebec-liquidites-2-millions/) sont d'autres pistes de financement.
+**Le délai est court.** Avec une autorisation exigée au plus tard le 31 mars 2027 et l'analyse d'un projet d'investissement qui prend du temps, un dossier déposé tard dans l'hiver risque de ne pas être traité sous les règles actuelles. Pour les entreprises touchées par les tarifs américains, le [PAUPME](/paupme-tarifs-douaniers-pret-150000-admissibilite/) et l'[IRRT de DEC](/irrt-dec-reponse-tarifaire-pme-quebec-liquidites-2-millions/) sont d'autres pistes de financement. L'IRRT finance aussi des projets d'équipement, jusqu'à 1 M$ non remboursable.
+
+**Regardez aussi l'impôt.** Le crédit d'impôt à l'investissement et à l'innovation (C3i) vise le matériel de fabrication ou de transformation, le matériel informatique et les progiciels de gestion acquis avant le 1er janvier 2028. Son taux dépend de la région : voyez la [page de Revenu Québec](https://www.revenuquebec.ca/fr/entreprises/impots/impot-des-societes/credits-dimpot-des-societes/credits-auxquels-une-societe-peut-avoir-droit/credit-dimpot-investissement-et-innovation/) et notre article sur la [mise à jour économique](/mise-a-jour-economique-quebec-2026-pme/).
+
+**Suivez la révision des aides.** La mise à jour économique du 10 décembre 2026 prévoit l'abolition du Fonds du développement économique et une réduction du nombre de programmes, sans nommer ESSOR ([notre suivi](/revision-aides-entreprises-quebec/)).
 
 Pour comparer tous les volets d'ESSOR (taux, plafonds, délais), voyez notre [guide du programme ESSOR](/programme-essor-investissement-quebec/).

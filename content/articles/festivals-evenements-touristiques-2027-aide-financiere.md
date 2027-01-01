@@ -1,15 +1,16 @@
 ---
-title: "Festivals et événements touristiques 2027 : période de dépôt terminée le 2 décembre, prochaine au printemps 2027"
-titre_seo: "Festivals et événements touristiques 2027 : dépôt terminé"
-description: "Aide aux festivals et événements touristiques : la période de dépôt pour l'été-automne 2027 a pris fin le 2 décembre 2026. Prochaine période au printemps 2027."
+title: "Festivals et événements touristiques 2027 : volets 1 et 2 fermés jusqu'au printemps, volets 3 et 4 ouverts en tout temps"
+titre_seo: "Aide aux festivals 2027 : volets 1 et 2 fermés, 3 et 4 ouverts"
+description: "Aide aux festivals et événements touristiques : volets 1 et 2 fermés depuis le 2 décembre 2026, prochaine période au printemps. Volets 3 et 4 : en tout temps."
 date: 2026-11-08
-updated: 2026-12-03
+updated: 2027-01-01
 category: subventions
 deadline: 2026-12-02
 verified: 2026-12-03
 retenir:
   - "Le programme vise les festivals et événements qui auront lieu **entre le 1er mai et le 31 octobre 2027**."
   - "La période de dépôt des volets 1 et 2 a pris fin le **2 décembre 2026 à 15 h 59**; la prochaine (événements du 1er novembre 2027 au 30 avril 2028) durera un mois **au printemps 2027**."
+  - "Les demandes des **volets 3 et 4** (jusqu'à 300 000 $ et 2 M$) peuvent être soumises **en tout temps**."
   - "Les **entreprises privées** sont admissibles, avec un cumul d'aide plafonné à 50 % et des dépenses admissibles d'au moins 90 000 $."
   - "Les promoteurs déjà couverts par une **entente de deux ou trois ans** n'ont pas à déposer une nouvelle demande."
 sources:
@@ -61,7 +62,7 @@ Les salons, congrès, colloques et spectacles sont exclus.
 
 Des bonifications s'appliquent pour les événements hors saison et en région. Pour une entreprise à but lucratif, le **cumul des aides gouvernementales est plafonné à 50 %** et la **mise de fonds minimale est de 50 %** (contre 20 % pour la plupart des OBNL, coopératives et municipalités).
 
-La date limite du 2 décembre visait les **volets 1 et 2**. Pour les volets 3 et 4, la page du programme indique que « les demandes peuvent être soumises en tout temps ». Pour les événements tenus du 1er novembre 2027 au 30 avril 2028, une période de dépôt d'un mois est prévue au printemps 2027.
+La date limite du 2 décembre visait les **volets 1 et 2**. Pour les volets 3 et 4, la page du programme indique que « les demandes peuvent être soumises en tout temps ». Notre article ne détaille pas à quels événements s'adressent ces deux volets : lisez leur description sur la [page du programme](https://www.quebec.ca/tourisme-loisirs-sport/services-industrie-touristique/aide-financiere/festivals-evenements-touristiques) avant de préparer un dossier. Pour les événements tenus du 1er novembre 2027 au 30 avril 2028, une période de dépôt d'un mois est prévue au printemps 2027.
 
 ## Qui n'a pas besoin de redéposer?
 
@@ -79,6 +80,6 @@ Les dossiers se déposent en ligne, par le **portail Aide financière** du minis
 
 **Le volet durable n'est pas une formalité.** Comme les projets financés doivent respecter des obligations de développement durable, mieux vaut prévoir dès le dossier les mesures concrètes (gestion des matières résiduelles, transport, approvisionnement local) plutôt que de les improviser après l'approbation.
 
-**Les fournisseurs ont intérêt à suivre ce programme.** Traiteurs, firmes de production technique, agences de marketing et entreprises de location profitent indirectement des événements financés : la période de dépôt est un bon moment pour approcher les promoteurs qui planifient leur saison 2027.
+**Les fournisseurs ont intérêt à suivre ce programme.** Traiteurs, firmes de production technique, agences de marketing et entreprises de location profitent indirectement des événements financés : l'hiver est un bon moment pour approcher les promoteurs qui préparent leur saison 2027.
 
 *Correction (3 décembre 2026) : la mention selon laquelle le volet 3 ne reçoit pas de demandes en 2026-2027 a été retirée. La page du programme indique que les demandes des volets 3 et 4 peuvent être soumises en tout temps.*

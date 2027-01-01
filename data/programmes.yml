@@ -5,24 +5,61 @@
 # forme      : subvention | pret | mixte
 # besoins    : investir, numerique, exporter, tarifs, embaucher, former, etude, collectif, evenement
 # secteurs   : oui: [...] (les autres sont exclus), ou verifier: [...] / non: [...] (les autres sont acceptés). Absent = tous.
-#              agricole, alimentaire, manufacturier, metal, techno, construction, commerce, restauration, tourisme, services
+#              agricole, alimentaire, primaire, manufacturier, metal, techno, construction, commerce, restauration, tourisme, services
 # regions    : même principe, avec les codes de région (01 à 17). Absent = tout le Québec.
 # ca         : [min, max] de chiffre d'affaires en dollars ; employes : [min, max]. null = pas de limite connue.
 # autorise_avant : date de fin du cadre (aide à faire AUTORISER avant). Passée cette date, la fiche devient « à confirmer ».
 # ferme      : texte affiché quand aucune demande n'est possible.
 # a_confirmer : texte affiché à la place de « Demandes acceptées » quand les conditions ou l'ouverture ne sont pas confirmées.
-# Principe : n'exclure que si la règle officielle est nette. Dans le doute, `verifier`.
+# statut     : texte affiché à la place de l'état automatique quand une partie seulement du programme est fermée (la fiche compte comme ouverte).
+# forme_texte : remplace l'étiquette de forme (« Non remboursable », « Aide remboursable »…) quand elle serait trompeuse.
+# ca_secteur : seuil de chiffre d'affaires propre à un secteur. ca_prudence : sous ce chiffre d'affaires, la fiche devient « À vérifier ».
+# lieu       : remplace « Certaines régions seulement ». ancre : section de la page liée. priorite : besoins pour lesquels la fiche passe en premier.
+# collectif  : true si une entreprise ne peut pas demander l'aide pour elle seule (étiquette + classement après les aides individuelles).
+# demarrage  : true si une entreprise sans revenus est clairement visée, false si elle est exclue; absent = « À vérifier » quand la personne dit n'avoir aucun revenu.
+# Les seuils `ca` et `employes` s'affichent seuls sur la fiche. employes : mettre null comme minimum si un travailleur seul peut demander.
+# Principe : n'exclure que si la règle officielle est nette. Dans le doute, `verifier`. Le statut, le montant et la condition
+# doivent dire la même chose que l'article lié : les relire ensemble à chaque changement.
 
 - page: irrt-dec-reponse-tarifaire-pme-quebec-liquidites-2-millions
   nom: "Initiative régionale de réponse tarifaire (IRRT)"
   organisme: DEC
   forme: mixte
-  montant: "Jusqu'à 5 M$ en liquidités non remboursables (2 M$ pour une petite entreprise), 50 % des coûts"
-  condition: "Entreprise constituée en société au Québec et touchée par les droits de douane, par exemple 25 % du chiffre d'affaires exporté vers les États-Unis."
-  besoins: [tarifs, exporter]
-  secteurs: {non: [commerce, restauration, construction], verifier: [tourisme]}
+  forme_texte: "Non remboursable; prêt sans intérêt pour un projet de plus de 1 M$"
+  montant: "Liquidités : jusqu'à 2 M$ (5 M$ à partir de 50 employés). Projets, équipement compris : jusqu'à 1 M$. 50 % des coûts"
+  condition: "Entreprise constituée en société et touchée par les droits de douane. L'aide en liquidités ne dépasse ni la moitié de la masse salariale, ni le besoin de trésorerie sur 12 mois."
+  besoins: [tarifs, exporter, investir]
+  secteurs: {non: [commerce, restauration, construction], verifier: [tourisme, services, primaire]}
   ca: [1000000, null]
   employes: [1, 499]
+- page: irrt-dec-reponse-tarifaire-pme-quebec-liquidites-2-millions
+  nom: "IRRT, Fonds pour la sécurité alimentaire"
+  organisme: DEC
+  forme: mixte
+  forme_texte: "Non remboursable jusqu'à 1 M$; prêt sans intérêt au-delà"
+  montant: "Projet : jusqu'à 1 M$ non remboursable, 50 % des coûts"
+  condition: "Projet qui renforce la sécurité alimentaire. Vous n'avez pas à démontrer que les droits de douane vous touchent. Projet terminé au plus tard le 31 mars 2028."
+  besoins: [investir]
+  secteurs: {oui: [alimentaire], verifier: [agricole, primaire]}
+  ca: [1000000, null]
+- page: aides-exportation-tarifs-douaniers-pme-quebec
+  nom: "FORCE"
+  organisme: Investissement Québec
+  forme: pret
+  montant: "Prêt sans intérêt la première année. Pour 10 M$ ou moins : au plus la moitié de vos ventes annuelles aux États-Unis"
+  condition: "Fabricant ou entreprise du secteur primaire visé par un tarif américain d'au moins 25 %, avec 25 % des ventes aux États-Unis. Rentable au moins une des deux dernières années."
+  besoins: [tarifs]
+  secteurs: {oui: [agricole, alimentaire, manufacturier, metal], verifier: [techno, primaire]}
+  ca: [2000000, null]
+- page: aides-exportation-tarifs-douaniers-pme-quebec
+  nom: "Panorama"
+  organisme: Investissement Québec
+  forme: pret
+  montant: "Prêt de 250 000 $ à 1 M$, sans remboursement de capital pendant 24 mois au plus"
+  condition: "Entreprise qui a déjà une bonne expérience hors Québec et veut vendre ailleurs qu'aux États-Unis. Les entreprises en démarrage ne sont pas admissibles."
+  demarrage: false
+  ca_prudence: 1000000
+  besoins: [exporter, tarifs]
 - page: paupme-tarifs-douaniers-pret-150000-admissibilite
   nom: "PAUPME – Tarifs douaniers"
   organisme: "Québec, par votre MRC"
@@ -36,9 +73,10 @@
   organisme: Investissement Québec
   forme: subvention
   montant: "25 000 $ à 60 000 $ par projet, par année (50 % pour un premier projet)"
-  condition: "Apport privé d'au moins 35 % en espèces. Aucune dépense avant le dépôt de la demande."
+  condition: "Apport privé d'au moins 35 % en espèces. Aucune dépense avant le dépôt de la demande. Commerce de détail : chiffre d'affaires de 5 M$ ou plus."
+  ca_secteur: {commerce: [5000000, 50000000]}
   besoins: [exporter]
-  secteurs: {non: [agricole, construction, restauration], verifier: [commerce, tourisme]}
+  secteurs: {non: [agricole, construction, restauration], verifier: [commerce, tourisme, services, primaire]}
   ca: [1000000, 50000000]
   ferme: "Fermé. Prochaine période : printemps 2027 (Canada et Europe), à confirmer"
 - page: aides-exportation-tarifs-douaniers-pme-quebec
@@ -46,7 +84,7 @@
   organisme: "Ottawa, Service des délégués commerciaux"
   forme: subvention
   montant: "10 000 $ à 50 000 $ par projet, jusqu'à 50 % des coûts"
-  condition: "3 à 500 employés à temps plein. Comparé au PSCE dans notre guide."
+  condition: "Pour développer un nouveau marché d'exportation. Comparé au PSCE dans notre guide."
   besoins: [exporter]
   ca: [300000, 100000000]
   employes: [3, 500]
@@ -56,17 +94,18 @@
   organisme: DEC
   forme: pret
   montant: "Jusqu'à 50 % des coûts autorisés, aide remboursable"
-  condition: "Adopter ou développer une solution d'IA. Les logiciels prêts à l'emploi ne sont pas financés, sauf personnalisation importante."
-  besoins: [numerique]
-  secteurs: {non: [commerce, restauration], verifier: [construction]}
+  condition: "Adopter l'IA dans votre entreprise, ou commercialiser votre propre solution d'IA. Les logiciels prêts à l'emploi ne sont pas financés, sauf personnalisation importante."
+  besoins: [numerique, etude, investir]
+  secteurs: {non: [commerce, restauration], verifier: [construction, services]}
+  demarrage: true
 - page: essor-diagnostic-numerique-plan-numerique-subvention-pme
   nom: "ESSOR 1B et 1C (numérique)"
   organisme: Investissement Québec
   forme: subvention
   montant: "50 % des dépenses : au plus 20 000 $ (diagnostic et plan) et 50 000 $ (mise en œuvre)"
-  condition: "Certains secteurs, comme la construction, les services professionnels, l'hébergement et la restauration, ne sont pas priorisés."
+  condition: "Services professionnels, construction, hébergement et restauration : non priorisés. Dans une MRC ciblée par DÉPART, vérifiez d'abord ce programme : les deux aides ne se combinent pas."
   besoins: [numerique]
-  secteurs: {verifier: [construction, restauration, tourisme, services]}
+  secteurs: {verifier: [construction, restauration, tourisme, services, techno]}
   ca: [2500000, null]
   employes: [1, 250]
   autorise_avant: 2027-03-31
@@ -75,35 +114,38 @@
   organisme: Investissement Québec
   forme: subvention
   montant: "50 % des dépenses, au plus 50 000 $ par projet"
-  condition: "Étude préalable à une implantation, une modernisation ou une expansion. Apport privé d'au moins 20 %."
+  condition: "Paie une étude faite avant d'ouvrir, de moderniser ou d'agrandir, pas les travaux ni l'équipement. Au moins 20 % du coût doit venir de sources privées. Franchise ou chaîne de plus de cinq établissements : 30 %, au plus 25 000 $."
   besoins: [etude, investir]
-  secteurs: {verifier: [agricole, construction, restauration, tourisme, services]}
+  secteurs: {non: [restauration], verifier: [agricole, primaire, construction, tourisme, services, techno]}
   autorise_avant: 2027-03-31
 - page: essor-volet-2-projets-investissement-pme-pret-garantie
   nom: "ESSOR volet 2 (projets d'investissement)"
   organisme: Investissement Québec
   forme: mixte
-  montant: "Prêt ou garantie de prêt surtout, au plus 10 M$ par projet"
-  condition: "Projet d'au moins 100 000 $ de dépenses admissibles, avec un apport privé d'au moins 20 %."
-  besoins: [investir]
-  secteurs: {non: [restauration], verifier: [agricole, construction, tourisme]}
+  forme_texte: "Surtout un prêt ou une garantie de prêt"
+  montant: "Jusqu'à 10 M$ par projet; toutes les aides publiques réunies : au plus 50 % du coût"
+  condition: "Projet d'au moins 100 000 $. Au moins 20 % du coût doit venir de sources privées. Le projet doit en principe augmenter vos actifs d'au moins 20 %."
+  besoins: [investir, numerique]
+  secteurs: {non: [restauration], verifier: [agricole, primaire, construction, tourisme, services]}
   autorise_avant: 2027-03-31
 - page: programme-depart-subvention-pme-regions-125000
   nom: "DÉPART"
   organisme: Investissement Québec
   forme: subvention
   montant: "15 000 $ à 125 000 $ par demande, jusqu'à 50 % des dépenses (60 % pour une étude)"
-  condition: "Projet réalisé dans une MRC ciblée : Gaspésie–Îles-de-la-Madeleine, Appalaches, Granit, Maskinongé, Charlevoix-Est et MRC du dernier quintile de vitalité économique."
-  besoins: [investir, etude]
+  condition: "Investissement, étude ou accompagnement d'un repreneur (pas la vente), dans une MRC ciblée : Gaspésie–Îles-de-la-Madeleine, Appalaches, Granit, Maskinongé, Charlevoix-Est et les MRC classées dans le dernier cinquième du Québec pour la vitalité économique. Pour savoir : 1 844 474-6367."
+  besoins: [investir, etude, releve]
+  secteurs: {verifier: [commerce, restauration]}
   regions: {non: ["06", "13"], verifier: ["01", "02", "03", "04", "05", "07", "08", "09", "10", "12", "14", "15", "16", "17"]}
-  employes: [1, 250]
+  employes: [null, 250]
   autorise_avant: 2027-03-31
 - page: dec-mrc-economiquement-vulnerables-aide-pme
   nom: "Appui ciblé aux MRC économiquement vulnérables"
   organisme: DEC
-  forme: pret
-  montant: "Jusqu'à 75 % des coûts autorisés, généralement remboursable sans intérêt"
-  condition: "Huit territoires : Golfe-du-Saint-Laurent, Avignon, La Haute-Gaspésie, Rocher-Percé, La Tuque, Kativik, Pontiac et La Vallée-de-la-Gatineau."
+  forme: mixte
+  forme_texte: "Prêt sans intérêt; non remboursable par exception, sous 100 000 $"
+  montant: "Jusqu'à 75 % des coûts autorisés"
+  condition: "Huit territoires : Golfe-du-Saint-Laurent, Avignon, La Haute-Gaspésie, Rocher-Percé, La Tuque, Kativik, Pontiac et La Vallée-de-la-Gatineau (région de Maniwaki, pas la ville de Gatineau). Initiative temporaire, 2024-2027."
   besoins: [investir, numerique]
   regions: {oui: [], verifier: ["04", "07", "09", "10", "11"]}
 - page: dec-est-de-montreal-aide-pme-50-pourcent
@@ -111,7 +153,7 @@
   organisme: DEC
   forme: pret
   montant: "Généralement jusqu'à 50 % des coûts autorisés, remboursable sans intérêt"
-  condition: "Projet situé à l'est de l'avenue Papineau. Les PME à portée locale sont admissibles à titre exceptionnel."
+  condition: "Projet situé à l'est de l'avenue Papineau. Par exception : un territoire voisin, ou une PME à portée locale."
   besoins: [investir, numerique, exporter]
   regions: {oui: [], verifier: ["06"]}
 - page: irid-dec-defense-pme-quebec-contribution-remboursable
@@ -121,13 +163,14 @@
   montant: "Jusqu'à 75 % des coûts autorisés, aide remboursable"
   condition: "Projet répondant à un besoin des Forces armées canadiennes, de l'OTAN ou d'un pays allié."
   besoins: [investir, etude]
-  secteurs: {non: [commerce, restauration, tourisme], verifier: [agricole, alimentaire, construction, services]}
+  # Commerce, restauration et tourisme : aucune exclusion écrite, mais un projet doit répondre à un besoin militaire.
+  secteurs: {non: [commerce, restauration, tourisme], verifier: [agricole, alimentaire, primaire, construction, services]}
 - page: critm-pso-innovation-transformation-metallique-subvention
   nom: "Programme PSO du CRITM"
   organisme: CRITM
   forme: subvention
   montant: "Jusqu'à 40 % des dépenses avec une PME, au plus 1,5 M$ par projet"
-  condition: "Projet de R-D en transformation métallique, déposé par une institution de recherche avec votre entreprise."
+  condition: "Projet de R-D en transformation métallique, déposé par une institution de recherche avec votre entreprise. PME : 249 employés ou moins."
   besoins: [etude]
   secteurs: {oui: [metal], verifier: [manufacturier]}
 - page: siitec-etude-faisabilite-emballage-economie-circulaire-subvention
@@ -135,24 +178,25 @@
   organisme: "CRIBIQ, PRIMA Québec et CQRDA"
   forme: subvention
   montant: "50 % des dépenses, au plus 50 000 $ par étude"
-  condition: "L'étude doit profiter à plusieurs entreprises. Conseiller à contacter au plus tard le 1er février 2027."
+  condition: "L'étude doit profiter à plusieurs entreprises. Contactez un conseiller au plus tard le 1er février 2027."
+  collectif: true
   besoins: [etude, collectif]
-  secteurs: {verifier: [agricole, construction, commerce, restauration, tourisme, services, techno]}
+  secteurs: {verifier: [agricole, primaire, construction, commerce, restauration, tourisme, services, techno]}
 - page: programme-developpement-territorial-sectoriel-mapaq-subvention
-  nom: "Développement territorial et sectoriel, sous-volet 2.2"
+  nom: "PDTS, sous-volet 2.2 (développement territorial et sectoriel)"
   organisme: MAPAQ
   forme: subvention
   montant: "50 % des dépenses, 5 000 $ à 50 000 $ par projet pour une entreprise"
-  condition: "Projet bioalimentaire prioritaire pour votre territoire. Les immobilisations ne sont pas admissibles."
+  condition: "Projet bioalimentaire prioritaire pour votre territoire, pas seulement pour votre entreprise. Cinq régions."
   besoins: [etude, collectif]
-  secteurs: {oui: [agricole, alimentaire]}
+  secteurs: {oui: [agricole, alimentaire], verifier: [primaire]}
   regions: {oui: ["03", "05", "09", "12", "16"]}
 - page: programme-services-conseils-mapaq-agriconseils-subvention
   nom: "Programme services-conseils"
   organisme: MAPAQ
   forme: subvention
   montant: "50 % ou 75 % du coût des services-conseils, au plus 30 000 $ par entreprise"
-  condition: "Exploitations agricoles, et transformateurs alimentaires artisanaux de dix employés ou moins. Confirmez la date auprès de votre réseau régional."
+  condition: "Exploitations agricoles, et transformateurs alimentaires artisanaux de dix employés ou moins."
   besoins: [etude]
   secteurs: {oui: [agricole], verifier: [alimentaire]}
 - page: programme-alimentation-sante-mapaq-subvention
@@ -162,52 +206,94 @@
   montant: "Au plus 100 000 $ (étude diagnostique) et 150 000 $ (développement ou reformulation)"
   condition: "Améliorer la valeur nutritive d'aliments transformés au Québec. Dépenses d'au moins 10 000 $."
   besoins: [etude]
-  secteurs: {oui: [alimentaire]}
+  secteurs: {oui: [alimentaire], verifier: [agricole]}
 - page: fonds-regional-innovation-transformation-alimentaire-pme-quebec
   nom: "Fonds régional pour la transformation alimentaire"
   organisme: "Ottawa, par DEC au Québec"
   forme: mixte
-  montant: "Projets de moins de 10 M$; taux et montants propres au Québec non publiés"
+  montant: "Demandes de moins de 10 M$; taux et montants propres au Québec non publiés"
   condition: "Écrivez à DEC avant de préparer un dossier."
   a_confirmer: "Conditions pour le Québec non publiées"
   besoins: [investir]
-  secteurs: {oui: [], verifier: [alimentaire]}
+  secteurs: {oui: [], verifier: [alimentaire, agricole]}
+- page: fonds-regional-innovation-transformation-alimentaire-pme-quebec
+  nom: "Programme transformation alimentaire"
+  organisme: MAPAQ
+  forme: subvention
+  forme_texte: "Programme épuisé"
+  montant: "Enveloppe entièrement épuisée"
+  condition: "Abattoirs et fromageries (volet 4) compris. Notre article donne les autres portes encore ouvertes."
+  ferme: "Fermé depuis août 2026"
+  besoins: [investir]
+  secteurs: {oui: [alimentaire], verifier: [agricole]}
 - page: papde-subvention-projets-collectifs-developpement-economique
   nom: "PAPDE, volet 2"
   organisme: Gouvernement du Québec
   forme: subvention
   montant: "40 % des dépenses pour une entreprise, au plus 1 M$ par projet par année"
-  condition: "Le projet doit bénéficier à plusieurs entreprises. Mise de fonds privée d'au moins 50 %."
+  condition: "Le projet doit bénéficier à plusieurs entreprises. Au moins 50 % de l'argent doit venir de sources privées."
+  collectif: true
   besoins: [collectif]
 - page: productivite-competences-formation-gestionnaires-pme
   nom: "Productivité-Compétences (formation des gestionnaires)"
-  organisme: CPMT
+  organisme: "Commission des partenaires du marché du travail (CPMT)"
   forme: subvention
   montant: "85 % à 100 % des dépenses de formation, au plus 500 000 $ par promoteur"
   condition: "Demande déposée par une association, un comité sectoriel ou une mutuelle de formation, pas par l'entreprise seule."
+  collectif: true
   besoins: [former, collectif]
   employes: [1, 99]
 - page: subvention-salariale-services-quebec-embauche-pme
   nom: "Subvention salariale"
   organisme: Services Québec
   forme: subvention
-  montant: "Jusqu'à 50 % du salaire brut (plafonné au salaire minimum), 30 semaines en général"
-  condition: "La personne embauchée doit être jugée admissible par Services Québec. Demande au plus tard 10 jours ouvrables après son premier jour."
+  montant: "Jusqu'à 50 % du salaire brut, sans dépasser 16,60 $ l'heure (le salaire minimum), 30 semaines en général"
+  condition: "Pour embaucher une personne qui a de la difficulté à trouver ou à garder un emploi, jugée admissible par Services Québec. Appelez avant son premier jour : la demande se fait au plus tard 10 jours ouvrables après."
+  demarrage: true
   besoins: [embaucher]
 - page: emplois-ete-canada-2027-date-limite
   nom: "Emplois d'été Canada 2027"
   organisme: Service Canada
   forme: subvention
   montant: "Jusqu'à 50 % du salaire minimum pour une entreprise privée"
-  condition: "Entreprises privées de 50 employés à temps plein ou moins."
+  condition: "Jeunes de 15 à 30 ans, postes d'été de 30 à 40 heures par semaine."
   besoins: [embaucher]
-  employes: [1, 50]
+  employes: [null, 50]
 - page: festivals-evenements-touristiques-2027-aide-financiere
   nom: "Festivals et événements touristiques"
   organisme: Gouvernement du Québec
   forme: subvention
-  montant: "Cumul d'aide plafonné à 50 % pour une entreprise privée"
-  condition: "Dépenses admissibles d'au moins 90 000 $."
+  montant: "Volet 3 : jusqu'à 300 000 $. Volet 4 : jusqu'à 2 M$. Aides publiques réunies : au plus 50 % pour une entreprise privée"
+  condition: "Dépenses admissibles d'au moins 90 000 $. Salons, congrès et spectacles exclus. Volets 1 et 2 : prochaine période au printemps 2027, dates à venir."
+  statut: "Volets 3 et 4 ouverts; volets 1 et 2 fermés"
   besoins: [evenement]
-  secteurs: {oui: [tourisme]}
-  prochaine: "prochaine période au printemps 2027, dates à venir"
+  secteurs: {oui: [tourisme], verifier: [services]}
+- page: aide-demarrer-reprendre-entreprise-quebec
+  nom: "Réseau accès PME"
+  organisme: "Québec, par votre MRC"
+  forme: service
+  montant: "Accompagnement gratuit d'un conseiller de votre région"
+  condition: "Ouvert à toutes les entreprises et aux travailleurs autonomes, peu importe le secteur et le stade du projet."
+  demarrage: true
+  besoins: [demarrer, releve]
+- page: aide-demarrer-reprendre-entreprise-quebec
+  nom: "Fonds locaux d'investissement (FLI)"
+  organisme: "Québec, par votre MRC"
+  forme: pret
+  montant: "Prêt d'au plus 150 000 $ par période de 12 mois, jusqu'à 50 % des dépenses"
+  condition: "Démarrage, amélioration, croissance ou relève. Pour démarrer : être prêt à vendre et fournir au moins 15 % du coût total. La page officielle ne parle pas des travailleurs autonomes : demandez à votre MRC."
+  ancre: fonds-locaux-d-investissement-un-pret-pour-demarrer-ameliorer-ou-reprendre-une-entreprise
+  lieu: "Montréal : à vérifier"
+  demarrage: true
+  besoins: [demarrer, releve, investir]
+  regions: {non: [], verifier: ["06"]}
+- page: aide-demarrer-reprendre-entreprise-quebec
+  nom: "Repreneuriat Québec"
+  priorite: [releve]
+  ancre: vendre-ou-transferer-son-entreprise
+  organisme: "Organisme soutenu par Québec"
+  forme: service
+  montant: "Accompagnement, formation et mise en relation entre vendeurs et acheteurs"
+  condition: "Pour vendre, transférer ou acheter une entreprise, dans toutes les régions. Demandez les tarifs : la page officielle ne les indique pas."
+  demarrage: true
+  besoins: [releve]

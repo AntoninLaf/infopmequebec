@@ -26,85 +26,92 @@
 <style>
 :root{--ink:#14171c;--muted:#5d6672;--line:#e2e5ea;--soft:#f4f6f9;--navy:#0f2a4a;--navy-2:#1d3d66;--gold:#b8892b;--gold-ink:#8a6414;--gold-bg:#faf5ea;--paper:#fff;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
-body{margin:0;font:17px/1.65 var(--sans);color:var(--ink);background:var(--paper);overflow-wrap:break-word}
+body{margin:0;font:1.0625rem/1.65 var(--sans);color:var(--ink);background:var(--paper);overflow-wrap:break-word}
 a{color:var(--navy-2);text-underline-offset:2px}a:hover{color:var(--gold-ink)}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:2px}
+:focus-visible{outline:3px solid var(--gold-ink);outline-offset:2px;border-radius:2px}
 .skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;z-index:9;background:#fff;padding:8px 14px}
-h1,h2,h3,.brand{font-family:var(--serif);text-wrap:pretty}
+h1,h2,h3,.brand{font-family:var(--serif);text-wrap:pretty}.nw{white-space:nowrap}.em{display:inline-block;max-width:100%;overflow-wrap:anywhere}
 .wrap{max-width:780px;margin:0 auto;padding:0 20px}
-.topbar{background:var(--navy);color:#cfd8e3;font-size:13px}.topbar .wrap{padding-top:6px;padding-bottom:6px;display:flex;justify-content:space-between;gap:12px}
-header.site{border-bottom:3px double var(--navy)}
-header.site .wrap{text-align:center;padding-top:22px}
-.brand{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:38px;line-height:1;color:var(--navy);text-decoration:none;letter-spacing:-.02em}.brand b{font-weight:inherit}.brand span{color:var(--gold)}.flag{height:.8em;width:auto;flex:none;box-shadow:0 0 0 1px rgba(15,42,74,.25)}
-.tag{margin:6px 0 14px;color:var(--muted);font:italic 14px var(--serif)}
+.topbar{background:var(--navy);color:#cfd8e3;font-size:0.8125rem}.topbar .wrap{padding-top:6px;padding-bottom:6px;display:flex;justify-content:space-between;gap:12px}
+.site-h{border-bottom:3px double var(--navy)}
+.site-h .wrap{text-align:center;padding-top:22px}
+.brand{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:2.375rem;line-height:1;color:var(--navy);text-decoration:none;letter-spacing:-.02em}.brand b{font-weight:inherit}.brand span{color:var(--gold)}.flag{height:.8em;width:auto;flex:none;box-shadow:0 0 0 1px rgba(15,42,74,.25)}
+.tag{margin:6px 0 14px;color:var(--muted);font:italic 0.875rem var(--serif)}
 nav.main{display:flex;justify-content:center;flex-wrap:wrap;gap:0 22px;border-top:1px solid var(--line);padding:5px 0}
-nav.main a{color:var(--ink);text-decoration:none;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap;padding:6px 0 4px;border-bottom:2px solid transparent}nav.main a:hover{color:var(--gold-ink)}nav.main a[aria-current]{color:var(--navy);border-color:var(--gold)}
+nav.main a{color:var(--ink);text-decoration:none;font-size:0.8125rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap;padding:6px 0 4px;border-bottom:2px solid transparent}nav.main a:hover{color:var(--gold-ink)}nav.main a[aria-current]{color:var(--navy);border-color:var(--gold)}
 main{padding:30px 0 48px}
-h1{font-size:34px;line-height:1.18;letter-spacing:-.01em;margin:.15em 0 .45em;color:var(--navy)}h1.home{font-size:27px;margin-top:0}
-h2{font-size:24px;line-height:1.3;margin:1.8em 0 .5em;color:var(--navy)}h3{font-size:20px;line-height:1.35;margin:1.5em 0 .4em}
-.lead{font-size:18px;color:#333}
-.meta{color:var(--muted);font-size:14px;margin:0 0 12px}
-.kicker{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--gold-ink);text-decoration:none}a.kicker:hover{text-decoration:underline}
-.section-title{font:800 13px var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--navy);border-bottom:2px solid var(--navy);padding-bottom:8px;margin:44px 0 4px}.lead+.section-title{margin-top:28px}
-.deadline{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:13px;line-height:1.5;padding:3px 10px;border-radius:2px}.deadline.done{background:#e7eaef;color:#4a525d}
+h1{font-size:2.125rem;line-height:1.18;letter-spacing:-.01em;margin:.15em 0 .45em;color:var(--navy)}h1.home{font-size:1.6875rem;margin-top:0}
+h2{font-size:1.5rem;line-height:1.3;margin:1.8em 0 .5em;color:var(--navy)}h3{font-size:1.25rem;line-height:1.35;margin:1.5em 0 .4em}
+.lead{font-size:1.125rem;color:#333}
+.meta{color:var(--muted);font-size:0.875rem;margin:0 0 12px}
+.kicker{display:inline-block;font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--gold-ink);text-decoration:none}a.kicker{padding:4px 0}a.kicker:hover{text-decoration:underline}
+.section-title{font:800 0.8125rem var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--navy);border-bottom:2px solid var(--navy);padding-bottom:8px;margin:44px 0 4px}.lead+.section-title{margin-top:28px}
+.deadline{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:0.8125rem;line-height:1.5;padding:3px 10px;border-radius:2px}.deadline.done{background:#e7eaef;color:#4a525d}
 .left{font-weight:700;color:var(--gold-ink)}.left.soon{color:#b42318}.deadline .left,.deadline .left.soon{color:#fff}
 .retenir{background:var(--gold-bg);border-left:4px solid var(--gold);padding:16px 20px;margin:22px 0;border-radius:2px}
-.retenir h2{margin:0 0 6px;font-size:18px}.retenir ul{margin:0;padding-left:20px}.retenir li+li{margin-top:6px}
-.toc{border:1px solid var(--line);border-top:3px solid var(--navy);padding:14px 20px;margin:22px 0;font-size:15px}.toc b{font-family:var(--serif);font-size:17px;color:var(--navy)}.toc ol{margin:6px 0 0;padding-left:20px;columns:2;column-gap:32px}.toc li{break-inside:avoid;padding:3px 0}
-table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px;line-height:1.5}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--soft);color:var(--navy)}
+.retenir h2{margin:0 0 6px;font-size:1.125rem}.retenir ul{margin:0;padding-left:20px}.retenir li+li{margin-top:6px}
+.toc{border:1px solid var(--line);border-top:3px solid var(--navy);padding:14px 20px;margin:22px 0;font-size:0.9375rem}.toc b{font-family:var(--serif);font-size:1.0625rem;color:var(--navy)}.toc ol{margin:6px 0 0;padding-left:20px;columns:2;column-gap:32px}.toc li{break-inside:avoid;padding:3px 0}
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:0.9375rem;line-height:1.5}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--soft);color:var(--navy)}
 .tw{overflow-x:auto;margin:16px 0}.tw table{margin:0}
-.sources{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;font-size:15px}.sources li{margin:4px 0}
-.disclaimer{font-size:14px;color:var(--muted);background:var(--soft);padding:12px 16px;border-radius:2px}
+.sources{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;font-size:0.9375rem}.sources li{margin:4px 0}
+.disclaimer{font-size:0.875rem;color:var(--muted);background:var(--soft);padding:12px 16px;border-radius:2px}
 ul.list{list-style:none;padding:0;margin:0}ul.list li{padding:18px 0;border-bottom:1px solid var(--line)}
-ul.list h2,ul.list h3{margin:3px 0 5px;font-size:21px;line-height:1.3}ul.list h2 a,ul.list h3 a{color:var(--ink);text-decoration:none}ul.list h2 a:hover,ul.list h3 a:hover{color:var(--navy-2);text-decoration:underline}
-ul.list p{margin:0;color:var(--muted);font-size:15px;line-height:1.55}ul.list .meta{font-size:13px;margin:0}ul.list .deadline{margin-top:8px}
+ul.list h2,ul.list h3{margin:3px 0 5px;font-size:1.3125rem;line-height:1.3}ul.list h2 a,ul.list h3 a{color:var(--ink);text-decoration:none}ul.list h2 a:hover,ul.list h3 a:hover{color:var(--navy-2);text-decoration:underline}
+ul.list p{margin:0;color:var(--muted);font-size:0.9375rem;line-height:1.55}ul.list .meta{font-size:0.8125rem;margin:0}ul.list .deadline{margin-top:8px}
 .dl{list-style:none;padding:0;margin:0 0 8px}
 .dl li{display:grid;grid-template-columns:74px 1fr;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
 .dl .day{text-align:center;border:2px solid var(--navy);border-radius:2px;line-height:1.1;padding:6px 0}
-.dl .day b{display:block;font-family:var(--serif);font-size:28px;color:var(--navy)}.dl .day small{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.dl a.t{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--ink);text-decoration:none;line-height:1.3}.dl a.t:hover{color:var(--navy-2);text-decoration:underline}.dl p{margin:3px 0 0;font-size:14px;color:var(--muted)}
+.dl .day b{display:block;font-family:var(--serif);font-size:1.75rem;color:var(--navy)}.dl .day small{font-size:0.6875rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.dl a.t{font-family:var(--serif);font-size:1.1875rem;font-weight:700;color:var(--ink);text-decoration:none;line-height:1.3}.dl a.t:hover{color:var(--navy-2);text-decoration:underline}.dl p{margin:3px 0 0;font-size:0.875rem;color:var(--muted)}.dl .nt{color:#734c00;font-weight:600}.nt{color:#734c00}[hidden]{display:none!important}
 .cards{list-style:none;padding:0;margin:16px 0;display:grid;grid-template-columns:1fr 1fr;gap:14px}.cards li{border:1px solid var(--line);border-top:3px solid var(--navy);padding:14px 16px;position:relative}.cards li:hover{border-top-color:var(--gold);background:var(--soft)}
-.cards a{font-family:var(--serif);font-size:18px;font-weight:700;line-height:1.3;color:var(--navy);text-decoration:none}.cards a::after{content:"";position:absolute;inset:0}.cards p{margin:6px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
-.arch{list-style:none;padding:0;margin:0}.arch li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);line-height:1.45}.arch time{color:var(--muted);font-size:14px;padding-top:2px}
-.rel{border-top:3px double var(--navy);margin-top:40px}.rel h2{font-size:20px;margin:22px 0 6px}.rel ul{padding-left:20px;margin:0}.rel li{padding:4px 0}
-.more{display:inline-block;padding:6px 0;font-size:15px;font-weight:700;text-decoration:none}.more:hover{text-decoration:underline}
-footer.site{border-top:3px double var(--navy);background:var(--soft);color:var(--muted);font-size:14px;padding:28px 0 36px}
+.cards a{font-family:var(--serif);font-size:1.125rem;font-weight:700;line-height:1.3;color:var(--navy);text-decoration:none}.cards a::after{content:"";position:absolute;inset:0}.cards p{margin:6px 0 0;font-size:0.875rem;line-height:1.5;color:var(--muted)}
+.arch{list-style:none;padding:0;margin:0}.arch li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);line-height:1.45}.arch time{color:var(--muted);font-size:0.875rem;padding-top:2px}
+.rel{border-top:3px double var(--navy);margin-top:40px}.rel h2{font-size:1.25rem;margin:22px 0 6px}.rel ul{padding-left:20px;margin:0}.rel li{padding:4px 0}
+.more{display:inline-block;padding:6px 0;font-size:0.9375rem;font-weight:700;text-decoration:none}.more:hover{text-decoration:underline}
+footer.site{border-top:3px double var(--navy);background:var(--soft);color:var(--muted);font-size:0.875rem;padding:28px 0 36px}
 footer.site a{color:var(--navy-2);text-decoration:none}footer.site a:hover{text-decoration:underline}
-.fcols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:24px;margin:18px 0}.fcols b{display:block;color:var(--navy);font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}.fcols a{display:block;padding:4px 0}
+.fcols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:24px;margin:18px 0}.fcols b{display:block;color:var(--navy);font-size:0.75rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}.fcols a{display:block;padding:4px 0}.fil{font-size:0.875rem;margin:0 0 6px;color:var(--muted)}.fil a{display:inline-block;padding:3px 0}.fil .kicker{font-size:0.75rem}
 .flag-f{height:18px;width:auto;vertical-align:-3px;margin-right:8px;box-shadow:0 0 0 1px rgba(15,42,74,.25)}
 @media(max-width:640px){
-.topbar span:last-child,.tag{display:none}body{font-size:16px}main{padding-top:24px}.lead{font-size:16px}h1{font-size:27px}h1.home{font-size:25px}h2{font-size:22px}
-header.site .wrap{padding-top:18px}.brand{font-size:30px;gap:9px;margin-bottom:14px}nav.main{gap:0 16px}nav.main a{font-size:12px;letter-spacing:.03em;padding-top:8px}
-.dl li{grid-template-columns:60px 1fr;gap:12px;align-items:start}.dl .day b{font-size:22px}.dl a.t{font-size:17px}ul.list h2,ul.list h3{font-size:19px}
+.topbar span:first-child,.tag{display:none}.topbar .wrap{justify-content:center}body{font-size:1rem}main{padding-top:24px}.lead{font-size:1rem}h1{font-size:1.6875rem}h1.home{font-size:1.5625rem}h2{font-size:1.375rem}
+.site-h .wrap{padding-top:18px}.brand{font-size:1.875rem;gap:9px;margin-bottom:14px}nav.main{gap:0 14px;justify-content:space-evenly}nav.main a{font-size:0.78125rem;letter-spacing:0;padding:10px 1px 8px}
+.dl li{grid-template-columns:60px 1fr;gap:12px;align-items:start}.dl .day b{font-size:1.375rem}.dl a.t{font-size:1.0625rem}ul.list h2,ul.list h3{font-size:1.1875rem}
 .toc ol{columns:1}.cards{grid-template-columns:1fr}.fcols{grid-template-columns:1fr 1fr}.fcols div:first-child{grid-column:1/-1}.fcols a{padding:6px 0}.arch li{grid-template-columns:1fr;gap:0}
 .tc,.tc tbody,.tc tr,.tc td{display:block;border:0}.tc thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .tc tr{border:1px solid var(--line);border-top:3px solid var(--navy);margin-bottom:14px}.tc td{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding:8px 12px;border-bottom:1px solid var(--line)}.tc td:last-child{border-bottom:0}
-.tc td::before{content:attr(data-label);font-size:13px;font-weight:700;color:var(--muted)}.tc td:first-child{display:block;background:var(--soft);font-weight:700}.tc td:first-child::before{content:none}
+.tc td::before{content:attr(data-label);font-size:0.8125rem;font-weight:700;color:var(--muted)}.tc td:first-child{display:block;background:var(--soft);font-weight:700}.tc td:first-child::before{content:none}.t2 td{display:block}.t2 td::before{content:none}
+@supports (content:"a"/""){.tc td::before{content:attr(data-label)/""}.tc td:first-child::before,.t2 td::before{content:none}}
+th,td{overflow-wrap:anywhere;hyphens:auto}.tw th,.tw td{overflow-wrap:normal;hyphens:manual}
 }
-@media print{.topbar,nav.main,footer.site,.rel,.toc{display:none}body{font-size:12pt}}
+@media(max-width:300px){.fcols{grid-template-columns:1fr}}
+@media(forced-colors:active){nav.main a:not([aria-current]){border-color:Canvas}}
+@media print{.topbar,nav.main,footer.site,.rel,.toc,.box,.hook,.skip,.fil{display:none}body{font-size:10.5pt;line-height:1.45}main{padding:12px 0}h1{font-size:20pt}h2{font-size:14pt}h1,h2,h3{break-after:avoid}tr,li,.retenir{break-inside:avoid}.wrap{max-width:none}
+.sources a::after,.src a::after{content:" (" attr(href) ")";font-size:8.5pt;overflow-wrap:anywhere}}
 
 .hook{margin:20px 0 0}.hook p{margin:0 0 8px;font-weight:700;color:var(--navy)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
-.chips a,.chips label{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:1px solid #b9c2cf;border-radius:20px;background:#fff;color:var(--navy);font-size:15px;font-weight:600;line-height:1.25;text-decoration:none;cursor:pointer}
+.chips a,.chips label{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:1px solid #b9c2cf;border-radius:20px;background:#fff;color:var(--navy);font-size:0.9375rem;font-weight:600;line-height:1.25;text-decoration:none;cursor:pointer}
 .chips a:hover,.chips label:hover{border-color:var(--navy);background:var(--soft)}
-.box{border:1px solid var(--line);border-top:3px solid var(--gold);background:var(--gold-bg);padding:16px 20px;margin:32px 0 0}.box b{display:block;font:700 19px/1.3 var(--serif);color:var(--navy)}.box p{margin:4px 0 8px;font-size:15px}.box a{font-weight:700}.lk{border:0;background:none;padding:4px 0;font:700 15px var(--sans);color:var(--navy-2);text-decoration:underline;cursor:pointer}.lk:hover{color:var(--gold-ink)}
-@media(max-width:640px){.chips a,.chips label{font-size:14px;padding:6px 12px}}
+.ag{margin:4px 0 0;font-size:0.875rem;color:var(--muted)}.ag a{display:inline-block;padding:4px 2px}.box code{display:inline-block;background:#fff;border:1px solid var(--line);padding:4px 8px;font-size:0.875rem;user-select:all;overflow-wrap:anywhere}
+.box{border:1px solid var(--line);border-top:3px solid var(--gold);background:var(--gold-bg);padding:16px 20px;margin:32px 0 0}.box b{display:block;font:700 1.1875rem/1.3 var(--serif);color:var(--navy)}.box p{margin:4px 0 8px;font-size:0.9375rem}.box a{font-weight:700;display:inline-block;padding:3px 0}.lk{border:0;background:none;padding:4px 0;font:700 0.9375rem var(--sans);color:var(--navy-2);text-decoration:underline;cursor:pointer}.lk:hover{color:var(--gold-ink)}
+@media(max-width:640px){.chips a,.chips label{font-size:0.875rem;padding:6px 12px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Calendrier fiscal 2027 des PME du Québec : T4 et relevé 1, impôt, acomptes, CNESST et échéances des aides", "description": "Les dates limites fiscales de 2027 pour les PME du Québec : T4 et relevé 1 (1er mars), impôt (30 avril), travailleurs autonomes (15 juin), T2, retenues, CNESST.", "image": ["https://infopmequebec.com/partage.png"], "datePublished": "2026-12-11T08:00:00-05:00", "dateModified": "2027-01-01T08:00:00-05:00", "inLanguage": "fr-CA", "mainEntityOfPage": "https://infopmequebec.com/calendrier-fiscal-pme-quebec/", "articleSection": "Guides", "author": {"@type": "Organization", "name": "La rédaction d'InfoPME Québec", "url": "https://infopmequebec.com/a-propos/"}, "publisher": {"@type": "NewsMediaOrganization", "@id": "https://infopmequebec.com/#organisation", "name": "InfoPME Québec", "alternateName": ["InfoPME", "Info PME Québec", "Info PME"], "url": "https://infopmequebec.com/", "logo": {"@type": "ImageObject", "url": "https://infopmequebec.com/logo.png", "width": 512, "height": 512}, "publishingPrinciples": "https://infopmequebec.com/politique-editoriale/", "correctionsPolicy": "https://infopmequebec.com/corrections/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://infopmequebec.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://infopmequebec.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Calendrier fiscal 2027 des PME", "item": "https://infopmequebec.com/calendrier-fiscal-pme-quebec/"}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<div class="topbar"><div class="wrap"><span>Subventions · Programmes d'aide · Dates limites</span><span>Sources officielles vérifiées</span></div></div>
-<header class="site"><div class="wrap">
+<header><div class="topbar"><div class="wrap"><span>Subventions · Programmes d'aide · Dates limites</span><span>Sources officielles vérifiées</span></div></div>
+<div class="site-h"><div class="wrap">
 <a class="brand" href="/"><img class="flag" src="/drapeau-quebec.png" alt="" width="45" height="30"><b>InfoPME<span> Québec</span></b></a>
 <p class="tag">L&#x27;actualité des subventions et programmes d&#x27;aide pour les PME du Québec</p>
 <nav class="main" aria-label="Navigation principale"><a href="/calendrier/">Dates limites</a><a href="/outils/">Outils</a><a href="/guides/" aria-current="page">Guides</a><a href="/categorie/subventions/">Subventions</a><a href="/categorie/emploi/">Emploi</a><a href="/categorie/numerique/">Numérique</a><a href="/categorie/fiscalite/">Fiscalité</a><a href="/categorie/regles/">Règles</a></nav>
-</div></header>
+</div></div></header>
 <main id="contenu"><div class="wrap">
 <article>
-<a class="kicker" href="/guides/">Guide pratique</a>
+<p class="fil"><a href="/">Accueil</a> › <a class="kicker" href="/guides/">Guides pratiques</a></p>
 <h1>Calendrier fiscal 2027 des PME du Québec : T4 et relevé 1, impôt, acomptes, CNESST et échéances des aides</h1>
 <p class="meta">Par <a href="/a-propos/">La rédaction</a> · Mis à jour le <time datetime="2027-01-01">1er janvier 2027</time></p>
+
 <p>Ce calendrier réunit les principales échéances fiscales et administratives de 2027 pour une PME du Québec et son propriétaire : feuillets T4 et relevés 1, retenues à la source, impôt des travailleurs autonomes et des sociétés, déclaration des salaires à la CNESST. Il ajoute les échéances des mesures et des programmes d'aide que nous suivons. Chaque date vient d'une page officielle de l'Agence du revenu du Canada (ARC), de Revenu Québec ou de la CNESST, citée en bas de page.</p>
 <p><em>Ce calendrier ne remplace pas l'avis de votre comptable : vos propres dates dépendent de votre fin d'exercice, de votre fréquence de paiement et de votre situation.</em></p>
 <p>Pour les taux, maximums et mesures qui changent au tournant de l'année, voir <a href="/ce-qui-change-1er-janvier-pme-quebec/">ce qui change pour les PME au 1er janvier 2027</a>.</p>
@@ -119,62 +126,72 @@ header.site .wrap{padding-top:18px}.brand{font-size:30px;gap:9px;margin-bottom:1
 </thead>
 <tbody>
 <tr role="row">
-<td role="cell" data-label="Date"><div>Vendredi 15 janvier 2027</div></td>
-<td role="cell" data-label="Qui est visé?"><div>Employeurs qui versent leurs retenues à Revenu Québec chaque trimestre</div></td>
-<td role="cell" data-label="Échéance"><div>Paiement des retenues et cotisations d'octobre à décembre 2026</div></td>
+<td role="rowheader" data-label="Date"><div>Vendredi 15 janvier 2027</div></td>
+<td role="cell" data-label="Qui est visé?"><div>Employeurs qui versent leurs retenues à Revenu Québec chaque trimestre ou une fois par année</div></td>
+<td role="cell" data-label="Échéance"><div>Paiement des retenues et cotisations d'octobre à décembre 2026, ou de toute l'année 2026</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>Lundi 1er mars 2027</div></td>
+<td role="rowheader" data-label="Date"><div>Fin février 2027</div></td>
+<td role="cell" data-label="Qui est visé?"><div>Sociétés dont l'exercice s'est terminé le 31 décembre 2026 (règle générale)</div></td>
+<td role="cell" data-label="Échéance"><div><strong>Paiement du solde d'impôt fédéral</strong>, deux mois après la fin de l'exercice. Le 28 février est un dimanche : par prudence, payez au plus tard le vendredi 26</div></td>
+</tr>
+<tr role="row">
+<td role="rowheader" data-label="Date"><div>Lundi 1er mars 2027</div></td>
 <td role="cell" data-label="Qui est visé?"><div>Tous les employeurs</div></td>
 <td role="cell" data-label="Échéance"><div>Transmission des relevés 1 et des feuillets T4 de 2026 (le dernier jour de février tombe un dimanche)</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>Lundi 1er mars 2027</div></td>
+<td role="rowheader" data-label="Date"><div>Lundi 1er mars 2027</div></td>
 <td role="cell" data-label="Qui est visé?"><div>Employeurs</div></td>
 <td role="cell" data-label="Échéance"><div>Paiement à Revenu Québec de la cotisation aux normes du travail et, s'il y a lieu, de la cotisation au FDRCMO (avec le sommaire 1)</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>Avant le 15 mars 2027</div></td>
+<td role="rowheader" data-label="Date"><div>Avant le 15 mars 2027</div></td>
 <td role="cell" data-label="Qui est visé?"><div>Employeurs inscrits à la CNESST</div></td>
 <td role="cell" data-label="Échéance"><div>Déclaration des salaires de 2026</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>Lundi 15 mars 2027</div></td>
+<td role="rowheader" data-label="Date"><div>Lundi 15 mars 2027</div></td>
 <td role="cell" data-label="Qui est visé?"><div>Particuliers qui doivent verser des acomptes provisionnels au fédéral</div></td>
 <td role="cell" data-label="Échéance"><div>1er acompte de 2027</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>Vendredi 30 avril 2027</div></td>
+<td role="rowheader" data-label="Date"><div>Mercredi 31 mars 2027</div></td>
+<td role="cell" data-label="Qui est visé?"><div>Petites sociétés privées sous contrôle canadien (SPCC) qui remplissent les conditions, exercice terminé le 31 décembre 2026</div></td>
+<td role="cell" data-label="Échéance"><div>Paiement du solde d'impôt fédéral, trois mois après la fin de l'exercice</div></td>
+</tr>
+<tr role="row">
+<td role="rowheader" data-label="Date"><div>Vendredi 30 avril 2027</div></td>
 <td role="cell" data-label="Qui est visé?"><div>Particuliers, dont les travailleurs autonomes</div></td>
 <td role="cell" data-label="Échéance"><div>Paiement du solde d'impôt de 2026 (fédéral et Québec)</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>Mardi 15 juin 2027</div></td>
+<td role="rowheader" data-label="Date"><div>Mardi 15 juin 2027</div></td>
 <td role="cell" data-label="Qui est visé?"><div>Travailleurs autonomes (et leur conjoint)</div></td>
 <td role="cell" data-label="Échéance"><div>Production de la déclaration de revenus de 2026 (fédéral et Québec)</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>Mardi 15 juin 2027</div></td>
+<td role="rowheader" data-label="Date"><div>Mardi 15 juin 2027</div></td>
 <td role="cell" data-label="Qui est visé?"><div>Particuliers (acomptes au fédéral)</div></td>
 <td role="cell" data-label="Échéance"><div>2e acompte de 2027</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>Mercredi 30 juin 2027</div></td>
+<td role="rowheader" data-label="Date"><div>Mercredi 30 juin 2027</div></td>
 <td role="cell" data-label="Qui est visé?"><div>Sociétés dont l'exercice s'est terminé le 31 décembre 2026</div></td>
 <td role="cell" data-label="Échéance"><div>Production de la déclaration T2 (six mois après la fin de l'exercice)</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>Mercredi 15 septembre 2027</div></td>
+<td role="rowheader" data-label="Date"><div>Mercredi 15 septembre 2027</div></td>
 <td role="cell" data-label="Qui est visé?"><div>Particuliers (acomptes au fédéral)</div></td>
 <td role="cell" data-label="Échéance"><div>3e acompte de 2027</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>Mercredi 15 décembre 2027</div></td>
+<td role="rowheader" data-label="Date"><div>Mercredi 15 décembre 2027</div></td>
 <td role="cell" data-label="Qui est visé?"><div>Particuliers (acomptes au fédéral)</div></td>
 <td role="cell" data-label="Échéance"><div>4e acompte de 2027</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>Le 15 de chaque mois</div></td>
+<td role="rowheader" data-label="Date"><div>Le 15 de chaque mois</div></td>
 <td role="cell" data-label="Qui est visé?"><div>Employeurs qui versent leurs retenues à Revenu Québec chaque mois</div></td>
 <td role="cell" data-label="Échéance"><div>Retenues et cotisations sur les salaires versés le mois précédent</div></td>
 </tr>
@@ -199,59 +216,60 @@ header.site .wrap{padding-top:18px}.brand{font-size:30px;gap:9px;margin-bottom:1
 </thead>
 <tbody>
 <tr role="row">
-<td role="cell" data-label="Fréquence"><div>Annuelle</div></td>
+<td role="rowheader" data-label="Fréquence"><div>Annuelle</div></td>
 <td role="cell" data-label="Pour qui (selon Revenu Québec)"><div>Total des retenues et cotisations de l'année de 2 400 $ ou moins</div></td>
 <td role="cell" data-label="Échéance"><div>Le 15 du mois suivant le dernier mois de l'année (généralement le 15 janvier)</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Fréquence"><div>Trimestrielle</div></td>
+<td role="rowheader" data-label="Fréquence"><div>Trimestrielle</div></td>
 <td role="cell" data-label="Pour qui (selon Revenu Québec)"><div>Paiement mensuel moyen de 3 000 $ ou moins, sous d'autres conditions (dont avoir respecté ses obligations fiscales)</div></td>
 <td role="cell" data-label="Échéance"><div>15 avril, 15 juillet, 15 octobre et 15 janvier</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Fréquence"><div>Mensuelle</div></td>
+<td role="rowheader" data-label="Fréquence"><div>Mensuelle</div></td>
 <td role="cell" data-label="Pour qui (selon Revenu Québec)"><div>Paiement mensuel moyen de moins de 25 000 $, ou nouvel employeur</div></td>
 <td role="cell" data-label="Échéance"><div>Le 15 de chaque mois, pour les salaires versés le mois précédent</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Fréquence"><div>Deux fois par mois</div></td>
+<td role="rowheader" data-label="Fréquence"><div>Deux fois par mois</div></td>
 <td role="cell" data-label="Pour qui (selon Revenu Québec)"><div>Paiement mensuel moyen de 25 000 $ à moins de 100 000 $</div></td>
 <td role="cell" data-label="Échéance"><div>Le 25 (salaires versés avant le 16) et le 10 du mois suivant (salaires versés après le 15)</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Fréquence"><div>Hebdomadaire</div></td>
+<td role="rowheader" data-label="Fréquence"><div>Hebdomadaire</div></td>
 <td role="cell" data-label="Pour qui (selon Revenu Québec)"><div>Paiement mensuel moyen de 100 000 $ ou plus</div></td>
 <td role="cell" data-label="Échéance"><div>Le 3e jour ouvrable après chaque période (1-7, 8-14, 15-21, 22 à la fin du mois)</div></td>
 </tr>
 </tbody>
 </table>
+<p><strong>Vous versez aussi des retenues à l'ARC.</strong> L'impôt fédéral et l'assurance-emploi se versent à l'Agence du revenu du Canada, séparément de Revenu Québec. Pour la plupart des petits employeurs (moins de 25 000 $ de retenues par mois en moyenne), l'échéance est le <strong>15 du mois suivant</strong>. Les plus petits peuvent verser chaque trimestre, s'ils y ont droit : 15 avril, 15 juillet, 15 octobre et 15 janvier.</p>
 <h2 id="travailleurs-autonomes-30-avril-pour-payer-15-juin-pour-produire">Travailleurs autonomes : 30 avril pour payer, 15 juin pour produire</h2>
 <p>Un propriétaire d'entreprise individuelle a deux dates à retenir, au fédéral comme au Québec :</p>
 <ul>
 <li><strong>30 avril 2027</strong> : tout solde d'impôt de 2026 doit être payé. Des intérêts courent après cette date.</li>
 <li><strong>15 juin 2027</strong> : date limite pour produire la déclaration, parce que vous (ou votre conjoint) avez exploité une entreprise. Selon Revenu Québec, si une date limite tombe un samedi ou un dimanche, le délai est prolongé jusqu'au jour ouvrable suivant.</li>
 </ul>
-<p>Au fédéral, les acomptes provisionnels des particuliers sont dus les 15 mars, 15 juin, 15 septembre et 15 décembre 2027, selon la page des dates limites de 2027 du gouvernement du Canada. Pour la TPS, un travailleur autonome qui produit une déclaration annuelle et dont l'exercice se termine le 31 décembre paie au plus tard le 30 avril 2027 et produit au plus tard le 15 juin 2027.</p>
+<p>Au fédéral, les acomptes provisionnels des particuliers sont dus les 15 mars, 15 juin, 15 septembre et 15 décembre 2027, selon la page des dates limites de 2027 du gouvernement du Canada. Québec demande aussi des acomptes à certains particuliers : nous n'avons pas encore vérifié ses dates de 2027, confirmez-les auprès de Revenu Québec. Pour la TPS, un travailleur autonome qui produit une déclaration annuelle et dont l'exercice se termine le 31 décembre paie au plus tard le 30 avril 2027 et produit au plus tard le 15 juin 2027.</p>
 <h2 id="societes-production-six-mois-apres-la-fin-de-l-exercice">Sociétés : production six mois après la fin de l'exercice</h2>
-<table>
+<table class="tc t2" role="table">
 <thead>
-<tr>
-<th>Échéance au fédéral</th>
-<th>Règle de l'ARC</th>
+<tr role="row">
+<th role="columnheader" scope="col">Échéance au fédéral</th>
+<th role="columnheader" scope="col">Règle de l'ARC</th>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>Déclaration T2</td>
-<td>Dans les six mois suivant la fin de l'année d'imposition. Fin d'exercice le dernier jour d'un mois : le dernier jour du sixième mois suivant (ex. : 31 décembre 2026 → 30 juin 2027).</td>
+<tr role="row">
+<td role="rowheader" data-label="Échéance au fédéral"><div>Déclaration T2</div></td>
+<td role="cell" data-label="Règle de l'ARC"><div>Dans les six mois suivant la fin de l'année d'imposition. Fin d'exercice le dernier jour d'un mois : le dernier jour du sixième mois suivant (ex. : 31 décembre 2026 → 30 juin 2027).</div></td>
 </tr>
-<tr>
-<td>Paiement du solde</td>
-<td>Deux mois après la fin de l'année d'imposition; trois mois pour une société privée sous contrôle canadien (SPCC) qui remplit les conditions, dont la déduction accordée aux petites entreprises.</td>
+<tr role="row">
+<td role="rowheader" data-label="Échéance au fédéral"><div>Paiement du solde</div></td>
+<td role="cell" data-label="Règle de l'ARC"><div>Deux mois après la fin de l'année d'imposition; trois mois pour une société privée sous contrôle canadien (SPCC) qui remplit les conditions, dont la déduction accordée aux petites entreprises.</div></td>
 </tr>
-<tr>
-<td>Acomptes provisionnels</td>
-<td>Mensuels en règle générale; trimestriels possibles pour une SPCC qui a respecté la loi, qui demande la déduction pour petites entreprises et dont, avec les sociétés associées, le revenu imposable est de 500 000 $ ou moins et le capital imposable utilisé au Canada de 10 M$ ou moins.</td>
+<tr role="row">
+<td role="rowheader" data-label="Échéance au fédéral"><div>Acomptes provisionnels</div></td>
+<td role="cell" data-label="Règle de l'ARC"><div>Mensuels en règle générale; trimestriels possibles pour une SPCC qui a respecté la loi, qui demande la déduction pour petites entreprises et dont, avec les sociétés associées, le revenu imposable est de 500 000 $ ou moins et le capital imposable utilisé au Canada de 10 M$ ou moins.</div></td>
 </tr>
 </tbody>
 </table>
@@ -270,72 +288,72 @@ header.site .wrap{padding-top:18px}.brand{font-size:30px;gap:9px;margin-bottom:1
 </thead>
 <tbody>
 <tr role="row">
-<td role="cell" data-label="Date"><div>Du 21 décembre 2026 au 31 décembre 2027</div></td>
+<td role="rowheader" data-label="Date"><div>Du 21 décembre 2026 au 31 décembre 2027</div></td>
 <td role="cell" data-label="Mesure ou programme"><div>Taxe sur les carburants</div></td>
 <td role="cell" data-label="Ce qui se passe"><div>Baisse de 7 ¢/L (<a href="/mise-a-jour-economique-quebec-2026-pme/">mise à jour économique du Québec</a>)</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>Après le 31 décembre 2026</div></td>
+<td role="rowheader" data-label="Date"><div>Après le 31 décembre 2026</div></td>
 <td role="cell" data-label="Mesure ou programme"><div>Dividendes non déterminés</div></td>
 <td role="cell" data-label="Ce qui se passe"><div>Crédit d'impôt du Québec réduit à 2,69 % du montant majoré (<a href="/taux-imposition-pme-quebec-deduction-petite-entreprise/">article</a>)</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>11 janvier 2027</div></td>
+<td role="rowheader" data-label="Date"><div>11 janvier 2027</div></td>
 <td role="cell" data-label="Mesure ou programme"><div>Développement territorial et sectoriel (MAPAQ), sous-volet 2.2</div></td>
 <td role="cell" data-label="Ce qui se passe"><div>Fin de l'appel de projets bioalimentaires dans cinq régions (<a href="/programme-developpement-territorial-sectoriel-mapaq-subvention/">article</a>)</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>15 janvier 2027</div></td>
+<td role="rowheader" data-label="Date"><div>15 janvier 2027</div></td>
 <td role="cell" data-label="Mesure ou programme"><div>Programme services-conseils (MAPAQ), volet 1</div></td>
 <td role="cell" data-label="Ce qui se passe"><div>Fin du dépôt des projets selon la page Québec.ca; le guide fixait au 1er janvier le dépôt des contrats et au 15 janvier celui des factures (<a href="/programme-services-conseils-mapaq-agriconseils-subvention/">article</a>)</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>15 février 2027</div></td>
-<td role="cell" data-label="Mesure ou programme"><div>TVQ sur certains aliments, le papier hygiénique et les mouchoirs</div></td>
-<td role="cell" data-label="Ce qui se passe"><div>Les commerçants perçoivent de nouveau la taxe (<a href="/retour-tvq-aliments-papier-hygienique-commercants-quebec/">article</a>)</div></td>
-</tr>
-<tr role="row">
-<td role="cell" data-label="Date"><div>1er février 2027</div></td>
+<td role="rowheader" data-label="Date"><div>1er février 2027</div></td>
 <td role="cell" data-label="Mesure ou programme"><div>Appel SIITEC emballages</div></td>
 <td role="cell" data-label="Ce qui se passe"><div>Dernier jour, selon PRIMA, pour contacter un conseiller et valider l'admissibilité (<a href="/siitec-etude-faisabilite-emballage-economie-circulaire-subvention/">article</a>)</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>17 février 2027</div></td>
+<td role="rowheader" data-label="Date"><div>15 février 2027</div></td>
+<td role="cell" data-label="Mesure ou programme"><div>TVQ sur certains aliments, le papier hygiénique et les mouchoirs</div></td>
+<td role="cell" data-label="Ce qui se passe"><div>Les commerçants perçoivent de nouveau la taxe (<a href="/retour-tvq-aliments-papier-hygienique-commercants-quebec/">article</a>)</div></td>
+</tr>
+<tr role="row">
+<td role="rowheader" data-label="Date"><div>17 février 2027</div></td>
 <td role="cell" data-label="Mesure ou programme"><div>Appel SIITEC emballages</div></td>
 <td role="cell" data-label="Ce qui se passe"><div>Dépôt des études de faisabilité en économie circulaire (midi selon la page de PRIMA, 17 h selon le guide) (<a href="/siitec-etude-faisabilite-emballage-economie-circulaire-subvention/">article</a>)</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>19 février 2027</div></td>
+<td role="rowheader" data-label="Date"><div>19 février 2027</div></td>
 <td role="cell" data-label="Mesure ou programme"><div>Programme PSO du CRITM, 35e appel</div></td>
 <td role="cell" data-label="Ce qui se passe"><div>Dépôt des projets de R-D en transformation métallique par l'institution de recherche (<a href="/critm-pso-innovation-transformation-metallique-subvention/">article</a>)</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>31 mars 2027</div></td>
+<td role="rowheader" data-label="Date"><div>31 mars 2027</div></td>
 <td role="cell" data-label="Mesure ou programme"><div>ESSOR et DÉPART (Investissement Québec)</div></td>
 <td role="cell" data-label="Ce qui se passe"><div>Date limite d'autorisation des aides selon leurs cadres normatifs (<a href="/programme-essor-investissement-quebec/">guide ESSOR</a>, <a href="/programme-depart-subvention-pme-regions-125000/">DÉPART</a>)</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>Printemps 2027 (dates à venir)</div></td>
+<td role="rowheader" data-label="Date"><div>Printemps 2027 (dates à venir)</div></td>
 <td role="cell" data-label="Mesure ou programme"><div>PSCE volet 2</div></td>
 <td role="cell" data-label="Ce qui se passe"><div>Prochaine période de dépôt (<a href="/psce-subvention-exportation-pme-quebec-60000/">PSCE</a>)</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>Printemps 2027 (dates à venir)</div></td>
+<td role="rowheader" data-label="Date"><div>Printemps 2027 (dates à venir)</div></td>
 <td role="cell" data-label="Mesure ou programme"><div>Festivals et événements touristiques</div></td>
 <td role="cell" data-label="Ce qui se passe"><div>Prochaine période de dépôt (<a href="/festivals-evenements-touristiques-2027-aide-financiere/">article</a>)</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>27 mai 2027</div></td>
+<td role="rowheader" data-label="Date"><div>27 mai 2027</div></td>
 <td role="cell" data-label="Mesure ou programme"><div>Règlement sur la violence à caractère sexuel au travail</div></td>
 <td role="cell" data-label="Ce qui se passe"><div>Information écrite, procédure de plainte et personne désignée exigées de tout employeur; formation obligatoire le 27 mai 2028 (<a href="/reglement-violence-caractere-sexuel-travail-obligations-employeurs-quebec/">article</a>)</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>31 décembre 2027</div></td>
+<td role="rowheader" data-label="Date"><div>31 décembre 2027</div></td>
 <td role="cell" data-label="Mesure ou programme"><div>Congé fiscal pour grands projets d'investissement</div></td>
 <td role="cell" data-label="Ce qui se passe"><div>Dernier jour pour demander le certificat initial</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Date"><div>Avant le 1er janvier 2028</div></td>
+<td role="rowheader" data-label="Date"><div>Avant le 1er janvier 2028</div></td>
 <td role="cell" data-label="Mesure ou programme"><div>Crédit d'impôt relatif à l'investissement et à l'innovation (C3i)</div></td>
 <td role="cell" data-label="Ce qui se passe"><div>Le bien doit être acquis avant cette date</div></td>
 </tr>
@@ -345,6 +363,7 @@ header.site .wrap{padding-top:18px}.brand{font-size:30px;gap:9px;margin-bottom:1
 <h2 id="notre-analyse-ce-que-les-pme-doivent-savoir">Notre analyse : ce que les PME doivent savoir</h2>
 <p><strong>Le 1er mars n'est pas une prolongation à viser.</strong> Le report au lundi existe parce que le 28 février tombe un dimanche. Les deux échéances (ARC et Revenu Québec) tombent le même jour : préparez les T4 et les relevés 1 ensemble, dès janvier.</p>
 <p><strong>Le 15 juin ne repousse pas le paiement.</strong> Pour un travailleur autonome, la déclaration peut attendre au 15 juin, mais l'impôt dû doit être payé au plus tard le 30 avril. Les intérêts courent à partir de cette date.</p>
+<p><strong>Le 30 juin ne repousse pas le paiement.</strong> Une société dont l'exercice finit le 31 décembre a jusqu'au 30 juin pour produire sa T2, mais son solde d'impôt fédéral est dû bien avant : à la fin de février, ou le 31 mars pour une SPCC admissible.</p>
 <p><strong>Pour une société, tout part de la fin d'exercice.</strong> Les dates de la T2 et du solde se calculent à partir de votre propre fin d'exercice; les exemples de ce calendrier supposent un exercice qui se termine le 31 décembre. Le délai de trois mois pour le solde ne s'applique qu'aux SPCC qui remplissent les conditions de l'ARC : faites-le confirmer par votre comptable.</p>
 <p><strong>2027 est aussi une année d'échéances pour les investissements.</strong> Le C3i ne s'appliquera qu'aux biens acquis avant le 1er janvier 2028, et l'<a href="/mise-a-jour-economique-quebec-2026-pme/">Amortissement immédiat</a> vise les biens acquis depuis le 15 septembre 2026. Si vous planifiez un achat d'équipement, le calendrier fiscal et le calendrier des aides vont ensemble.</p>
 <h2 id="sources">Sources</h2>
@@ -356,7 +375,8 @@ header.site .wrap{padding-top:18px}.brand{font-size:30px;gap:9px;margin-bottom:1
 <li>Agence du revenu du Canada — <a href="https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/societes/declaration-revenus-societes/quand-devez-vous-produire-votre-declaration-revenus-societes.html">Quand produire votre déclaration de revenus des sociétés</a></li>
 <li>Agence du revenu du Canada — <a href="https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/societes/paiements-societes/payer-a-temps.html">Dates limites de paiement des sociétés</a></li>
 <li>Gouvernement du Canada — <a href="https://www.canada.ca/fr/services/impots/ressources-intention-des-petites-et-moyennes-entreprises/dates-limites-production-declarations-revenus-2026-entreprises-canadiennes-travailleurs-independants.html">Dates limites de production des déclarations de revenus pour les entreprises et les travailleurs indépendants</a></li>
-<li>CNESST — <a href="https://www.cnesst.gouv.qc.ca/sites/default/files/documents/guide-declaration-salaires2025.pdf">Guide de la Déclaration des salaires 2026</a></li>
+<li>Agence du revenu du Canada — <a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4001/employers-guide-payroll-deductions-remittances.html">Guide de l'employeur, retenues sur la paie et versements</a> (en anglais) et <a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-payments/paying-your-balance-corporation-tax/balance-day.html">Date d'exigibilité du solde des sociétés</a> (en anglais)</li>
+<li>CNESST — <a href="https://www.cnesst.gouv.qc.ca/sites/default/files/documents/guide-declaration-salaires2025.pdf">Guide de la Déclaration des salaires 2026</a> (le nom du fichier porte encore « 2025 », mais c'est bien le guide de 2026)</li>
 <li>Ministère des Finances du Québec — <a href="https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/FR/BULFR_2026-9.pdf">Bulletin d'information 2026-9</a> (C3i, congé fiscal, taxe sur les carburants)</li>
 </ul>
 <p class="disclaimer">Information à titre indicatif. Vérifiez les conditions auprès de l'organisme responsable. Une erreur? <a href="/corrections/">Signalez-la</a>.</p>
@@ -365,10 +385,10 @@ header.site .wrap{padding-top:18px}.brand{font-size:30px;gap:9px;margin-bottom:1
 <nav class="rel" aria-label="À lire aussi"><h2>Guides pratiques</h2><ul><li><a href="/subventions-pme-quebec/">Guide des subventions pour PME au Québec</a></li><li><a href="/cotisations-employeur-quebec/">Cotisations de l&#x27;employeur en 2027</a></li><li><a href="/salaire-minimum-quebec/">Salaire minimum au Québec</a></li></ul></nav>
 </div></main>
 <footer class="site"><div class="wrap">
-<p><img class="flag-f" src="/drapeau-quebec.png" alt="Drapeau du Québec" width="27" height="18" loading="lazy"><strong>InfoPME Québec</strong> — L&#x27;actualité des subventions et programmes d&#x27;aide pour les PME du Québec</p>
-<div class="fcols"><div><b>Guides</b><a href="/subventions-pme-quebec/">Guide des subventions pour PME au Québec</a><a href="/programme-essor-investissement-quebec/">Programme ESSOR d&#x27;Investissement Québec</a><a href="/aides-dec-pme-quebec/">Aides de DEC pour les PME</a><a href="/aides-exportation-tarifs-douaniers-pme-quebec/">Aides à l&#x27;exportation et aux PME touchées par les tarifs</a><a href="/calendrier-fiscal-pme-quebec/">Calendrier fiscal 2027 des PME</a><a href="/cotisations-employeur-quebec/">Cotisations de l&#x27;employeur en 2027</a><a href="/salaire-minimum-quebec/">Salaire minimum au Québec</a><a href="/guides/">Tous les guides</a></div>
+<p><img class="flag-f" src="/drapeau-quebec.png" alt="Drapeau du Québec" width="27" height="18" loading="lazy"><a href="/"><strong>InfoPME Québec</strong></a> — L&#x27;actualité des subventions et programmes d&#x27;aide pour les PME du Québec</p>
+<div class="fcols"><div><b>Guides</b><a href="/subventions-pme-quebec/">Guide des subventions pour PME au Québec</a><a href="/programme-essor-investissement-quebec/">Programme ESSOR d&#x27;Investissement Québec</a><a href="/aides-dec-pme-quebec/">Aides de DEC pour les PME</a><a href="/aides-exportation-tarifs-douaniers-pme-quebec/">Aides à l&#x27;exportation et aux PME touchées par les tarifs</a><a href="/aide-demarrer-reprendre-entreprise-quebec/">Démarrer, reprendre ou vendre une entreprise</a><a href="/calendrier-fiscal-pme-quebec/">Calendrier fiscal 2027 des PME</a><a href="/cotisations-employeur-quebec/">Cotisations de l&#x27;employeur en 2027</a><a href="/guides/">Tous les guides</a></div>
 <div><b>Outils gratuits</b><a href="/trouver-subvention-pme/">Trouver une subvention</a><a href="/calculateur-cout-employe-quebec/">Calculateur du coût d&#x27;un employé</a><a href="/evenements-entrepreneurs-quebec/">Événements pour entrepreneurs</a><b style="margin-top:16px">Rubriques</b><a href="/calendrier/">Dates limites</a><a href="/nouvelles/">Toutes les nouvelles</a><a href="/categorie/subventions/">Subventions</a><a href="/categorie/emploi/">Emploi</a><a href="/categorie/numerique/">Numérique</a><a href="/categorie/fiscalite/">Fiscalité</a><a href="/categorie/regles/">Règles</a></div>
-<div><b>Le site</b><a href="/a-propos/">À propos</a><a href="/politique-editoriale/">Politique éditoriale</a><a href="/corrections/">Corrections et contact</a><a href="/feed.xml">Fil RSS</a></div></div>
+<div><b>Le site</b><a href="/">Accueil</a><a href="/sigles-programmes-aide-pme-quebec/">Sigles et mots à connaître</a><a href="/a-propos/">À propos</a><a href="/politique-editoriale/">Politique éditoriale</a><a href="/corrections/">Corrections et contact</a><a href="/feed.xml">Fil RSS</a><a href="#contenu">Haut de la page ↑</a></div></div>
 <p>Information générale seulement. Vérifiez toujours les conditions auprès de l'organisme responsable avant de déposer une demande.</p>
 </div></footer>
 

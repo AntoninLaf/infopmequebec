@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InfoPME Quebec//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grand rassemblement annuel d'EntreChefs PME
+X-WR-TIMEZONE:America/Toronto
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:grand-rassemblement-annuel-d-entrechefs-pme-2027-04-26@infopmequebec.co
+ m
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270428
+SUMMARY:Grand rassemblement annuel d'EntreChefs PME
+LOCATION:900\, rue De La Gauchetière Ouest\, Montréal
+DESCRIPTION:Heures : voir la page de l’organisateur\nRencontre annuelle d
+ e dirigeants de PME\, en formule d'un ou deux jours. Demandez à l'organis
+ ateur si les non-membres peuvent s'inscrire.\nOrganisateur : EntreChefs PM
+ E\nhttps://zonemembre.entrechefspme.com/events/291983
+URL:https://zonemembre.entrechefspme.com/events/291983
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,8 +1,9 @@
 ---
-title: "Transformation alimentaire : Ottawa lance un fonds régional de 150 M$ pour les projets de moins de 10 M$"
+title: "Transformation alimentaire : Ottawa lance un fonds régional de 150 M$ pour les demandes de moins de 10 M$"
 titre_seo: "Fonds régional transformation alimentaire : 150 M$ sur 3 ans"
 description: "Lancé le 14 décembre 2026, le Fonds régional d'innovation pour la transformation alimentaire offre 150 M$ sur trois ans. Ce qui est confirmé pour le Québec."
 date: 2026-12-17
+updated: 2027-01-01
 category: subventions
 verified: 2026-12-17
 retenir:
@@ -21,7 +22,7 @@ sources:
   - name: "MAPAQ — Programme transformation alimentaire (mise à jour le 15 décembre 2026)"
     url: "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/industries/industrie-bioalimentaire/aides-financieres/aide-financiere-transformation-distribution-alimentaires/programme-transformation-alimentaire"
 ---
-Le gouvernement du Canada a lancé le 14 décembre 2026 le **Fonds régional d'innovation pour la transformation alimentaire**, doté de 150 M$ sur trois ans. Il est administré par les agences de développement régional et s'adresse aux projets qui demandent moins de 10 M$. Pour les transformateurs du Québec, l'annonce arrive alors que le Programme transformation alimentaire du MAPAQ n'accepte plus de demandes. Les conditions applicables au Québec restent toutefois à confirmer auprès de Développement économique Canada (DEC).
+Le gouvernement du Canada a lancé le 14 décembre 2026 le **Fonds régional d'innovation pour la transformation alimentaire**, doté de 150 M$ sur trois ans. Il est administré par les agences de développement régional et s'adresse aux entreprises qui demandent moins de 10 M$. Pour les transformateurs du Québec, l'annonce arrive alors que le Programme transformation alimentaire du MAPAQ n'accepte plus de demandes. Les conditions applicables au Québec restent toutefois à confirmer auprès de Développement économique Canada (DEC).
 
 ## Que finance ce fonds?
 
@@ -63,10 +64,15 @@ Le communiqué renvoie à la [page du fonds régional](https://ised-isde.canada.
 
 Le **Programme transformation alimentaire** du MAPAQ n'accepte plus de nouvelles demandes. Les volets 1, 2 et 3 ont fermé le 10 août 2026 et le volet 4 (abattoirs et fromageries), le 14 août 2026, parce que l'enveloppe est entièrement épuisée, selon la page officielle mise à jour le 15 décembre 2026.
 
-Deux autres portes du MAPAQ sont encore ouvertes, pour des besoins différents :
+Trois autres portes du MAPAQ sont encore ouvertes, pour des besoins différents :
 
+- le [Programme Alimentation santé](/programme-alimentation-sante-mapaq-subvention/), pour améliorer la valeur nutritive d'aliments transformés au Québec;
 - le [Programme de développement territorial et sectoriel](/programme-developpement-territorial-sectoriel-mapaq-subvention/), dans cinq régions, jusqu'au 11 janvier 2027;
 - le [Programme services-conseils](/programme-services-conseils-mapaq-agriconseils-subvention/), pour les exploitations agricoles et les transformateurs artisanaux.
+
+## À ne pas confondre avec le volet sécurité alimentaire de l'IRRT
+
+DEC administre aussi le **Fonds pour la sécurité alimentaire**, un volet de l'[Initiative régionale de réponse tarifaire](/irrt-dec-reponse-tarifaire-pme-quebec-liquidites-2-millions/). Il accepte des demandes : jusqu'à 1 M$ non remboursable (50 % des coûts) pour un projet qui renforce la sécurité alimentaire, sans avoir à démontrer l'effet des droits de douane. Le chiffre d'affaires minimal de l'IRRT est normalement de 1 M$. Demandez à DEC lequel des deux fonds convient à votre projet.
 
 ## Notre analyse : ce que les PME doivent savoir
 
@@ -77,3 +83,5 @@ Deux autres portes du MAPAQ sont encore ouvertes, pour des besoins différents :
 **Prévoyez la possibilité d'un prêt.** Les aides de DEC aux PME sont [le plus souvent remboursables](/aides-dec-pme-quebec/). Les communiqués ne disent pas ce qu'il en est pour ce fonds.
 
 **Préparez le dossier dès maintenant.** Soumissions d'équipement, gains de productivité attendus, états financiers et montage financier serviront, quelles que soient les modalités finales. Nous mettrons cet article à jour quand les conditions de DEC seront confirmées.
+
+*Correction (1er janvier 2027) : le titre parlait de projets de moins de 10 M$. C'est le financement demandé, et non le coût du projet, qui doit être inférieur à 10 M$.*

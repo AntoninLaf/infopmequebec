@@ -3,9 +3,11 @@ title: "ESSOR 1A : subvention de 50 % jusqu'à 50 000 $ pour une étude de faisa
 titre_seo: "ESSOR 1A : jusqu'à 50 000 $ pour une étude de faisabilité"
 description: "ESSOR sous-volet 1A : contribution non remboursable de 50 % (max. 50 000 $) pour une étude de faisabilité avant un projet d'investissement au Québec."
 date: 2026-11-30
+updated: 2027-01-01
 category: subventions
 verified: 2026-11-30
 retenir:
+  - "L'**hébergement et la restauration sont exclus**, sauf pour les projets touristiques; l'étude est payée, pas les travaux ni l'équipement."
   - "Le sous-volet **1A** du programme **ESSOR** finance la **réalisation d'études de faisabilité** préalables à un projet d'implantation, de modernisation ou d'expansion d'entreprise au Québec."
   - "L'aide est une **contribution non remboursable** de **50 % des dépenses admissibles**, jusqu'à **50 000 $ par projet** (250 000 $ pour les équipementiers et transformateurs du secteur de l'aluminium)."
   - "Le cumul des aides gouvernementales est limité à **50 %** et un apport de source privée d'au moins **20 % du coût total** est exigé."
@@ -88,6 +90,6 @@ Information : soutien.aidefinanciere@invest-quebec.com ou 1 844 474-6367.
 
 **En région, comparez avec DÉPART.** Pour une PME située dans une MRC ciblée, le [programme DÉPART](/programme-depart-subvention-pme-regions-125000/) finance aussi les études de faisabilité, à un taux pouvant atteindre 60 %. Les deux programmes relèvent du même ministère : vérifiez auprès d'Investissement Québec lequel convient à votre projet.
 
-**Le calendrier est court et le contexte, incertain.** Avec une autorisation requise au plus tard le 31 mars 2027 et une analyse à prévoir, un dossier déposé tard risque de ne pas être traité à temps. Le gouvernement a aussi annoncé le 9 novembre 2026 une révision de ses outils d'aide aux entreprises, après la [fin des prêts pardonnables](/fin-prets-pardonnables-entreprises-quebec/). Rien n'indique pour l'instant de changement au sous-volet 1A, mais confirmez l'état du programme auprès d'Investissement Québec avant de lancer le mandat.
+**Le calendrier est court et le contexte, incertain.** Avec une autorisation requise au plus tard le 31 mars 2027 et une analyse à prévoir, un dossier déposé tard risque de ne pas être traité à temps. Le gouvernement a aussi annoncé le 9 novembre 2026 une révision de ses outils d'aide aux entreprises, après la [fin des prêts pardonnables](/fin-prets-pardonnables-entreprises-quebec/). La mise à jour économique du 10 décembre 2026 prévoit aussi l'abolition du Fonds du développement économique et une réduction du nombre de programmes, sans nommer ESSOR. Consultez notre [suivi de la révision des aides](/revision-aides-entreprises-quebec/), et confirmez l'état du programme auprès d'Investissement Québec, au 1 844 474-6367, avant de lancer le mandat.
 
 Pour comparer tous les volets d'ESSOR (taux, plafonds, délais), voyez notre [guide du programme ESSOR](/programme-essor-investissement-quebec/).

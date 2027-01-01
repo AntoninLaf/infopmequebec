@@ -1,0 +1,13 @@
+# Échéances qui ne sont pas la date limite de dépôt d'un article (champ `deadline`) : étape obligatoire avant le dépôt, fin d'un cadre, etc.
+# Elles s'affichent sur l'accueil, dans /calendrier/ et dans l'agenda /dates-limites.ics, avec les dates limites des articles.
+# date, titre (compréhensible seul), page (slug de l'article ou du guide), pour (à qui ça s'adresse), note (ce qu'il faut savoir). Une échéance passée disparaît seule.
+- date: 2027-02-01
+  titre: "SIITEC, emballages : dernier jour pour contacter un conseiller"
+  page: siitec-etude-faisabilite-emballage-economie-circulaire-subvention
+  pour: "étude en économie circulaire liée aux emballages, utile à plusieurs entreprises"
+  note: "Étape demandée par PRIMA avant le dépôt du 17 février"
+- date: 2027-03-31
+  titre: "ESSOR et DÉPART : dernier jour pour faire autoriser l'aide"
+  page: programme-essor-investissement-quebec
+  pour: "étude, projet numérique ou investissement (ESSOR); projet dans une MRC ciblée (DÉPART)"
+  note: "L'aide doit être acceptée à cette date, pas seulement demandée : déposez bien avant"

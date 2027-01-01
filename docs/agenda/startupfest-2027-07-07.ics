@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InfoPME Quebec//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Startupfest
+X-WR-TIMEZONE:America/Toronto
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:startupfest-2027-07-07@infopmequebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270710
+SUMMARY:Startupfest
+LOCATION:Montréal
+DESCRIPTION:Heures : voir la page de l’organisateur\nFestival de trois jo
+ urs pour les jeunes entreprises\, les investisseurs et les accélérateurs
+ .\nOrganisateur : Startupfest\nhttps://startupfest.com/the-event
+URL:https://startupfest.com/the-event
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

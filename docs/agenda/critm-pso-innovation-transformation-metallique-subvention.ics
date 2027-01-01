@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InfoPME Quebec//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Date limite : CRITM\, 35e appel PSO : jusqu'à 1\,5 M$\, dép
+ ôt le 19 février
+X-WR-TIMEZONE:America/Toronto
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:critm-pso-innovation-transformation-metallique-subvention@infopmequebec
+ .com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Date limite : CRITM\, 35e appel PSO : jusqu'à 1\,5 M$\, dépôt le
+  19 février
+DESCRIPTION:Pour : recherche sur la transformation des métaux\, avec une i
+ nstitution de recherche.\nhttps://infopmequebec.com/critm-pso-innovation-t
+ ransformation-metallique-subvention/
+URL:https://infopmequebec.com/critm-pso-innovation-transformation-metalliqu
+ e-subvention/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

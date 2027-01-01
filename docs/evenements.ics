@@ -13,10 +13,13 @@ UID:quebec-2027-perspectives-economiques-et-politiques-2027-01-14@infopmequ
 DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:Québec 2027 : perspectives économiques et politiques
+SUMMARY:Québec 2027 : perspectives économiques et politiques (17 h à 21 
+ h)
 LOCATION:Le Diamant\, Québec
-DESCRIPTION:https://cciquebec.ca/activites/quebec-2027-perspectives-economi
- ques-et-politiques/
+DESCRIPTION:Heures : 17 h à 21 h\nSoirée de conférences sur les tendance
+ s et les enjeux économiques de l'année.\nOrganisateur : Chambre de comme
+ rce et d'industrie de Québec\nhttps://cciquebec.ca/activites/quebec-2027-
+ perspectives-economiques-et-politiques/
 URL:https://cciquebec.ca/activites/quebec-2027-perspectives-economiques-et-
  politiques/
 TRANSP:TRANSPARENT
@@ -28,8 +31,10 @@ DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270205
 SUMMARY:Congrès de l'ACRGTQ
 LOCATION:Centre des congrès de Québec\, Québec
-DESCRIPTION:https://www.convention.qc.ca/en/event-calendar/acrgtq-conventio
- n-2027/
+DESCRIPTION:Heures : voir la page de l’organisateur\n83e congrès des con
+ structeurs de routes et de grands travaux.\nOrganisateur : Association des
+  constructeurs de routes et grands travaux du Québec\nhttps://www.convent
+ ion.qc.ca/en/event-calendar/acrgtq-convention-2027/
 URL:https://www.convention.qc.ca/en/event-calendar/acrgtq-convention-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -38,9 +43,12 @@ UID:forum-repreneuriat-2027-02-09@infopmequebec.com
 DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
-SUMMARY:Forum repreneuriat
+SUMMARY:Forum repreneuriat (7 h 30 à 17 h 30)
 LOCATION:Centre des congrès de Québec\, Québec
-DESCRIPTION:https://cciquebec.ca/activites/forum-repreneuriat-2027/
+DESCRIPTION:Heures : 7 h 30 à 17 h 30\nUne journée sur la vente et la rep
+ rise d'entreprise\, pour les cédants et les repreneurs.\nOrganisateur : C
+ hambre de commerce et d'industrie de Québec\nhttps://cciquebec.ca/activit
+ es/forum-repreneuriat-2027/
 URL:https://cciquebec.ca/activites/forum-repreneuriat-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -50,9 +58,13 @@ UID:votre-transmission-d-entreprise-se-prepare-aujourd-hui-2027-02-24@infop
 DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:Votre transmission d'entreprise se prépare aujourd'hui
+SUMMARY:Votre transmission d'entreprise se prépare aujourd'hui (13 h 15 à
+  17 h)
 LOCATION:1228\, rue Nobel\, Boucherville
-DESCRIPTION:https://zonemembre.entrechefspme.com/events/315269
+DESCRIPTION:Heures : 13 h 15 à 17 h\nAprès-midi sur la préparation du tr
+ ansfert d'une entreprise. Demandez à l'organisateur si les non-membres pe
+ uvent s'inscrire.\nOrganisateur : EntreChefs PME\nhttps://zonemembre.entre
+ chefspme.com/events/315269
 URL:https://zonemembre.entrechefspme.com/events/315269
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -61,9 +73,12 @@ UID:le-printemps-entrepreneur-es-2027-03-23@infopmequebec.com
 DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
-SUMMARY:Le Printemps entrepreneur.es
+SUMMARY:Le Printemps entrepreneur.es (8 h 15 à 18 h)
 LOCATION:Hôtel Le Bonne Entente\, Québec
-DESCRIPTION:https://cciquebec.ca/activites/le-printemps-entrepreneur-es/
+DESCRIPTION:Heures : 8 h 15 à 18 h\nJournée sur la vision\, la croissance
+  et le leadership pour les chefs de PME\, repreneurs et gestionnaires.\nOr
+ ganisateur : Chambre de commerce et d'industrie de Québec\nhttps://ccique
+ bec.ca/activites/le-printemps-entrepreneur-es/
 URL:https://cciquebec.ca/activites/le-printemps-entrepreneur-es/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -74,7 +89,10 @@ DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270408
 SUMMARY:Salon industriel du Bas-Saint-Laurent
 LOCATION:Rimouski
-DESCRIPTION:https://www.groupepageau.com/
+DESCRIPTION:Heures : à venir\nFournisseurs\, équipements et services pour
+  les entreprises manufacturières de la région. Dates annoncées par l'or
+ ganisateur dans son magazine MCI\; lieu à venir.\nOrganisateur : Groupe P
+ ageau (Salons industriels)\nhttps://www.groupepageau.com/
 URL:https://www.groupepageau.com/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -85,7 +103,9 @@ DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270418
 SUMMARY:Foire de l'emploi et carrière
 LOCATION:Centre de foires (ExpoCité)\, Québec
-DESCRIPTION:https://foireemploi.com/devenir-exposant/
+DESCRIPTION:Heures : voir la page de l’organisateur\nPour recruter : les 
+ employeurs peuvent y tenir un kiosque.\nOrganisateur : Chambre de commerce
+  et d'industrie de Québec\nhttps://foireemploi.com/devenir-exposant/
 URL:https://foireemploi.com/devenir-exposant/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -97,7 +117,10 @@ DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270428
 SUMMARY:Grand rassemblement annuel d'EntreChefs PME
 LOCATION:900\, rue De La Gauchetière Ouest\, Montréal
-DESCRIPTION:https://zonemembre.entrechefspme.com/events/291983
+DESCRIPTION:Heures : voir la page de l’organisateur\nRencontre annuelle d
+ e dirigeants de PME\, en formule d'un ou deux jours. Demandez à l'organis
+ ateur si les non-membres peuvent s'inscrire.\nOrganisateur : EntreChefs PM
+ E\nhttps://zonemembre.entrechefspme.com/events/291983
 URL:https://zonemembre.entrechefspme.com/events/291983
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -108,7 +131,10 @@ DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270513
 SUMMARY:Salon industriel de l'Estrie
 LOCATION:Sherbrooke
-DESCRIPTION:https://www.groupepageau.com/
+DESCRIPTION:Heures : à venir\nFournisseurs\, équipements et services pour
+  les entreprises manufacturières de la région. Dates annoncées par l'or
+ ganisateur dans son magazine MCI\; lieu à venir.\nOrganisateur : Groupe P
+ ageau (Salons industriels)\nhttps://www.groupepageau.com/
 URL:https://www.groupepageau.com/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -119,7 +145,9 @@ DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270710
 SUMMARY:Startupfest
 LOCATION:Montréal
-DESCRIPTION:https://startupfest.com/the-event
+DESCRIPTION:Heures : voir la page de l’organisateur\nFestival de trois jo
+ urs pour les jeunes entreprises\, les investisseurs et les accélérateurs
+ .\nOrganisateur : Startupfest\nhttps://startupfest.com/the-event
 URL:https://startupfest.com/the-event
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -130,7 +158,10 @@ DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271022
 SUMMARY:Salon industriel de Terrebonne
 LOCATION:Terrebonne
-DESCRIPTION:https://www.groupepageau.com/
+DESCRIPTION:Heures : à venir\nFournisseurs\, équipements et services pour
+  les entreprises manufacturières de la région. Dates annoncées par l'or
+ ganisateur dans son magazine MCI\; lieu à venir.\nOrganisateur : Groupe P
+ ageau (Salons industriels)\nhttps://www.groupepageau.com/
 URL:https://www.groupepageau.com/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -139,9 +170,11 @@ UID:strategies-pme-2027-11-16@infopmequebec.com
 DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271118
-SUMMARY:Stratégies PME
+SUMMARY:Stratégies PME (8 h à 17 h 15)
 LOCATION:Palais des congrès de Montréal\, Montréal
-DESCRIPTION:https://www.strategiespme.com/
+DESCRIPTION:Heures : 8 h à 17 h 15\n15e édition : environ 500 experts et 
+ 130 conférences pour les dirigeants de PME.\nOrganisateur : Stratégies P
+ ME\nhttps://www.strategiespme.com/
 URL:https://www.strategiespme.com/
 TRANSP:TRANSPARENT
 END:VEVENT

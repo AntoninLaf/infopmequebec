@@ -3,6 +3,7 @@ title: "PAUPME – Tarifs douaniers : prêt jusqu'à 150 000 $ pour les PME de 2
 titre_seo: "PAUPME – Tarifs douaniers : prêt jusqu'à 150 000 $ pour PME"
 description: "Aide d'urgence aux PME touchées par les tarifs américains : prêt jusqu'à 150 000 $, 0 % la première année. Critères, conditions et démarche jusqu'au 31 mars 2028."
 date: 2026-11-09
+updated: 2027-01-01
 category: subventions
 verified: 2026-12-28
 retenir:
@@ -28,7 +29,7 @@ Selon le communiqué du gouvernement du Québec du 28 août 2026 :
 
 - le **seuil minimal de chiffre d'affaires a été abaissé** : les PME dont le chiffre d'affaires va de 200 000 $ à 2 M$ peuvent désormais se prévaloir du programme;
 - une **exception à l'exigence de rentabilité** a été introduite pour les PME de l'industrie forestière, le critère étant jugé trop restrictif pour ce secteur;
-- le programme est ouvert à toutes les PME admissibles, **sans se limiter aux entreprises exportatrices et à leurs fournisseurs et sous-traitants**.
+- le communiqué présente le programme comme ouvert à toutes les PME admissibles, sans se limiter aux entreprises exportatrices et à leurs fournisseurs et sous-traitants. **Attention** : la page du programme et le cadre normatif demandent toujours qu'au moins 25 % du chiffre d'affaires de 2024 vienne d'exportations directes ou indirectes vers les États-Unis. Fiez-vous à ce critère, et demandez à votre MRC ce que l'annonce change pour vous.
 
 Le nouveau cadre normatif 2026-2028 s'applique depuis le 22 août 2026.
 

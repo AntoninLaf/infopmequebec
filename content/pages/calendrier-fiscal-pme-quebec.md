@@ -20,11 +20,13 @@ Pour les taux, maximums et mesures qui changent au tournant de l'année, voir [c
 
 | Date | Qui est visé? | Échéance |
 |---|---|---|
-| Vendredi 15 janvier 2027 | Employeurs qui versent leurs retenues à Revenu Québec chaque trimestre | Paiement des retenues et cotisations d'octobre à décembre 2026 |
+| Vendredi 15 janvier 2027 | Employeurs qui versent leurs retenues à Revenu Québec chaque trimestre ou une fois par année | Paiement des retenues et cotisations d'octobre à décembre 2026, ou de toute l'année 2026 |
+| Fin février 2027 | Sociétés dont l'exercice s'est terminé le 31 décembre 2026 (règle générale) | **Paiement du solde d'impôt fédéral**, deux mois après la fin de l'exercice. Le 28 février est un dimanche : par prudence, payez au plus tard le vendredi 26 |
 | Lundi 1er mars 2027 | Tous les employeurs | Transmission des relevés 1 et des feuillets T4 de 2026 (le dernier jour de février tombe un dimanche) |
 | Lundi 1er mars 2027 | Employeurs | Paiement à Revenu Québec de la cotisation aux normes du travail et, s'il y a lieu, de la cotisation au FDRCMO (avec le sommaire 1) |
 | Avant le 15 mars 2027 | Employeurs inscrits à la CNESST | Déclaration des salaires de 2026 |
 | Lundi 15 mars 2027 | Particuliers qui doivent verser des acomptes provisionnels au fédéral | 1er acompte de 2027 |
+| Mercredi 31 mars 2027 | Petites sociétés privées sous contrôle canadien (SPCC) qui remplissent les conditions, exercice terminé le 31 décembre 2026 | Paiement du solde d'impôt fédéral, trois mois après la fin de l'exercice |
 | Vendredi 30 avril 2027 | Particuliers, dont les travailleurs autonomes | Paiement du solde d'impôt de 2026 (fédéral et Québec) |
 | Mardi 15 juin 2027 | Travailleurs autonomes (et leur conjoint) | Production de la déclaration de revenus de 2026 (fédéral et Québec) |
 | Mardi 15 juin 2027 | Particuliers (acomptes au fédéral) | 2e acompte de 2027 |
@@ -54,6 +56,8 @@ La fréquence dépend de votre paiement mensuel moyen des années précédentes.
 | Deux fois par mois | Paiement mensuel moyen de 25 000 $ à moins de 100 000 $ | Le 25 (salaires versés avant le 16) et le 10 du mois suivant (salaires versés après le 15) |
 | Hebdomadaire | Paiement mensuel moyen de 100 000 $ ou plus | Le 3e jour ouvrable après chaque période (1-7, 8-14, 15-21, 22 à la fin du mois) |
 
+**Vous versez aussi des retenues à l'ARC.** L'impôt fédéral et l'assurance-emploi se versent à l'Agence du revenu du Canada, séparément de Revenu Québec. Pour la plupart des petits employeurs (moins de 25 000 $ de retenues par mois en moyenne), l'échéance est le **15 du mois suivant**. Les plus petits peuvent verser chaque trimestre, s'ils y ont droit : 15 avril, 15 juillet, 15 octobre et 15 janvier.
+
 ## Travailleurs autonomes : 30 avril pour payer, 15 juin pour produire
 
 Un propriétaire d'entreprise individuelle a deux dates à retenir, au fédéral comme au Québec :
@@ -61,7 +65,7 @@ Un propriétaire d'entreprise individuelle a deux dates à retenir, au fédéral
 - **30 avril 2027** : tout solde d'impôt de 2026 doit être payé. Des intérêts courent après cette date.
 - **15 juin 2027** : date limite pour produire la déclaration, parce que vous (ou votre conjoint) avez exploité une entreprise. Selon Revenu Québec, si une date limite tombe un samedi ou un dimanche, le délai est prolongé jusqu'au jour ouvrable suivant.
 
-Au fédéral, les acomptes provisionnels des particuliers sont dus les 15 mars, 15 juin, 15 septembre et 15 décembre 2027, selon la page des dates limites de 2027 du gouvernement du Canada. Pour la TPS, un travailleur autonome qui produit une déclaration annuelle et dont l'exercice se termine le 31 décembre paie au plus tard le 30 avril 2027 et produit au plus tard le 15 juin 2027.
+Au fédéral, les acomptes provisionnels des particuliers sont dus les 15 mars, 15 juin, 15 septembre et 15 décembre 2027, selon la page des dates limites de 2027 du gouvernement du Canada. Québec demande aussi des acomptes à certains particuliers : nous n'avons pas encore vérifié ses dates de 2027, confirmez-les auprès de Revenu Québec. Pour la TPS, un travailleur autonome qui produit une déclaration annuelle et dont l'exercice se termine le 31 décembre paie au plus tard le 30 avril 2027 et produit au plus tard le 15 juin 2027.
 
 ## Sociétés : production six mois après la fin de l'exercice
 
@@ -87,8 +91,8 @@ Tout employeur ayant un établissement au Québec et au moins un travailleur doi
 | Après le 31 décembre 2026 | Dividendes non déterminés | Crédit d'impôt du Québec réduit à 2,69 % du montant majoré ([article](/taux-imposition-pme-quebec-deduction-petite-entreprise/)) |
 | 11 janvier 2027 | Développement territorial et sectoriel (MAPAQ), sous-volet 2.2 | Fin de l'appel de projets bioalimentaires dans cinq régions ([article](/programme-developpement-territorial-sectoriel-mapaq-subvention/)) |
 | 15 janvier 2027 | Programme services-conseils (MAPAQ), volet 1 | Fin du dépôt des projets selon la page Québec.ca; le guide fixait au 1er janvier le dépôt des contrats et au 15 janvier celui des factures ([article](/programme-services-conseils-mapaq-agriconseils-subvention/)) |
-| 15 février 2027 | TVQ sur certains aliments, le papier hygiénique et les mouchoirs | Les commerçants perçoivent de nouveau la taxe ([article](/retour-tvq-aliments-papier-hygienique-commercants-quebec/)) |
 | 1er février 2027 | Appel SIITEC emballages | Dernier jour, selon PRIMA, pour contacter un conseiller et valider l'admissibilité ([article](/siitec-etude-faisabilite-emballage-economie-circulaire-subvention/)) |
+| 15 février 2027 | TVQ sur certains aliments, le papier hygiénique et les mouchoirs | Les commerçants perçoivent de nouveau la taxe ([article](/retour-tvq-aliments-papier-hygienique-commercants-quebec/)) |
 | 17 février 2027 | Appel SIITEC emballages | Dépôt des études de faisabilité en économie circulaire (midi selon la page de PRIMA, 17 h selon le guide) ([article](/siitec-etude-faisabilite-emballage-economie-circulaire-subvention/)) |
 | 19 février 2027 | Programme PSO du CRITM, 35e appel | Dépôt des projets de R-D en transformation métallique par l'institution de recherche ([article](/critm-pso-innovation-transformation-metallique-subvention/)) |
 | 31 mars 2027 | ESSOR et DÉPART (Investissement Québec) | Date limite d'autorisation des aides selon leurs cadres normatifs ([guide ESSOR](/programme-essor-investissement-quebec/), [DÉPART](/programme-depart-subvention-pme-regions-125000/)) |
@@ -106,6 +110,8 @@ Les dates limites des programmes d'aide ouverts sont aussi dans notre [calendrie
 
 **Le 15 juin ne repousse pas le paiement.** Pour un travailleur autonome, la déclaration peut attendre au 15 juin, mais l'impôt dû doit être payé au plus tard le 30 avril. Les intérêts courent à partir de cette date.
 
+**Le 30 juin ne repousse pas le paiement.** Une société dont l'exercice finit le 31 décembre a jusqu'au 30 juin pour produire sa T2, mais son solde d'impôt fédéral est dû bien avant : à la fin de février, ou le 31 mars pour une SPCC admissible.
+
 **Pour une société, tout part de la fin d'exercice.** Les dates de la T2 et du solde se calculent à partir de votre propre fin d'exercice; les exemples de ce calendrier supposent un exercice qui se termine le 31 décembre. Le délai de trois mois pour le solde ne s'applique qu'aux SPCC qui remplissent les conditions de l'ARC : faites-le confirmer par votre comptable.
 
 **2027 est aussi une année d'échéances pour les investissements.** Le C3i ne s'appliquera qu'aux biens acquis avant le 1er janvier 2028, et l'[Amortissement immédiat](/mise-a-jour-economique-quebec-2026-pme/) vise les biens acquis depuis le 15 septembre 2026. Si vous planifiez un achat d'équipement, le calendrier fiscal et le calendrier des aides vont ensemble.
@@ -119,5 +125,6 @@ Les dates limites des programmes d'aide ouverts sont aussi dans notre [calendrie
 - Agence du revenu du Canada — [Quand produire votre déclaration de revenus des sociétés](https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/societes/declaration-revenus-societes/quand-devez-vous-produire-votre-declaration-revenus-societes.html)
 - Agence du revenu du Canada — [Dates limites de paiement des sociétés](https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/societes/paiements-societes/payer-a-temps.html)
 - Gouvernement du Canada — [Dates limites de production des déclarations de revenus pour les entreprises et les travailleurs indépendants](https://www.canada.ca/fr/services/impots/ressources-intention-des-petites-et-moyennes-entreprises/dates-limites-production-declarations-revenus-2026-entreprises-canadiennes-travailleurs-independants.html)
-- CNESST — [Guide de la Déclaration des salaires 2026](https://www.cnesst.gouv.qc.ca/sites/default/files/documents/guide-declaration-salaires2025.pdf)
+- Agence du revenu du Canada — [Guide de l'employeur, retenues sur la paie et versements](https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4001/employers-guide-payroll-deductions-remittances.html) (en anglais) et [Date d'exigibilité du solde des sociétés](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-payments/paying-your-balance-corporation-tax/balance-day.html) (en anglais)
+- CNESST — [Guide de la Déclaration des salaires 2026](https://www.cnesst.gouv.qc.ca/sites/default/files/documents/guide-declaration-salaires2025.pdf) (le nom du fichier porte encore « 2025 », mais c'est bien le guide de 2026)
 - Ministère des Finances du Québec — [Bulletin d'information 2026-9](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/FR/BULFR_2026-9.pdf) (C3i, congé fiscal, taxe sur les carburants)

@@ -70,6 +70,12 @@ La CNESST énumère cinq exceptions :
 - le salarié payé entièrement à commission, dont l'activité commerciale se fait hors du lieu de travail et dont les heures sont incontrôlables;
 - l'athlète dont l'appartenance à une équipe est conditionnelle à la poursuite d'un programme de formation scolaire.
 
+## Des secteurs où un décret fixe un salaire plus élevé
+
+Dans certains métiers, un décret de convention collective impose un salaire supérieur au minimum général, même sans syndicat. Par exemple, le personnel d'entretien d'édifices publics de la région de Montréal (classes A et B) doit recevoir au moins **23,25 $ l'heure** depuis le 4 mars 2026.
+
+D'autres décrets existent, selon le métier et la région. Avant d'embaucher, vérifiez auprès de la CNESST ou du comité paritaire de votre secteur si l'un d'eux s'applique à vous.
+
 ## Commission, travail à la pièce, voiture ou logement fournis : ce que dit la CNESST
 
 - **Commission ou travail à la pièce** : hors des exceptions ci-dessus, la personne doit recevoir au moins l'équivalent du salaire minimum pour les heures travaillées.
@@ -78,12 +84,12 @@ La CNESST énumère cinq exceptions :
 
 ## Combien coûte un employé au salaire minimum?
 
-À 16,60 $ l'heure, une semaine de 40 heures représente 664 $ de salaire brut, et 52 semaines, 34 528 $. La hausse de 0,50 $ de mai 2026 ajoute 20 $ par semaine de 40 heures. Il faut y ajouter les cotisations de l'employeur (RRQ, RQAP, assurance-emploi, FSS, normes du travail, CNESST) : les taux sont dans notre page [cotisations de l'employeur en 2027](/cotisations-employeur-quebec/).
+À 16,60 $ l'heure, une semaine de 40 heures représente 664 $ de salaire brut, et 52 semaines, 34 528 $. La hausse de 0,50 $ de mai 2026 ajoute 20 $ par semaine de 40 heures. Il faut y ajouter les cotisations de l'employeur (RRQ, RQAP, assurance-emploi, FSS, normes du travail, CNESST) : les taux sont dans notre page [cotisations de l'employeur en 2027](/cotisations-employeur-quebec/), et le [calculateur](/calculateur-cout-employe-quebec/) donne le coût total, pourboires compris.
 
 Deux aides à l'embauche sont calculées à partir du salaire minimum :
 
 - la [subvention salariale de Services Québec](/subvention-salariale-services-quebec-embauche-pme/) rembourse jusqu'à 50 % du salaire brut, sans dépasser le salaire minimum par heure;
-- [Emplois d'été Canada](/emplois-ete-canada-2027-date-limite/) rembourse aux entreprises privées jusqu'à 50 % du salaire minimum.
+- [Emplois d'été Canada](/emplois-ete-canada-2027-date-limite/) rembourse aux entreprises privées jusqu'à 50 % du salaire minimum. Les demandes pour l'été 2027 sont terminées depuis le 3 décembre 2026.
 
 ## Notre analyse : ce que les PME doivent savoir
 
@@ -95,6 +101,7 @@ Deux aides à l'embauche sont calculées à partir du salaire minimum :
 
 ## Sources
 
+- LégisQuébec — [Décret sur le personnel d'entretien d'édifices publics de la région de Montréal](https://www.legisquebec.gouv.qc.ca/fr/ShowDoc/cr/D-2,%20r.%2015)
 - Québec.ca — [Le taux général du salaire minimum passera à 16,60 $ l'heure le 1er mai 2026](https://www.quebec.ca/nouvelles/actualites/details/le-taux-general-du-salaire-minimum-passera-a-1660-lheure-le-1er-mai-2026-68123) (22 janvier 2026)
 - Québec.ca — [Hausse du salaire minimum : dès aujourd'hui, le taux général s'établit à 16,60 $ l'heure](https://www.quebec.ca/nouvelles/actualites/details/hausse-du-salaire-minimum-des-aujourdhui-le-taux-general-du-salaire-minimum-setablit-a-1660-lheure-70097) (1er mai 2026)
 - CNESST — [Salaire minimum](https://cnesst.gouv.qc.ca/fr/conditions-travail/salaire-paye/salaire/salaire-minimum) et [Salaire](https://cnesst.gouv.qc.ca/fr/conditions-travail/salaire-paye/salaire)

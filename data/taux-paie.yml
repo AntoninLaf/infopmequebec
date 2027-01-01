@@ -15,4 +15,5 @@ fss:
 cnt: {taux: 0.0006, max_gains: 106000}
 cnesst: {taux_moyen: 1.71, max_gains: 106000}
 salaire_minimum: 16.60
+salaire_minimum_pourboire: 13.30
 fdrcmo_seuil: 2000000

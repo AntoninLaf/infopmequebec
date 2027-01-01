@@ -3,6 +3,7 @@ title: "Formation des gestionnaires de PME : jusqu'à 500 000 $ par promoteur av
 titre_seo: "Productivité-Compétences : formation des gestionnaires de PME"
 description: "Productivité-Compétences : formation des gestionnaires de PME de moins de 100 employés, payée à 85 % ou 100 %. Dépôt par un promoteur collectif, en continu."
 date: 2026-11-19
+updated: 2027-01-01
 category: emploi
 verified: 2026-11-19
 retenir:
@@ -88,4 +89,4 @@ Le promoteur remplit le formulaire de demande et le budget (offerts sur la page 
 - **Le salaire des participants est couvert en partie.** Le taux de 85 % pour la diffusion inclut les salaires des participants, ce qui réduit le coût réel d'envoyer un gestionnaire en formation.
 - **Les fonds peuvent s'épuiser.** L'enveloppe annoncée est de 10 M$ sur deux ans à partir d'avril 2026, et l'appel ne donne pas d'état des fonds restants. Les promoteurs ont intérêt à déposer tôt.
 - **Autres volets.** Le même programme compte un appel « Économie verte et transformation numérique », lui aussi affiché comme en cours par la CPMT. Pour des aides au numérique versées directement aux entreprises, voyez [ESSOR sous-volets 1B et 1C](/essor-diagnostic-numerique-plan-numerique-subvention-pme/) ou l'[IRIA de DEC](/iria-dec-intelligence-artificielle-pme-quebec/).
-- **Contexte de révision.** Le nouveau gouvernement a annoncé une analyse de ses outils d'aide aux entreprises lors de la [fin des prêts pardonnables](/fin-prets-pardonnables-entreprises-quebec/). Aucun changement à Productivité-Compétences n'a été annoncé à ce jour.
+- **Contexte de révision.** Le nouveau gouvernement a annoncé une analyse de ses outils d'aide aux entreprises lors de la [fin des prêts pardonnables](/fin-prets-pardonnables-entreprises-quebec/). Productivité-Compétences n'est pas nommé dans cette annonce. La mise à jour économique du 10 décembre 2026 prévoit aussi l'abolition du Fonds du développement économique et une réduction du nombre de programmes, sans en nommer ([notre suivi](/revision-aides-entreprises-quebec/)).

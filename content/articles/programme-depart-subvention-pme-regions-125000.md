@@ -3,6 +3,7 @@ title: "Programme DÉPART : subvention de 15 000 $ à 125 000 $ pour les PME des
 titre_seo: "Programme DÉPART : subvention de 15 000 $ à 125 000 $ en région"
 description: "DÉPART : subvention de 15 000 $ à 125 000 $ (jusqu'à 50 %) pour les PME des MRC ciblées. Dépôt en continu, autorisation au plus tard le 31 mars 2027."
 date: 2026-11-10
+updated: 2027-01-01
 category: subventions
 verified: 2026-11-10
 retenir:
@@ -12,6 +13,8 @@ retenir:
   - "Les demandes sont **déposées en continu** auprès d'Investissement Québec, mais doivent être **autorisées au plus tard le 31 mars 2027**."
   - "Une seule aide par entreprise et par année financière; les projets doivent être terminés au plus tard le **31 décembre 2028**."
 sources:
+  - name: "Gouvernement du Québec — Nouveau programme : DÉPART, enveloppe de 75 M$ (communiqué de lancement, consulté le 1er janvier 2027)"
+    url: "https://www.quebec.ca/nouvelles/actualites/details/nouveau-programme-depart-enveloppe-de-75-m-pour-revitaliser-les-territoires-52737"
   - name: "Ministère de l'Économie, de l'Innovation et de l'Énergie — Programme Développement économique pour l'aide à la redynamisation des territoires, cadre normatif 2026-2027 (version du 27 mai 2026)"
     url: "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/economie/publications-adm/cadres-normatifs-programmes/CN_DEPART_2026-2027.pdf"
   - name: "Investissement Québec — Programme DÉPART, guide de présentation des demandes (mai 2026)"
@@ -32,7 +35,7 @@ Selon le cadre normatif 2026-2027, l'entreprise doit être une PME de **250 empl
 - les **MRC de Maskinongé et de Charlevoix-Est**;
 - les communautés autochtones situées dans le périmètre des MRC admissibles.
 
-Le cadre normatif ne dresse pas la liste complète des MRC du dernier quintile : elle découle du classement de l'ISQ. Le guide d'Investissement Québec précise que les projets réalisés hors du territoire des MRC ciblées ne sont pas admissibles.
+Le cadre normatif ne dresse pas la liste complète des MRC du dernier quintile (le dernier cinquième du classement) : elle découle du classement de l'ISQ. Québec parle de **25 MRC ciblées**. Le communiqué de lancement du programme nommait, au Bas-Saint-Laurent, La Matapédia, Les Basques, Témiscouata, La Matanie et La Mitis; le classement a pu changer depuis. Pour savoir si votre MRC y est, appelez Investissement Québec au 1 844 474-6367 avant de préparer un dossier. Le guide d'Investissement Québec précise que les projets réalisés hors du territoire des MRC ciblées ne sont pas admissibles.
 
 ## Quels projets sont financés?
 
@@ -88,4 +91,4 @@ Le guide énumère aussi quelques exigences pratiques :
 
 **Prévoyez l'apport privé.** La subvention couvre au plus la moitié des dépenses et l'entreprise doit financer au moins 30 % du projet de sources privées. Un prêt d'urgence comme le [PAUPME – Tarifs douaniers](/paupme-tarifs-douaniers-pret-150000-admissibilite/) répond à un autre besoin (fonds de roulement) et ne remplace pas cet apport.
 
-**Le contexte peut changer.** Le 9 novembre 2026, le gouvernement a annoncé qu'il [met fin aux prêts pardonnables](/fin-prets-pardonnables-entreprises-quebec/) et qu'il analyse l'ensemble des outils d'aide aux entreprises. Rien n'indique pour l'instant que DÉPART soit touché, mais il est prudent de confirmer l'état du programme auprès d'Investissement Québec avant de monter un dossier.
+**Le contexte peut changer.** Le 9 novembre 2026, le gouvernement a annoncé qu'il [met fin aux prêts pardonnables](/fin-prets-pardonnables-entreprises-quebec/) et qu'il analyse l'ensemble des outils d'aide aux entreprises. La mise à jour économique du 10 décembre 2026 prévoit aussi l'abolition du Fonds du développement économique et une réduction du nombre de programmes, sans nommer DÉPART. Consultez notre [suivi de la révision des aides](/revision-aides-entreprises-quebec/), et confirmez l'état du programme auprès d'Investissement Québec, au 1 844 474-6367, avant de monter un dossier.

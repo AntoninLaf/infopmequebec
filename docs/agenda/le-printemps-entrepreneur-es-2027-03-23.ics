@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InfoPME Quebec//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Le Printemps entrepreneur.es (8 h 15 à 18 h)
+X-WR-TIMEZONE:America/Toronto
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:le-printemps-entrepreneur-es-2027-03-23@infopmequebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Le Printemps entrepreneur.es (8 h 15 à 18 h)
+LOCATION:Hôtel Le Bonne Entente\, Québec
+DESCRIPTION:Heures : 8 h 15 à 18 h\nJournée sur la vision\, la croissance
+  et le leadership pour les chefs de PME\, repreneurs et gestionnaires.\nOr
+ ganisateur : Chambre de commerce et d'industrie de Québec\nhttps://ccique
+ bec.ca/activites/le-printemps-entrepreneur-es/
+URL:https://cciquebec.ca/activites/le-printemps-entrepreneur-es/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

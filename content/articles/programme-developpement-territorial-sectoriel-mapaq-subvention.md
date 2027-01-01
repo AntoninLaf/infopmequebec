@@ -1,9 +1,11 @@
 ---
 title: "Bioalimentaire : le MAPAQ offre jusqu'à 50 000 $ aux entreprises de cinq régions, demandes d'ici le 11 janvier 2027"
-titre_seo: "PDTS du MAPAQ : jusqu'à 50 000 $, demande d'ici le 11 janvier"
+titre_seo: "PDTS du MAPAQ : jusqu'à 50 000 $ pour un projet bioalimentaire"
 description: "Programme de développement territorial et sectoriel (MAPAQ), sous-volet 2.2 : 50 % des dépenses, max. 50 000 $ par entreprise. Date limite : 11 janvier 2027."
 date: 2026-12-15
+updated: 2027-01-01
 category: subventions
+pour: "projets bioalimentaires en Capitale-Nationale, Chaudière-Appalaches, Côte-Nord, Montérégie et Estrie"
 deadline: 2027-01-11
 verified: 2026-12-15
 retenir:
@@ -69,6 +71,8 @@ Dans le calcul du cumul, une aide publique remboursable, comme un prêt, compte 
 
 **Dépenses non admissibles** : notamment les dépenses faites avant la date de la demande complète, les immobilisations, les permis, l'exploitation courante, les équipements autotractés ou achetés en crédit-bail, le service de la dette, les dépassements de coûts, la TPS et la TVQ.
 
+**Équipement ou immobilisation?** Les documents admettent l'aménagement de bâtiments et l'achat de matériel, mais excluent les immobilisations, sans tracer la limite entre les deux. Pour un équipement important, comme une cuve ou un pasteurisateur, demandez une réponse écrite à la personne-ressource du MAPAQ avant de bâtir votre budget.
+
 L'aide est versée en étapes : au plus 50 % après la signature de la convention, 35 % en cours de projet et le solde après l'acceptation des livrables et des pièces justificatives.
 
 ## Quand déposer?
@@ -77,10 +81,10 @@ L'appel se termine le **11 janvier 2027**. La page du programme ne précise pas 
 
 ## Comment demander?
 
-Envoyez tous les documents dans un même courriel à pdts.territorial2026-2027@mapaq.gouv.qc.ca, avant la date limite. Seules les demandes complètes sont analysées. Le dossier comprend :
+Envoyez tous les documents dans un même courriel à pdts.territorial2026-2027@mapaq.gouv.qc.ca, au plus tard le **11 janvier 2027**. Seules les demandes complètes sont analysées. Le dossier comprend :
 
-- le formulaire du sous-volet 2.2, rempli et signé;
-- le fichier « Coût et structure de financement »;
+- le [formulaire du sous-volet 2.2](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/agriculture-pecheries-alimentation/programmes/developpement-territorial-sectoriel/FO_formulaire-demande-sv2.2-territoires-PDTS_MAPAQ.pdf), rempli et signé;
+- le fichier « Coût et structure de financement » ([instructions](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/agriculture-pecheries-alimentation/programmes/developpement-territorial-sectoriel/GM_instructions-cout-structure-sv2.2-Territoires-PDTS_MAPAQ.pdf));
 - les offres de services et les soumissions d'équipement de 2 500 $ et plus avant taxes;
 - les états financiers des deux dernières années, s'il y a lieu;
 - les lettres d'appui des partenaires et la résolution autorisant le signataire, s'il y a lieu.
@@ -95,7 +99,7 @@ Le ministère recommande Adobe Reader pour remplir les formulaires : Chrome et E
 
 **Calculez votre mise en argent.** Sur un projet de 100 000 $, une aide de 50 000 $ suppose une contribution d'au moins 40 000 $, dont 20 000 $ en argent. Et avec un cumul de 60 %, les autres aides publiques ne pourraient pas dépasser 10 000 $.
 
-**N'engagez rien avant l'envoi du dossier complet.** Les dépenses antérieures ne sont pas admissibles. Les soumissions doivent pourtant être jointes : demandez-les avant le congé des Fêtes, car il reste peu de jours ouvrables ensuite.
+**N'engagez rien avant l'envoi du dossier complet.** Les dépenses antérieures ne sont pas admissibles. Les soumissions doivent pourtant être jointes : demandez-les dès maintenant, car il reste peu de jours ouvrables avant le 11 janvier.
 
 **Besoin d'aide pour monter le projet?** Le [Programme services-conseils](/programme-services-conseils-mapaq-agriconseils-subvention/) du MAPAQ paie une partie des honoraires d'un conseiller pour les entreprises agricoles et les transformateurs artisanaux.
 

@@ -3,6 +3,7 @@ title: "ESSOR numérique : jusqu'à 20 000 $ pour un diagnostic et 50 000 $ pour
 titre_seo: "ESSOR 1B et 1C : subvention pour le diagnostic et le plan numérique"
 description: "ESSOR 1B et 1C : subvention de 50 % pour le diagnostic numérique (max. 20 000 $) et la mise en œuvre du plan (max. 50 000 $). PME de 250 employés et moins."
 date: 2026-11-13
+updated: 2027-01-01
 category: numerique
 verified: 2026-11-13
 retenir:
@@ -82,6 +83,6 @@ Information : soutien.aidefinanciere@invest-quebec.com ou 1 844 474-6367.
 
 **Ne dépensez rien avant le dépôt.** Les dépenses faites avant le dépôt de la demande ne sont pas admissibles, et un dépassement de coût n'est pas couvert : l'offre de service du consultant doit être précise et complète dès le départ.
 
-**Le calendrier est serré et le contexte, incertain.** Le cadre normatif prend fin le 31 mars 2027. Le 9 novembre 2026, le gouvernement a annoncé la [fin des prêts pardonnables](/fin-prets-pardonnables-entreprises-quebec/) et une révision de l'ensemble des outils d'aide aux entreprises. Rien n'indique pour l'instant de changement aux sous-volets 1B et 1C, mais il est prudent de confirmer l'état du programme auprès d'Investissement Québec avant de signer un mandat avec un consultant.
+**Le calendrier est serré et le contexte, incertain.** Le cadre normatif prend fin le 31 mars 2027. Le 9 novembre 2026, le gouvernement a annoncé la [fin des prêts pardonnables](/fin-prets-pardonnables-entreprises-quebec/) et une révision de l'ensemble des outils d'aide aux entreprises. La mise à jour économique du 10 décembre 2026 prévoit aussi l'abolition du Fonds du développement économique et une réduction du nombre de programmes, sans nommer ESSOR. Consultez notre [suivi de la révision des aides](/revision-aides-entreprises-quebec/), et confirmez l'état du programme auprès d'Investissement Québec, au 1 844 474-6367, avant de signer un mandat avec un consultant.
 
 Pour comparer tous les volets d'ESSOR (taux, plafonds, délais), voyez notre [guide du programme ESSOR](/programme-essor-investissement-quebec/).

@@ -1,8 +1,9 @@
 ---
 title: "PAPDE 2026-2029 : jusqu'à 1 M$ par année pour les projets collectifs de développement économique, entreprises admissibles à 40 %"
 titre_seo: "PAPDE 2026-2029 : jusqu'à 1 M$ par année pour projets collectifs"
-description: "PAPDE renouvelé jusqu'au 31 mars 2029 : subvention non remboursable jusqu'à 1 M$ par projet par année pour organismes et entreprises. Taux, critères, démarche."
+description: "PAPDE, volets 1 et 2 : subvention jusqu'à 1 M$ par projet par année, en vigueur jusqu'au 31 mars 2029. Qui est admissible à chaque volet, taux, démarche."
 date: 2026-11-20
+updated: 2027-01-01
 category: subventions
 verified: 2026-11-20
 retenir:
@@ -20,21 +21,30 @@ sources:
     url: "https://www.quebec.ca/entreprises-et-travailleurs-autonomes/aide-financiere/developpement-economique/projets/entrepreneuriat"
 ---
 
-Le **Programme d'appui aux projets de développement économique (PAPDE)** du ministère de l'Économie est reconduit jusqu'au 31 mars 2029. Il verse des subventions pouvant atteindre 1 M$ par projet par année, surtout à des organismes (associations sectorielles, OBNL de soutien aux entrepreneurs, cégeps, MRC), mais aussi à des entreprises à but lucratif dont le projet profite à plusieurs entreprises. La version administrative du cadre normatif 2026-2029 a été mise à jour en novembre 2026.
+Le **Programme d'appui aux projets de développement économique (PAPDE)** du ministère du Développement économique, de l'Innovation et de l'Énergie (anciennement ministère de l'Économie) est reconduit jusqu'au 31 mars 2029. Il verse des subventions pouvant atteindre 1 M$ par projet par année, surtout à des organismes (associations sectorielles, OBNL de soutien aux entrepreneurs, cégeps, MRC), mais aussi à des entreprises à but lucratif dont le projet profite à plusieurs entreprises. La version administrative du cadre normatif 2026-2029 a été mise à jour en novembre 2026.
 
 ## Qu'est-ce que le PAPDE?
 
 Le PAPDE vise à « améliorer la capacité de croissance des entreprises » par le soutien à l'entrepreneuriat, la concertation entre entreprises et la promotion des secteurs stratégiques. Il ne finance pas les projets d'une seule entreprise : il appuie des projets ponctuels et structurants (études, forums, missions, outils, projets d'innovation collaboratifs) qui profitent à un secteur ou à une région.
 
-Le programme compte deux volets :
+Le programme compte deux volets (le cadre normatif 2026-2029 ne prévoit pas de volet 3) :
 
-| | Volet 1 : appui au développement de l'entrepreneuriat | Volet 2 : appui au développement des secteurs stratégiques et des régions |
+| Élément | Volet 1 : appui au développement de l'entrepreneuriat | Volet 2 : appui au développement des secteurs stratégiques et des régions |
 |---|---|---|
 | Qui peut demander | OBNL et entreprises d'économie sociale offrant des services aux entrepreneurs | Organismes, établissements d'enseignement et de recherche, municipalités et MRC, conseils de bande, entreprises à but lucratif |
 | Aide maximale (part du ministère) | 60 % (OBNL), 70 % (économie sociale) | 60 % (organismes), 40 % (entreprises), 70 % (projets stratégiques d'économie sociale) |
 | Cumul des aides publiques | 80 % | 80 % (organismes et économie sociale), 50 % (entreprises), 100 % (organismes portant un projet d'entente sectorielle) |
 | Mise de fonds privée minimale | 20 %, dont au moins 10 % en espèces | 20 % (organismes et économie sociale), 50 % (entreprises) |
 | Montant maximal | 1 000 000 $ par projet par année, jusqu'à 3 M$ sur trois ans | 1 000 000 $ par projet par année, jusqu'à 3 M$ sur trois ans |
+
+## PAPDE volet 2 : ce qu'une entreprise doit savoir
+
+Le volet 2 est le seul ouvert aux entreprises à but lucratif. En résumé :
+
+- **Quoi** : un projet qui bénéficie à plusieurs entreprises d'un secteur stratégique ou d'une région, pas seulement à la vôtre;
+- **Combien** : 40 % des dépenses admissibles pour une entreprise, au plus 1 M$ par projet par année;
+- **Votre part** : au moins 50 % de l'argent doit venir de sources privées;
+- **Quand** : en continu, avec une aide à faire autoriser au plus tard le 31 mars 2029.
 
 ## Qui est admissible?
 
@@ -84,6 +94,6 @@ Il faut joindre, notamment, une description détaillée du projet et son budget,
 - **Pour la plupart des PME, la porte d'entrée est un organisme.** Votre association sectorielle, votre chambre de commerce ou votre créneau d'excellence peut porter le projet et obtenir jusqu'à 60 % des dépenses, contre 40 % pour une entreprise, avec une mise de fonds privée de 20 % au lieu de 50 %.
 - **Aucune dépense avant le dépôt.** Les dépenses faites avant la date de dépôt de la demande, y compris les contrats déjà engagés, ne sont pas admissibles, et le dépôt d'une demande ne garantit pas l'aide.
 - **Pas de cumul avec les autres programmes du ministère.** L'aide du PAPDE ne peut pas être combinée à celle d'un autre volet ni d'un autre programme du ministère, y compris ceux du Fonds du développement économique. D'autres aides gouvernementales restent possibles, dans les limites de cumul.
-- **Un contexte de révision.** Le gouvernement a annoncé en novembre une révision de ses outils d'aide aux entreprises et la [fin des prêts pardonnables](/fin-prets-pardonnables-entreprises-quebec/). Le PAPDE n'est pas nommé dans cette annonce, mais il vaut la peine de confirmer les modalités avec le ministère avant de bâtir un budget de projet.
+- **Un contexte de révision.** Le gouvernement a annoncé en novembre une révision de ses outils d'aide aux entreprises et la [fin des prêts pardonnables](/fin-prets-pardonnables-entreprises-quebec/). Le PAPDE n'est pas nommé dans cette annonce. La mise à jour économique du 10 décembre 2026 prévoit aussi l'abolition du Fonds du développement économique et une réduction du nombre de programmes, sans en nommer ([notre suivi](/revision-aides-entreprises-quebec/)). Il vaut la peine de confirmer les modalités avec le ministère avant de bâtir un budget de projet.
 
 Pour les autres programmes ouverts, consultez notre [guide des subventions pour PME au Québec](/subventions-pme-quebec/).

@@ -26,87 +26,141 @@
 <style>
 :root{--ink:#14171c;--muted:#5d6672;--line:#e2e5ea;--soft:#f4f6f9;--navy:#0f2a4a;--navy-2:#1d3d66;--gold:#b8892b;--gold-ink:#8a6414;--gold-bg:#faf5ea;--paper:#fff;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
-body{margin:0;font:17px/1.65 var(--sans);color:var(--ink);background:var(--paper);overflow-wrap:break-word}
+body{margin:0;font:1.0625rem/1.65 var(--sans);color:var(--ink);background:var(--paper);overflow-wrap:break-word}
 a{color:var(--navy-2);text-underline-offset:2px}a:hover{color:var(--gold-ink)}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:2px}
+:focus-visible{outline:3px solid var(--gold-ink);outline-offset:2px;border-radius:2px}
 .skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;z-index:9;background:#fff;padding:8px 14px}
-h1,h2,h3,.brand{font-family:var(--serif);text-wrap:pretty}
+h1,h2,h3,.brand{font-family:var(--serif);text-wrap:pretty}.nw{white-space:nowrap}.em{display:inline-block;max-width:100%;overflow-wrap:anywhere}
 .wrap{max-width:780px;margin:0 auto;padding:0 20px}
-.topbar{background:var(--navy);color:#cfd8e3;font-size:13px}.topbar .wrap{padding-top:6px;padding-bottom:6px;display:flex;justify-content:space-between;gap:12px}
-header.site{border-bottom:3px double var(--navy)}
-header.site .wrap{text-align:center;padding-top:22px}
-.brand{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:38px;line-height:1;color:var(--navy);text-decoration:none;letter-spacing:-.02em}.brand b{font-weight:inherit}.brand span{color:var(--gold)}.flag{height:.8em;width:auto;flex:none;box-shadow:0 0 0 1px rgba(15,42,74,.25)}
-.tag{margin:6px 0 14px;color:var(--muted);font:italic 14px var(--serif)}
+.topbar{background:var(--navy);color:#cfd8e3;font-size:0.8125rem}.topbar .wrap{padding-top:6px;padding-bottom:6px;display:flex;justify-content:space-between;gap:12px}
+.site-h{border-bottom:3px double var(--navy)}
+.site-h .wrap{text-align:center;padding-top:22px}
+.brand{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:2.375rem;line-height:1;color:var(--navy);text-decoration:none;letter-spacing:-.02em}.brand b{font-weight:inherit}.brand span{color:var(--gold)}.flag{height:.8em;width:auto;flex:none;box-shadow:0 0 0 1px rgba(15,42,74,.25)}
+.tag{margin:6px 0 14px;color:var(--muted);font:italic 0.875rem var(--serif)}
 nav.main{display:flex;justify-content:center;flex-wrap:wrap;gap:0 22px;border-top:1px solid var(--line);padding:5px 0}
-nav.main a{color:var(--ink);text-decoration:none;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap;padding:6px 0 4px;border-bottom:2px solid transparent}nav.main a:hover{color:var(--gold-ink)}nav.main a[aria-current]{color:var(--navy);border-color:var(--gold)}
+nav.main a{color:var(--ink);text-decoration:none;font-size:0.8125rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap;padding:6px 0 4px;border-bottom:2px solid transparent}nav.main a:hover{color:var(--gold-ink)}nav.main a[aria-current]{color:var(--navy);border-color:var(--gold)}
 main{padding:30px 0 48px}
-h1{font-size:34px;line-height:1.18;letter-spacing:-.01em;margin:.15em 0 .45em;color:var(--navy)}h1.home{font-size:27px;margin-top:0}
-h2{font-size:24px;line-height:1.3;margin:1.8em 0 .5em;color:var(--navy)}h3{font-size:20px;line-height:1.35;margin:1.5em 0 .4em}
-.lead{font-size:18px;color:#333}
-.meta{color:var(--muted);font-size:14px;margin:0 0 12px}
-.kicker{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--gold-ink);text-decoration:none}a.kicker:hover{text-decoration:underline}
-.section-title{font:800 13px var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--navy);border-bottom:2px solid var(--navy);padding-bottom:8px;margin:44px 0 4px}.lead+.section-title{margin-top:28px}
-.deadline{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:13px;line-height:1.5;padding:3px 10px;border-radius:2px}.deadline.done{background:#e7eaef;color:#4a525d}
+h1{font-size:2.125rem;line-height:1.18;letter-spacing:-.01em;margin:.15em 0 .45em;color:var(--navy)}h1.home{font-size:1.6875rem;margin-top:0}
+h2{font-size:1.5rem;line-height:1.3;margin:1.8em 0 .5em;color:var(--navy)}h3{font-size:1.25rem;line-height:1.35;margin:1.5em 0 .4em}
+.lead{font-size:1.125rem;color:#333}
+.meta{color:var(--muted);font-size:0.875rem;margin:0 0 12px}
+.kicker{display:inline-block;font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--gold-ink);text-decoration:none}a.kicker{padding:4px 0}a.kicker:hover{text-decoration:underline}
+.section-title{font:800 0.8125rem var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--navy);border-bottom:2px solid var(--navy);padding-bottom:8px;margin:44px 0 4px}.lead+.section-title{margin-top:28px}
+.deadline{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:0.8125rem;line-height:1.5;padding:3px 10px;border-radius:2px}.deadline.done{background:#e7eaef;color:#4a525d}
 .left{font-weight:700;color:var(--gold-ink)}.left.soon{color:#b42318}.deadline .left,.deadline .left.soon{color:#fff}
 .retenir{background:var(--gold-bg);border-left:4px solid var(--gold);padding:16px 20px;margin:22px 0;border-radius:2px}
-.retenir h2{margin:0 0 6px;font-size:18px}.retenir ul{margin:0;padding-left:20px}.retenir li+li{margin-top:6px}
-.toc{border:1px solid var(--line);border-top:3px solid var(--navy);padding:14px 20px;margin:22px 0;font-size:15px}.toc b{font-family:var(--serif);font-size:17px;color:var(--navy)}.toc ol{margin:6px 0 0;padding-left:20px;columns:2;column-gap:32px}.toc li{break-inside:avoid;padding:3px 0}
-table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px;line-height:1.5}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--soft);color:var(--navy)}
+.retenir h2{margin:0 0 6px;font-size:1.125rem}.retenir ul{margin:0;padding-left:20px}.retenir li+li{margin-top:6px}
+.toc{border:1px solid var(--line);border-top:3px solid var(--navy);padding:14px 20px;margin:22px 0;font-size:0.9375rem}.toc b{font-family:var(--serif);font-size:1.0625rem;color:var(--navy)}.toc ol{margin:6px 0 0;padding-left:20px;columns:2;column-gap:32px}.toc li{break-inside:avoid;padding:3px 0}
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:0.9375rem;line-height:1.5}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--soft);color:var(--navy)}
 .tw{overflow-x:auto;margin:16px 0}.tw table{margin:0}
-.sources{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;font-size:15px}.sources li{margin:4px 0}
-.disclaimer{font-size:14px;color:var(--muted);background:var(--soft);padding:12px 16px;border-radius:2px}
+.sources{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;font-size:0.9375rem}.sources li{margin:4px 0}
+.disclaimer{font-size:0.875rem;color:var(--muted);background:var(--soft);padding:12px 16px;border-radius:2px}
 ul.list{list-style:none;padding:0;margin:0}ul.list li{padding:18px 0;border-bottom:1px solid var(--line)}
-ul.list h2,ul.list h3{margin:3px 0 5px;font-size:21px;line-height:1.3}ul.list h2 a,ul.list h3 a{color:var(--ink);text-decoration:none}ul.list h2 a:hover,ul.list h3 a:hover{color:var(--navy-2);text-decoration:underline}
-ul.list p{margin:0;color:var(--muted);font-size:15px;line-height:1.55}ul.list .meta{font-size:13px;margin:0}ul.list .deadline{margin-top:8px}
+ul.list h2,ul.list h3{margin:3px 0 5px;font-size:1.3125rem;line-height:1.3}ul.list h2 a,ul.list h3 a{color:var(--ink);text-decoration:none}ul.list h2 a:hover,ul.list h3 a:hover{color:var(--navy-2);text-decoration:underline}
+ul.list p{margin:0;color:var(--muted);font-size:0.9375rem;line-height:1.55}ul.list .meta{font-size:0.8125rem;margin:0}ul.list .deadline{margin-top:8px}
 .dl{list-style:none;padding:0;margin:0 0 8px}
 .dl li{display:grid;grid-template-columns:74px 1fr;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
 .dl .day{text-align:center;border:2px solid var(--navy);border-radius:2px;line-height:1.1;padding:6px 0}
-.dl .day b{display:block;font-family:var(--serif);font-size:28px;color:var(--navy)}.dl .day small{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.dl a.t{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--ink);text-decoration:none;line-height:1.3}.dl a.t:hover{color:var(--navy-2);text-decoration:underline}.dl p{margin:3px 0 0;font-size:14px;color:var(--muted)}
+.dl .day b{display:block;font-family:var(--serif);font-size:1.75rem;color:var(--navy)}.dl .day small{font-size:0.6875rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.dl a.t{font-family:var(--serif);font-size:1.1875rem;font-weight:700;color:var(--ink);text-decoration:none;line-height:1.3}.dl a.t:hover{color:var(--navy-2);text-decoration:underline}.dl p{margin:3px 0 0;font-size:0.875rem;color:var(--muted)}.dl .nt{color:#734c00;font-weight:600}.nt{color:#734c00}[hidden]{display:none!important}
 .cards{list-style:none;padding:0;margin:16px 0;display:grid;grid-template-columns:1fr 1fr;gap:14px}.cards li{border:1px solid var(--line);border-top:3px solid var(--navy);padding:14px 16px;position:relative}.cards li:hover{border-top-color:var(--gold);background:var(--soft)}
-.cards a{font-family:var(--serif);font-size:18px;font-weight:700;line-height:1.3;color:var(--navy);text-decoration:none}.cards a::after{content:"";position:absolute;inset:0}.cards p{margin:6px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
-.arch{list-style:none;padding:0;margin:0}.arch li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);line-height:1.45}.arch time{color:var(--muted);font-size:14px;padding-top:2px}
-.rel{border-top:3px double var(--navy);margin-top:40px}.rel h2{font-size:20px;margin:22px 0 6px}.rel ul{padding-left:20px;margin:0}.rel li{padding:4px 0}
-.more{display:inline-block;padding:6px 0;font-size:15px;font-weight:700;text-decoration:none}.more:hover{text-decoration:underline}
-footer.site{border-top:3px double var(--navy);background:var(--soft);color:var(--muted);font-size:14px;padding:28px 0 36px}
+.cards a{font-family:var(--serif);font-size:1.125rem;font-weight:700;line-height:1.3;color:var(--navy);text-decoration:none}.cards a::after{content:"";position:absolute;inset:0}.cards p{margin:6px 0 0;font-size:0.875rem;line-height:1.5;color:var(--muted)}
+.arch{list-style:none;padding:0;margin:0}.arch li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);line-height:1.45}.arch time{color:var(--muted);font-size:0.875rem;padding-top:2px}
+.rel{border-top:3px double var(--navy);margin-top:40px}.rel h2{font-size:1.25rem;margin:22px 0 6px}.rel ul{padding-left:20px;margin:0}.rel li{padding:4px 0}
+.more{display:inline-block;padding:6px 0;font-size:0.9375rem;font-weight:700;text-decoration:none}.more:hover{text-decoration:underline}
+footer.site{border-top:3px double var(--navy);background:var(--soft);color:var(--muted);font-size:0.875rem;padding:28px 0 36px}
 footer.site a{color:var(--navy-2);text-decoration:none}footer.site a:hover{text-decoration:underline}
-.fcols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:24px;margin:18px 0}.fcols b{display:block;color:var(--navy);font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}.fcols a{display:block;padding:4px 0}
+.fcols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:24px;margin:18px 0}.fcols b{display:block;color:var(--navy);font-size:0.75rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}.fcols a{display:block;padding:4px 0}.fil{font-size:0.875rem;margin:0 0 6px;color:var(--muted)}.fil a{display:inline-block;padding:3px 0}.fil .kicker{font-size:0.75rem}
 .flag-f{height:18px;width:auto;vertical-align:-3px;margin-right:8px;box-shadow:0 0 0 1px rgba(15,42,74,.25)}
 @media(max-width:640px){
-.topbar span:last-child,.tag{display:none}body{font-size:16px}main{padding-top:24px}.lead{font-size:16px}h1{font-size:27px}h1.home{font-size:25px}h2{font-size:22px}
-header.site .wrap{padding-top:18px}.brand{font-size:30px;gap:9px;margin-bottom:14px}nav.main{gap:0 16px}nav.main a{font-size:12px;letter-spacing:.03em;padding-top:8px}
-.dl li{grid-template-columns:60px 1fr;gap:12px;align-items:start}.dl .day b{font-size:22px}.dl a.t{font-size:17px}ul.list h2,ul.list h3{font-size:19px}
+.topbar span:first-child,.tag{display:none}.topbar .wrap{justify-content:center}body{font-size:1rem}main{padding-top:24px}.lead{font-size:1rem}h1{font-size:1.6875rem}h1.home{font-size:1.5625rem}h2{font-size:1.375rem}
+.site-h .wrap{padding-top:18px}.brand{font-size:1.875rem;gap:9px;margin-bottom:14px}nav.main{gap:0 14px;justify-content:space-evenly}nav.main a{font-size:0.78125rem;letter-spacing:0;padding:10px 1px 8px}
+.dl li{grid-template-columns:60px 1fr;gap:12px;align-items:start}.dl .day b{font-size:1.375rem}.dl a.t{font-size:1.0625rem}ul.list h2,ul.list h3{font-size:1.1875rem}
 .toc ol{columns:1}.cards{grid-template-columns:1fr}.fcols{grid-template-columns:1fr 1fr}.fcols div:first-child{grid-column:1/-1}.fcols a{padding:6px 0}.arch li{grid-template-columns:1fr;gap:0}
 .tc,.tc tbody,.tc tr,.tc td{display:block;border:0}.tc thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .tc tr{border:1px solid var(--line);border-top:3px solid var(--navy);margin-bottom:14px}.tc td{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding:8px 12px;border-bottom:1px solid var(--line)}.tc td:last-child{border-bottom:0}
-.tc td::before{content:attr(data-label);font-size:13px;font-weight:700;color:var(--muted)}.tc td:first-child{display:block;background:var(--soft);font-weight:700}.tc td:first-child::before{content:none}
+.tc td::before{content:attr(data-label);font-size:0.8125rem;font-weight:700;color:var(--muted)}.tc td:first-child{display:block;background:var(--soft);font-weight:700}.tc td:first-child::before{content:none}.t2 td{display:block}.t2 td::before{content:none}
+@supports (content:"a"/""){.tc td::before{content:attr(data-label)/""}.tc td:first-child::before,.t2 td::before{content:none}}
+th,td{overflow-wrap:anywhere;hyphens:auto}.tw th,.tw td{overflow-wrap:normal;hyphens:manual}
 }
-@media print{.topbar,nav.main,footer.site,.rel,.toc{display:none}body{font-size:12pt}}
+@media(max-width:300px){.fcols{grid-template-columns:1fr}}
+@media(forced-colors:active){nav.main a:not([aria-current]){border-color:Canvas}}
+@media print{.topbar,nav.main,footer.site,.rel,.toc,.box,.hook,.skip,.fil{display:none}body{font-size:10.5pt;line-height:1.45}main{padding:12px 0}h1{font-size:20pt}h2{font-size:14pt}h1,h2,h3{break-after:avoid}tr,li,.retenir{break-inside:avoid}.wrap{max-width:none}
+.sources a::after,.src a::after{content:" (" attr(href) ")";font-size:8.5pt;overflow-wrap:anywhere}}
 
 .hook{margin:20px 0 0}.hook p{margin:0 0 8px;font-weight:700;color:var(--navy)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
-.chips a,.chips label{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:1px solid #b9c2cf;border-radius:20px;background:#fff;color:var(--navy);font-size:15px;font-weight:600;line-height:1.25;text-decoration:none;cursor:pointer}
+.chips a,.chips label{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:1px solid #b9c2cf;border-radius:20px;background:#fff;color:var(--navy);font-size:0.9375rem;font-weight:600;line-height:1.25;text-decoration:none;cursor:pointer}
 .chips a:hover,.chips label:hover{border-color:var(--navy);background:var(--soft)}
-.box{border:1px solid var(--line);border-top:3px solid var(--gold);background:var(--gold-bg);padding:16px 20px;margin:32px 0 0}.box b{display:block;font:700 19px/1.3 var(--serif);color:var(--navy)}.box p{margin:4px 0 8px;font-size:15px}.box a{font-weight:700}.lk{border:0;background:none;padding:4px 0;font:700 15px var(--sans);color:var(--navy-2);text-decoration:underline;cursor:pointer}.lk:hover{color:var(--gold-ink)}
-@media(max-width:640px){.chips a,.chips label{font-size:14px;padding:6px 12px}}
+.ag{margin:4px 0 0;font-size:0.875rem;color:var(--muted)}.ag a{display:inline-block;padding:4px 2px}.box code{display:inline-block;background:#fff;border:1px solid var(--line);padding:4px 8px;font-size:0.875rem;user-select:all;overflow-wrap:anywhere}
+.box{border:1px solid var(--line);border-top:3px solid var(--gold);background:var(--gold-bg);padding:16px 20px;margin:32px 0 0}.box b{display:block;font:700 1.1875rem/1.3 var(--serif);color:var(--navy)}.box p{margin:4px 0 8px;font-size:0.9375rem}.box a{font-weight:700;display:inline-block;padding:3px 0}.lk{border:0;background:none;padding:4px 0;font:700 0.9375rem var(--sans);color:var(--navy-2);text-decoration:underline;cursor:pointer}.lk:hover{color:var(--gold-ink)}
+@media(max-width:640px){.chips a,.chips label{font-size:0.875rem;padding:6px 12px}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Sigles des programmes d'aide aux PME du Québec : ESSOR, PSCE, IRIA, PAUPME, C3i et les autres, expliqués", "description": "Que veulent dire ESSOR, PSCE, IRIA, IRRT, PAUPME, DÉPART, PAPDE, C3i, FDE ou SPCC? Lexique des sigles des programmes d'aide et de la fiscalité des PME du Québec.", "image": ["https://infopmequebec.com/partage.png"], "datePublished": "2026-12-11T08:00:00-05:00", "dateModified": "2026-12-23T08:00:00-05:00", "inLanguage": "fr-CA", "mainEntityOfPage": "https://infopmequebec.com/sigles-programmes-aide-pme-quebec/", "articleSection": "Guides", "author": {"@type": "Organization", "name": "La rédaction d'InfoPME Québec", "url": "https://infopmequebec.com/a-propos/"}, "publisher": {"@type": "NewsMediaOrganization", "@id": "https://infopmequebec.com/#organisation", "name": "InfoPME Québec", "alternateName": ["InfoPME", "Info PME Québec", "Info PME"], "url": "https://infopmequebec.com/", "logo": {"@type": "ImageObject", "url": "https://infopmequebec.com/logo.png", "width": 512, "height": 512}, "publishingPrinciples": "https://infopmequebec.com/politique-editoriale/", "correctionsPolicy": "https://infopmequebec.com/corrections/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://infopmequebec.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://infopmequebec.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Lexique des sigles des programmes d'aide", "item": "https://infopmequebec.com/sigles-programmes-aide-pme-quebec/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Lexique des aides aux PME du Québec : les sigles et les mots à connaître", "description": "Que veulent dire ESSOR, PSCE, IRIA, IRRT, PAUPME, DÉPART, PAPDE, C3i, FDE ou SPCC? Lexique des sigles des programmes d'aide et de la fiscalité des PME du Québec.", "image": ["https://infopmequebec.com/partage.png"], "datePublished": "2026-12-11T08:00:00-05:00", "dateModified": "2027-01-01T08:00:00-05:00", "inLanguage": "fr-CA", "mainEntityOfPage": "https://infopmequebec.com/sigles-programmes-aide-pme-quebec/", "articleSection": "Guides", "author": {"@type": "Organization", "name": "La rédaction d'InfoPME Québec", "url": "https://infopmequebec.com/a-propos/"}, "publisher": {"@type": "NewsMediaOrganization", "@id": "https://infopmequebec.com/#organisation", "name": "InfoPME Québec", "alternateName": ["InfoPME", "Info PME Québec", "Info PME"], "url": "https://infopmequebec.com/", "logo": {"@type": "ImageObject", "url": "https://infopmequebec.com/logo.png", "width": 512, "height": 512}, "publishingPrinciples": "https://infopmequebec.com/politique-editoriale/", "correctionsPolicy": "https://infopmequebec.com/corrections/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://infopmequebec.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://infopmequebec.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Lexique : sigles et mots à connaître", "item": "https://infopmequebec.com/sigles-programmes-aide-pme-quebec/"}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<div class="topbar"><div class="wrap"><span>Subventions · Programmes d'aide · Dates limites</span><span>Sources officielles vérifiées</span></div></div>
-<header class="site"><div class="wrap">
+<header><div class="topbar"><div class="wrap"><span>Subventions · Programmes d'aide · Dates limites</span><span>Sources officielles vérifiées</span></div></div>
+<div class="site-h"><div class="wrap">
 <a class="brand" href="/"><img class="flag" src="/drapeau-quebec.png" alt="" width="45" height="30"><b>InfoPME<span> Québec</span></b></a>
 <p class="tag">L&#x27;actualité des subventions et programmes d&#x27;aide pour les PME du Québec</p>
 <nav class="main" aria-label="Navigation principale"><a href="/calendrier/">Dates limites</a><a href="/outils/">Outils</a><a href="/guides/" aria-current="page">Guides</a><a href="/categorie/subventions/">Subventions</a><a href="/categorie/emploi/">Emploi</a><a href="/categorie/numerique/">Numérique</a><a href="/categorie/fiscalite/">Fiscalité</a><a href="/categorie/regles/">Règles</a></nav>
-</div></header>
+</div></div></header>
 <main id="contenu"><div class="wrap">
 <article>
-<a class="kicker" href="/guides/">Guide pratique</a>
-<h1>Sigles des programmes d&#x27;aide aux PME du Québec : ESSOR, PSCE, IRIA, PAUPME, C3i et les autres, expliqués</h1>
-<p class="meta">Par <a href="/a-propos/">La rédaction</a> · Mis à jour le <time datetime="2026-12-23">23 décembre 2026</time></p>
+<p class="fil"><a href="/">Accueil</a> › <a class="kicker" href="/guides/">Guides pratiques</a></p>
+<h1>Lexique des aides aux PME du Québec : les sigles et les mots à connaître</h1>
+<p class="meta">Par <a href="/a-propos/">La rédaction</a> · Mis à jour le <time datetime="2027-01-01">1er janvier 2027</time></p>
+
 <p>Les programmes d'aide aux entreprises se cherchent souvent par leur sigle. Ce lexique donne, pour chacun, le nom complet, l'organisme responsable et ce qu'il faut en retenir en une ligne. Quand nous avons analysé le programme, le sigle renvoie à notre article, qui contient les conditions détaillées et les sources officielles.</p>
 <p><em>Les descriptions résument nos articles, vérifiés aux sources officielles à la date indiquée dans chacun.</em></p>
+<nav class="toc" aria-label="Sommaire"><b>Dans ce guide</b><ol><li><a href="#les-mots-a-connaitre">Les mots à connaître</a></li><li><a href="#programmes-d-aide-du-quebec">Programmes d'aide du Québec</a></li><li><a href="#programmes-d-aide-federaux">Programmes d'aide fédéraux</a></li><li><a href="#fiscalite-et-obligations-des-employeurs">Fiscalité et obligations des employeurs</a></li></ol></nav><h2 id="les-mots-a-connaitre">Les mots à connaître</h2>
+<table class="tc t2" role="table">
+<thead>
+<tr role="row">
+<th role="columnheader" scope="col">Mot</th>
+<th role="columnheader" scope="col">Ce que ça veut dire</th>
+</tr>
+</thead>
+<tbody>
+<tr role="row">
+<td role="rowheader" data-label="Mot"><div>Aide non remboursable, contribution non remboursable, subvention</div></td>
+<td role="cell" data-label="Ce que ça veut dire"><div>De l'argent que vous n'avez pas à rendre si vous respectez l'entente.</div></td>
+</tr>
+<tr role="row">
+<td role="rowheader" data-label="Mot"><div>Aide remboursable, contribution remboursable</div></td>
+<td role="cell" data-label="Ce que ça veut dire"><div>Un prêt, souvent sans intérêt ou avec un délai avant le premier remboursement.</div></td>
+</tr>
+<tr role="row">
+<td role="rowheader" data-label="Mot"><div>Mise de fonds, apport privé</div></td>
+<td role="cell" data-label="Ce que ça veut dire"><div>La part du projet que vous devez payer avec de l'argent qui ne vient pas du gouvernement : le vôtre, celui d'associés ou, selon le programme, un prêt bancaire.</div></td>
+</tr>
+<tr role="row">
+<td role="rowheader" data-label="Mot"><div>Dépenses admissibles</div></td>
+<td role="cell" data-label="Ce que ça veut dire"><div>Les dépenses que le programme accepte de compter. L'aide est un pourcentage de ces dépenses, pas du coût total de votre projet.</div></td>
+</tr>
+<tr role="row">
+<td role="rowheader" data-label="Mot"><div>Cumul des aides</div></td>
+<td role="cell" data-label="Ce que ça veut dire"><div>Le maximum que toutes les aides publiques réunies peuvent couvrir. Une deuxième subvention peut faire baisser la première.</div></td>
+</tr>
+<tr role="row">
+<td role="rowheader" data-label="Mot"><div>Cadre normatif</div></td>
+<td role="cell" data-label="Ce que ça veut dire"><div>Le document officiel qui fixe les règles d'un programme : qui, quoi, combien, jusqu'à quand.</div></td>
+</tr>
+<tr role="row">
+<td role="rowheader" data-label="Mot"><div>Autoriser une aide</div></td>
+<td role="cell" data-label="Ce que ça veut dire"><div>L'organisme accepte votre demande. Si une aide doit être « autorisée au plus tard le 31 mars », l'envoyer avant cette date ne suffit pas : la réponse doit être donnée avant.</div></td>
+</tr>
+<tr role="row">
+<td role="rowheader" data-label="Mot"><div>ETP (équivalent temps plein)</div></td>
+<td role="cell" data-label="Ce que ça veut dire"><div>Une façon de compter les employés : deux personnes à mi-temps font un ETP.</div></td>
+</tr>
+<tr role="row">
+<td role="rowheader" data-label="Mot"><div>OBNL</div></td>
+<td role="cell" data-label="Ce que ça veut dire"><div>Organisme à but non lucratif.</div></td>
+</tr>
+</tbody>
+</table>
 <h2 id="programmes-d-aide-du-quebec">Programmes d'aide du Québec</h2>
 <table class="tc" role="table">
 <thead>
@@ -119,82 +173,100 @@ header.site .wrap{padding-top:18px}.brand{font-size:30px;gap:9px;margin-bottom:1
 </thead>
 <tbody>
 <tr role="row">
-<td role="cell" data-label="Sigle"><div><a href="/programme-essor-investissement-quebec/">ESSOR</a></div></td>
+<td role="rowheader" data-label="Sigle"><div><a href="/programme-essor-investissement-quebec/">ESSOR</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Programme ESSOR</div></td>
 <td role="cell" data-label="Organisme"><div>Investissement Québec</div></td>
 <td role="cell" data-label="En une ligne"><div>Études de faisabilité, virage numérique (volet 1) et projets d'investissement de 100 000 $ et plus (volet 2); aides à faire autoriser au plus tard le 31 mars 2027</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle"><div><a href="/programme-depart-subvention-pme-regions-125000/">DÉPART</a></div></td>
+<td role="rowheader" data-label="Sigle"><div><a href="/programme-depart-subvention-pme-regions-125000/">DÉPART</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Programme Développement économique pour l'aide à la redynamisation des territoires</div></td>
 <td role="cell" data-label="Organisme"><div>Investissement Québec</div></td>
 <td role="cell" data-label="En une ligne"><div>Subvention de 15 000 $ à 125 000 $ pour les PME des MRC ciblées; autorisation au plus tard le 31 mars 2027</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle"><div><a href="/siitec-etude-faisabilite-emballage-economie-circulaire-subvention/">SIITEC</a></div></td>
+<td role="rowheader" data-label="Sigle"><div><a href="/siitec-etude-faisabilite-emballage-economie-circulaire-subvention/">SIITEC</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Soutien aux innovations industrielles pour la transition vers une économie circulaire</div></td>
 <td role="cell" data-label="Organisme"><div>CRIBIQ, PRIMA Québec et CQRDA (regroupements sectoriels de recherche)</div></td>
 <td role="cell" data-label="En une ligne"><div>Appel « emballages » : jusqu'à 50 000 $ par étude de faisabilité, dépôt d'ici le 17 février 2027</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle"><div><a href="/psce-subvention-exportation-pme-quebec-60000/">PSCE</a></div></td>
+<td role="rowheader" data-label="Sigle"><div><a href="/psce-subvention-exportation-pme-quebec-60000/">PSCE</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Programme de soutien à la commercialisation et à l'exportation</div></td>
 <td role="cell" data-label="Organisme"><div>Investissement Québec</div></td>
 <td role="cell" data-label="En une ligne"><div>Subvention jusqu'à 60 000 $ par année pour prospecter hors Québec; prochaine période de dépôt du volet 2 au printemps 2027</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle"><div><a href="/paupme-tarifs-douaniers-pret-150000-admissibilite/">PAUPME</a></div></td>
+<td role="rowheader" data-label="Sigle"><div><a href="/paupme-tarifs-douaniers-pret-150000-admissibilite/">PAUPME</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Programme d'aide d'urgence aux petites et moyennes entreprises – Tarifs douaniers</div></td>
 <td role="cell" data-label="Organisme"><div>Gouvernement du Québec, par les MRC</div></td>
 <td role="cell" data-label="En une ligne"><div>Prêt d'au plus 150 000 $ pour les PME exportatrices touchées par les tarifs américains</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle"><div><a href="/papde-subvention-projets-collectifs-developpement-economique/">PAPDE</a></div></td>
+<td role="rowheader" data-label="Sigle"><div><a href="/papde-subvention-projets-collectifs-developpement-economique/">PAPDE</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Programme d'appui aux projets de développement économique</div></td>
-<td role="cell" data-label="Organisme"><div>Ministère de l'Économie</div></td>
+<td role="cell" data-label="Organisme"><div>Ministère du Développement économique, de l'Innovation et de l'Énergie (anciennement ministère de l'Économie, de l'Innovation et de l'Énergie, ou MEIE)</div></td>
 <td role="cell" data-label="En une ligne"><div>Subventions jusqu'à 1 M$ par année pour des projets collectifs, surtout menés par des organismes; en vigueur jusqu'au 31 mars 2029</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle"><div><a href="/revision-aides-entreprises-quebec/">FDE</a></div></td>
-<td role="cell" data-label="Nom complet"><div>Fonds de développement économique</div></td>
+<td role="rowheader" data-label="Sigle"><div><a href="/revision-aides-entreprises-quebec/">FDE</a></div></td>
+<td role="cell" data-label="Nom complet"><div>Fonds du développement économique</div></td>
 <td role="cell" data-label="Organisme"><div>Gouvernement du Québec</div></td>
 <td role="cell" data-label="En une ligne"><div>Abolition par étapes annoncée le 10 décembre 2026, en commençant par le resserrement de ses interventions discrétionnaires</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle"><div><a href="/programme-developpement-territorial-sectoriel-mapaq-subvention/">PDTS</a></div></td>
+<td role="rowheader" data-label="Sigle"><div><a href="/programme-developpement-territorial-sectoriel-mapaq-subvention/">PDTS</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Programme de développement territorial et sectoriel</div></td>
 <td role="cell" data-label="Organisme"><div>Ministère de l'Agriculture, des Pêcheries et de l'Alimentation (MAPAQ)</div></td>
 <td role="cell" data-label="En une ligne"><div>Projets bioalimentaires; jusqu'à 50 000 $ par projet pour une entreprise privée au sous-volet 2.2; appel ouvert jusqu'au 11 janvier 2027</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle"><div><a href="/programme-services-conseils-mapaq-agriconseils-subvention/">PSC</a></div></td>
+<td role="rowheader" data-label="Sigle"><div><a href="/programme-services-conseils-mapaq-agriconseils-subvention/">PSC</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Programme services-conseils</div></td>
 <td role="cell" data-label="Organisme"><div>MAPAQ, par les réseaux Agriconseils</div></td>
 <td role="cell" data-label="En une ligne"><div>De 50 % à 75 % du coût d'un conseiller pour les entreprises agricoles et de transformation artisanale, au plus 30 000 $ (40 000 $ pour la relève et le biologique)</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle"><div><a href="/critm-pso-innovation-transformation-metallique-subvention/">CRITM</a></div></td>
+<td role="rowheader" data-label="Sigle"><div><a href="/critm-pso-innovation-transformation-metallique-subvention/">CRITM</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Consortium de recherche et d'innovation en transformation métallique</div></td>
 <td role="cell" data-label="Organisme"><div>Regroupement sectoriel de recherche, en collaboration avec le MEIE</div></td>
 <td role="cell" data-label="En une ligne"><div>Finance des projets de R-D entre entreprises et institutions de recherche; 35e appel PSO jusqu'au 19 février 2027</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle"><div>CPMT</div></td>
+<td role="rowheader" data-label="Sigle"><div>CPMT</div></td>
 <td role="cell" data-label="Nom complet"><div>Commission des partenaires du marché du travail</div></td>
 <td role="cell" data-label="Organisme"><div>Gouvernement du Québec</div></td>
 <td role="cell" data-label="En une ligne"><div>Publie les appels de projets de <a href="/productivite-competences-formation-gestionnaires-pme/">Productivité-Compétences</a>, dont la formation des gestionnaires de PME</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle"><div>IQ</div></td>
+<td role="rowheader" data-label="Sigle"><div>MAPAQ</div></td>
+<td role="cell" data-label="Nom complet"><div>Ministère de l'Agriculture, des Pêcheries et de l'Alimentation</div></td>
+<td role="cell" data-label="Organisme"><div>Gouvernement du Québec</div></td>
+<td role="cell" data-label="En une ligne"><div>Aides aux fermes et aux transformateurs d'aliments</div></td>
+</tr>
+<tr role="row">
+<td role="rowheader" data-label="Sigle"><div>FLI</div></td>
+<td role="cell" data-label="Nom complet"><div><a href="/aide-demarrer-reprendre-entreprise-quebec/">Fonds locaux d'investissement</a></div></td>
+<td role="cell" data-label="Organisme"><div>Votre MRC</div></td>
+<td role="cell" data-label="En une ligne"><div>Prêt d'au plus 150 000 $ pour démarrer, faire croître ou reprendre une entreprise</div></td>
+</tr>
+<tr role="row">
+<td role="rowheader" data-label="Sigle"><div><a href="/aides-exportation-tarifs-douaniers-pme-quebec/">FORCE</a></div></td>
+<td role="cell" data-label="Nom complet"><div>Fonds offensif pour le renforcement des capacités économiques</div></td>
+<td role="cell" data-label="Organisme"><div>Investissement Québec</div></td>
+<td role="cell" data-label="En une ligne"><div>Prêt de liquidités aux fabricants visés par les tarifs américains</div></td>
+</tr>
+<tr role="row">
+<td role="rowheader" data-label="Sigle"><div>IQ</div></td>
 <td role="cell" data-label="Nom complet"><div>Investissement Québec</div></td>
 <td role="cell" data-label="Organisme"><div>Gouvernement du Québec</div></td>
 <td role="cell" data-label="En une ligne"><div>Administre notamment ESSOR, DÉPART et le PSCE</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle"><div>MRC</div></td>
+<td role="rowheader" data-label="Sigle"><div>MRC</div></td>
 <td role="cell" data-label="Nom complet"><div>Municipalité régionale de comté</div></td>
-<td role="cell" data-label="Organisme"><div>Instance régionale</div></td>
-<td role="cell" data-label="En une ligne"><div>Porte d'entrée de certaines aides, dont le PAUPME; DÉPART et l'appui ciblé de DEC visent des MRC précises</div></td>
+<td role="cell" data-label="Organisme"><div>Regroupement de municipalités voisines</div></td>
+<td role="cell" data-label="En une ligne"><div>Souvent le premier endroit où demander de l'aide. Gère certains programmes, dont le PAUPME; DÉPART et l'appui ciblé de DEC visent des MRC précises</div></td>
 </tr>
 </tbody>
 </table>
@@ -210,31 +282,31 @@ header.site .wrap{padding-top:18px}.brand{font-size:30px;gap:9px;margin-bottom:1
 </thead>
 <tbody>
 <tr role="row">
-<td role="cell" data-label="Sigle"><div><a href="/aides-dec-pme-quebec/">DEC</a></div></td>
+<td role="rowheader" data-label="Sigle"><div><a href="/aides-dec-pme-quebec/">DEC</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Développement économique Canada pour les régions du Québec</div></td>
 <td role="cell" data-label="Organisme"><div>Gouvernement du Canada</div></td>
 <td role="cell" data-label="En une ligne"><div>Agence fédérale de développement régional au Québec; aides surtout remboursables</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle"><div><a href="/iria-dec-intelligence-artificielle-pme-quebec/">IRIA</a></div></td>
+<td role="rowheader" data-label="Sigle"><div><a href="/iria-dec-intelligence-artificielle-pme-quebec/">IRIA</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Initiative régionale en matière d'intelligence artificielle</div></td>
 <td role="cell" data-label="Organisme"><div>DEC</div></td>
 <td role="cell" data-label="En une ligne"><div>Aide remboursable jusqu'à 50 % des coûts pour adopter ou développer l'IA</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle"><div><a href="/irrt-dec-reponse-tarifaire-pme-quebec-liquidites-2-millions/">IRRT</a></div></td>
+<td role="rowheader" data-label="Sigle"><div><a href="/irrt-dec-reponse-tarifaire-pme-quebec-liquidites-2-millions/">IRRT</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Initiative régionale de réponse tarifaire</div></td>
 <td role="cell" data-label="Organisme"><div>DEC</div></td>
 <td role="cell" data-label="En une ligne"><div>Jusqu'à 2 M$ (petites) ou 5 M$ (moyennes entreprises) non remboursables en liquidités pour les entreprises touchées par les droits de douane</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle"><div><a href="/irid-dec-defense-pme-quebec-contribution-remboursable/">IRID</a></div></td>
+<td role="rowheader" data-label="Sigle"><div><a href="/irid-dec-defense-pme-quebec-contribution-remboursable/">IRID</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Initiative régionale d'investissement dans la défense</div></td>
 <td role="cell" data-label="Organisme"><div>DEC</div></td>
 <td role="cell" data-label="En une ligne"><div>Contribution remboursable jusqu'à 75 % des coûts pour les PME qui visent l'industrie de la défense</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle"><div><a href="/emplois-ete-canada-2027-date-limite/">EEC</a></div></td>
+<td role="rowheader" data-label="Sigle"><div><a href="/emplois-ete-canada-2027-date-limite/">EEC</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Emplois d'été Canada</div></td>
 <td role="cell" data-label="Organisme"><div>Emploi et Développement social Canada</div></td>
 <td role="cell" data-label="En une ligne"><div>Subvention salariale pour embaucher des jeunes l'été; période de demande de 2027 terminée le 3 décembre 2026</div></td>
@@ -253,79 +325,79 @@ header.site .wrap{padding-top:18px}.brand{font-size:30px;gap:9px;margin-bottom:1
 </thead>
 <tbody>
 <tr role="row">
-<td role="cell" data-label="Sigle ou terme"><div><a href="/mise-a-jour-economique-quebec-2026-pme/">C3i</a></div></td>
+<td role="rowheader" data-label="Sigle ou terme"><div><a href="/mise-a-jour-economique-quebec-2026-pme/">C3i</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Crédit d'impôt relatif à l'investissement et à l'innovation</div></td>
 <td role="cell" data-label="Organisme"><div>Revenu Québec (ministère des Finances)</div></td>
 <td role="cell" data-label="En une ligne"><div>Crédit visant notamment l'achat de matériel de fabrication ou de transformation; le bien devra être acquis avant le 1er janvier 2028</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle ou terme"><div><a href="/mise-a-jour-economique-quebec-2026-pme/">Amortissement immédiat</a></div></td>
+<td role="rowheader" data-label="Sigle ou terme"><div><a href="/mise-a-jour-economique-quebec-2026-pme/">Amortissement immédiat</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Harmonisation québécoise avec la Mégadéduction à la productivité</div></td>
 <td role="cell" data-label="Organisme"><div>Ministère des Finances du Québec</div></td>
 <td role="cell" data-label="En une ligne"><div>Passation en charges immédiate de la plupart des biens amortissables acquis à compter du 15 septembre 2026</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle ou terme"><div><a href="/budget-federal-2026-pme-megadeduction-productivite/">Mégadéduction</a></div></td>
+<td role="rowheader" data-label="Sigle ou terme"><div><a href="/budget-federal-2026-pme-megadeduction-productivite/">Mégadéduction</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Mégadéduction à la productivité</div></td>
 <td role="cell" data-label="Organisme"><div>Gouvernement du Canada</div></td>
 <td role="cell" data-label="En une ligne"><div>Déduction immédiate des biens admissibles acquis à compter du 15 septembre 2026, proposée au budget fédéral 2026</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle ou terme"><div>DPA</div></td>
+<td role="rowheader" data-label="Sigle ou terme"><div>DPA</div></td>
 <td role="cell" data-label="Nom complet"><div>Déduction pour amortissement</div></td>
 <td role="cell" data-label="Organisme"><div>ARC et Revenu Québec</div></td>
 <td role="cell" data-label="En une ligne"><div>Règles qui étalent la déduction du coût d'un bien sur plusieurs années, par catégorie de biens</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle ou terme"><div><a href="/taux-imposition-pme-quebec-deduction-petite-entreprise/">DPE</a></div></td>
+<td role="rowheader" data-label="Sigle ou terme"><div><a href="/taux-imposition-pme-quebec-deduction-petite-entreprise/">DPE</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Déduction pour petite entreprise</div></td>
 <td role="cell" data-label="Organisme"><div>Revenu Québec</div></td>
 <td role="cell" data-label="En une ligne"><div>Ramène l'impôt du Québec à 2,2 % sur les premiers 500 000 $ admissibles, pour les exercices commencés après le 29 avril 2026</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle ou terme"><div>SPCC</div></td>
+<td role="rowheader" data-label="Sigle ou terme"><div>SPCC</div></td>
 <td role="cell" data-label="Nom complet"><div>Société privée sous contrôle canadien</div></td>
 <td role="cell" data-label="Organisme"><div>ARC</div></td>
 <td role="cell" data-label="En une ligne"><div>Statut qui donne accès, sous conditions, à la déduction pour petites entreprises et à des <a href="/calendrier-fiscal-pme-quebec/">délais de paiement plus longs</a></div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle ou terme"><div>ARC</div></td>
+<td role="rowheader" data-label="Sigle ou terme"><div>ARC</div></td>
 <td role="cell" data-label="Nom complet"><div>Agence du revenu du Canada</div></td>
 <td role="cell" data-label="Organisme"><div>Gouvernement du Canada</div></td>
 <td role="cell" data-label="En une ligne"><div>Impôt fédéral, TPS/TVH et feuillets T4</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle ou terme"><div>T4 et RL-1</div></td>
+<td role="rowheader" data-label="Sigle ou terme"><div>T4 et RL-1</div></td>
 <td role="cell" data-label="Nom complet"><div>Feuillet T4 (fédéral) et relevé 1 (Québec)</div></td>
 <td role="cell" data-label="Organisme"><div>ARC et Revenu Québec</div></td>
 <td role="cell" data-label="En une ligne"><div>Revenus d'emploi à déclarer pour chaque employé; pour 2026, au plus tard le <a href="/calendrier-fiscal-pme-quebec/">1er mars 2027</a></div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle ou terme"><div><a href="/cotisations-employeur-quebec/">RRQ</a></div></td>
+<td role="rowheader" data-label="Sigle ou terme"><div><a href="/cotisations-employeur-quebec/">RRQ</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Régime de rentes du Québec</div></td>
 <td role="cell" data-label="Organisme"><div>Retraite Québec</div></td>
 <td role="cell" data-label="En une ligne"><div>Cotisation de l'employé et de l'employeur sur la paie : 6,30 % chacun jusqu'à 76 700 $ en 2027, plus une deuxième cotisation supplémentaire</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle ou terme"><div><a href="/cotisations-employeur-quebec/">RQAP</a></div></td>
+<td role="rowheader" data-label="Sigle ou terme"><div><a href="/cotisations-employeur-quebec/">RQAP</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Régime québécois d'assurance parentale</div></td>
 <td role="cell" data-label="Organisme"><div>Gouvernement du Québec</div></td>
 <td role="cell" data-label="En une ligne"><div>Cotisation sur la paie; maximum de revenus assurables de 106 000 $ en 2027</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle ou terme"><div><a href="/cotisations-employeur-quebec/">FSS</a></div></td>
+<td role="rowheader" data-label="Sigle ou terme"><div><a href="/cotisations-employeur-quebec/">FSS</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Fonds des services de santé</div></td>
 <td role="cell" data-label="Organisme"><div>Revenu Québec</div></td>
 <td role="cell" data-label="En une ligne"><div>Cotisation de l'employeur seulement, de 1,25 % à 4,26 % selon la masse salariale totale</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle ou terme"><div><a href="/cotisations-employeur-quebec/">FDRCMO</a></div></td>
+<td role="rowheader" data-label="Sigle ou terme"><div><a href="/cotisations-employeur-quebec/">FDRCMO</a></div></td>
 <td role="cell" data-label="Nom complet"><div>Fonds de développement et de reconnaissance des compétences de la main-d'œuvre</div></td>
 <td role="cell" data-label="Organisme"><div>Revenu Québec (cotisation)</div></td>
 <td role="cell" data-label="En une ligne"><div>Cotisation des employeurs visés, versée avec le sommaire 1; le fonds finance notamment Productivité-Compétences</div></td>
 </tr>
 <tr role="row">
-<td role="cell" data-label="Sigle ou terme"><div>CNESST</div></td>
+<td role="rowheader" data-label="Sigle ou terme"><div>CNESST</div></td>
 <td role="cell" data-label="Nom complet"><div>Commission des normes, de l'équité, de la santé et de la sécurité du travail</div></td>
 <td role="cell" data-label="Organisme"><div>Gouvernement du Québec</div></td>
 <td role="cell" data-label="En une ligne"><div>Reçoit chaque année la <a href="/calendrier-fiscal-pme-quebec/">déclaration des salaires</a> des employeurs</div></td>
@@ -335,14 +407,14 @@ header.site .wrap{padding-top:18px}.brand{font-size:30px;gap:9px;margin-bottom:1
 <p>Un sigle manque? Les autres programmes que nous suivons sont réunis dans notre guide des <a href="/subventions-pme-quebec/">subventions pour PME au Québec</a> et dans le <a href="/calendrier/">calendrier des dates limites</a>.</p>
 <p class="disclaimer">Information à titre indicatif. Vérifiez les conditions auprès de l'organisme responsable. Une erreur? <a href="/corrections/">Signalez-la</a>.</p>
 </article>
-<aside class="box"><b>Ce programme n'est pas pour vous?</b><p>Répondez à quelques questions et voyez les autres aides offertes à votre entreprise.</p><a href="/trouver-subvention-pme/">Trouver une subvention →</a></aside>
+<aside class="box"><b>Quelles aides pour votre entreprise?</b><p>Répondez à quelques questions et voyez les autres aides offertes à votre entreprise.</p><a href="/trouver-subvention-pme/">Trouver une subvention →</a></aside>
 <nav class="rel" aria-label="À lire aussi"><h2>Guides pratiques</h2><ul><li><a href="/subventions-pme-quebec/">Guide des subventions pour PME au Québec</a></li><li><a href="/cotisations-employeur-quebec/">Cotisations de l&#x27;employeur en 2027</a></li><li><a href="/ce-qui-change-1er-janvier-pme-quebec/">Ce qui change au 1er janvier 2027</a></li></ul></nav>
 </div></main>
 <footer class="site"><div class="wrap">
-<p><img class="flag-f" src="/drapeau-quebec.png" alt="Drapeau du Québec" width="27" height="18" loading="lazy"><strong>InfoPME Québec</strong> — L&#x27;actualité des subventions et programmes d&#x27;aide pour les PME du Québec</p>
-<div class="fcols"><div><b>Guides</b><a href="/subventions-pme-quebec/">Guide des subventions pour PME au Québec</a><a href="/programme-essor-investissement-quebec/">Programme ESSOR d&#x27;Investissement Québec</a><a href="/aides-dec-pme-quebec/">Aides de DEC pour les PME</a><a href="/aides-exportation-tarifs-douaniers-pme-quebec/">Aides à l&#x27;exportation et aux PME touchées par les tarifs</a><a href="/calendrier-fiscal-pme-quebec/">Calendrier fiscal 2027 des PME</a><a href="/cotisations-employeur-quebec/">Cotisations de l&#x27;employeur en 2027</a><a href="/salaire-minimum-quebec/">Salaire minimum au Québec</a><a href="/guides/">Tous les guides</a></div>
+<p><img class="flag-f" src="/drapeau-quebec.png" alt="Drapeau du Québec" width="27" height="18" loading="lazy"><a href="/"><strong>InfoPME Québec</strong></a> — L&#x27;actualité des subventions et programmes d&#x27;aide pour les PME du Québec</p>
+<div class="fcols"><div><b>Guides</b><a href="/subventions-pme-quebec/">Guide des subventions pour PME au Québec</a><a href="/programme-essor-investissement-quebec/">Programme ESSOR d&#x27;Investissement Québec</a><a href="/aides-dec-pme-quebec/">Aides de DEC pour les PME</a><a href="/aides-exportation-tarifs-douaniers-pme-quebec/">Aides à l&#x27;exportation et aux PME touchées par les tarifs</a><a href="/aide-demarrer-reprendre-entreprise-quebec/">Démarrer, reprendre ou vendre une entreprise</a><a href="/calendrier-fiscal-pme-quebec/">Calendrier fiscal 2027 des PME</a><a href="/cotisations-employeur-quebec/">Cotisations de l&#x27;employeur en 2027</a><a href="/guides/">Tous les guides</a></div>
 <div><b>Outils gratuits</b><a href="/trouver-subvention-pme/">Trouver une subvention</a><a href="/calculateur-cout-employe-quebec/">Calculateur du coût d&#x27;un employé</a><a href="/evenements-entrepreneurs-quebec/">Événements pour entrepreneurs</a><b style="margin-top:16px">Rubriques</b><a href="/calendrier/">Dates limites</a><a href="/nouvelles/">Toutes les nouvelles</a><a href="/categorie/subventions/">Subventions</a><a href="/categorie/emploi/">Emploi</a><a href="/categorie/numerique/">Numérique</a><a href="/categorie/fiscalite/">Fiscalité</a><a href="/categorie/regles/">Règles</a></div>
-<div><b>Le site</b><a href="/a-propos/">À propos</a><a href="/politique-editoriale/">Politique éditoriale</a><a href="/corrections/">Corrections et contact</a><a href="/feed.xml">Fil RSS</a></div></div>
+<div><b>Le site</b><a href="/">Accueil</a><a href="/sigles-programmes-aide-pme-quebec/">Sigles et mots à connaître</a><a href="/a-propos/">À propos</a><a href="/politique-editoriale/">Politique éditoriale</a><a href="/corrections/">Corrections et contact</a><a href="/feed.xml">Fil RSS</a><a href="#contenu">Haut de la page ↑</a></div></div>
 <p>Information générale seulement. Vérifiez toujours les conditions auprès de l'organisme responsable avant de déposer une demande.</p>
 </div></footer>
 

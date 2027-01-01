@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InfoPME Quebec//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Salon industriel de l'Estrie
+X-WR-TIMEZONE:America/Toronto
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:salon-industriel-de-l-estrie-2027-05-11@infopmequebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270513
+SUMMARY:Salon industriel de l'Estrie
+LOCATION:Sherbrooke
+DESCRIPTION:Heures : à venir\nFournisseurs\, équipements et services pour
+  les entreprises manufacturières de la région. Dates annoncées par l'or
+ ganisateur dans son magazine MCI\; lieu à venir.\nOrganisateur : Groupe P
+ ageau (Salons industriels)\nhttps://www.groupepageau.com/
+URL:https://www.groupepageau.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

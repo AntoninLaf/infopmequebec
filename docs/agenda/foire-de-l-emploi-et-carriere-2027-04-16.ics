@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InfoPME Quebec//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Foire de l'emploi et carrière
+X-WR-TIMEZONE:America/Toronto
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:foire-de-l-emploi-et-carriere-2027-04-16@infopmequebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270418
+SUMMARY:Foire de l'emploi et carrière
+LOCATION:Centre de foires (ExpoCité)\, Québec
+DESCRIPTION:Heures : voir la page de l’organisateur\nPour recruter : les 
+ employeurs peuvent y tenir un kiosque.\nOrganisateur : Chambre de commerce
+  et d'industrie de Québec\nhttps://foireemploi.com/devenir-exposant/
+URL:https://foireemploi.com/devenir-exposant/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

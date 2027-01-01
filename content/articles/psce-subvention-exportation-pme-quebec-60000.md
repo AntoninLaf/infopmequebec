@@ -29,7 +29,7 @@ Les PME québécoises qui veulent vendre hors du Québec peuvent obtenir une sub
 
 ## Qu'est-ce que le PSCE?
 
-Le PSCE est un programme du ministère de l'Économie, de l'Innovation et de l'Énergie, approuvé par le décret 1416-2025 du 26 novembre 2025 et administré par **Investissement Québec**. Il compte trois volets :
+Le PSCE est un programme du ministère du Développement économique, de l'Innovation et de l'Énergie (anciennement ministère de l'Économie), approuvé par le décret 1416-2025 du 26 novembre 2025 et administré par **Investissement Québec**. Il compte trois volets :
 
 | Volet | Objet | Dépôt des demandes |
 |---|---|---|

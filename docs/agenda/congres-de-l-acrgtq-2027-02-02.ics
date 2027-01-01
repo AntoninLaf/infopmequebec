@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InfoPME Quebec//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Congrès de l'ACRGTQ
+X-WR-TIMEZONE:America/Toronto
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:congres-de-l-acrgtq-2027-02-02@infopmequebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+SUMMARY:Congrès de l'ACRGTQ
+LOCATION:Centre des congrès de Québec\, Québec
+DESCRIPTION:Heures : voir la page de l’organisateur\n83e congrès des con
+ structeurs de routes et de grands travaux.\nOrganisateur : Association des
+  constructeurs de routes et grands travaux du Québec\nhttps://www.convent
+ ion.qc.ca/en/event-calendar/acrgtq-convention-2027/
+URL:https://www.convention.qc.ca/en/event-calendar/acrgtq-convention-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

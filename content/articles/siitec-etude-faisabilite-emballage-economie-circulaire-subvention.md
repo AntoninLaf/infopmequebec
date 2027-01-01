@@ -3,7 +3,10 @@ title: "Emballages et économie circulaire : jusqu'à 50 000 $ pour une étude d
 titre_seo: "SIITEC emballages : 50 000 $ par étude, dépôt le 17 février"
 description: "Appel SIITEC « Favoriser la circularité dans l'industrie des emballages » : subvention jusqu'à 50 % et 50 000 $ par étude de faisabilité. Dépôt : 17 février 2027."
 date: 2026-12-23
+updated: 2027-01-01
 category: subventions
+pour: "étude en économie circulaire liée aux emballages, utile à plusieurs entreprises"
+deadline_note: "Midi selon PRIMA, 17 h selon le guide : visez midi"
 deadline: 2027-02-17
 verified: 2026-12-23
 retenir:
@@ -81,4 +84,4 @@ Critères d'évaluation : pertinence au regard de l'économie circulaire et de l
 
 **Ne commencez rien avant le dépôt.** Les dépenses faites ou engagées par contrat avant le dépôt ne sont pas admissibles. Attendez avant de signer le mandat du consultant.
 
-**Huit semaines, c'est court, avec les Fêtes.** Prenez contact avec le RSRI dès janvier pour respecter le 1er février. Pour une étude de faisabilité hors du secteur des emballages, voyez [ESSOR, sous-volet 1A](/essor-etude-faisabilite-subvention-pme-50000/); pour un projet de R-D en transformation des métaux, le [35e appel du CRITM](/critm-pso-innovation-transformation-metallique-subvention/), qui se termine deux jours plus tard. Les autres aides ouvertes sont dans notre [guide des subventions pour PME](/subventions-pme-quebec/).
+**La vraie première date est le 1er février.** Prenez contact avec le RSRI dès le début de janvier pour la respecter. Pour une étude de faisabilité hors du secteur des emballages, voyez [ESSOR, sous-volet 1A](/essor-etude-faisabilite-subvention-pme-50000/); pour un projet de R-D en transformation des métaux, le [35e appel du CRITM](/critm-pso-innovation-transformation-metallique-subvention/), qui se termine deux jours plus tard. Les autres aides ouvertes sont dans notre [guide des subventions pour PME](/subventions-pme-quebec/).

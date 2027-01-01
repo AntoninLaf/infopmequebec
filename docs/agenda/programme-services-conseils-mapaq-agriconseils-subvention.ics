@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InfoPME Quebec//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Date limite : Programme services-conseils (MAPAQ) : 50 à 75 %
+ \, max. 30 000 $
+X-WR-TIMEZONE:America/Toronto
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:programme-services-conseils-mapaq-agriconseils-subvention@infopmequebec
+ .com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Date limite : Programme services-conseils (MAPAQ) : 50 à 75 %\, ma
+ x. 30 000 $
+DESCRIPTION:À savoir : Contrats : possiblement dus dès le 1er janvier. Ap
+ pelez Agriconseils\, 1 866 680-1858.\nPour : exploitations agricoles et tr
+ ansformateurs alimentaires artisanaux.\nhttps://infopmequebec.com/programm
+ e-services-conseils-mapaq-agriconseils-subvention/
+URL:https://infopmequebec.com/programme-services-conseils-mapaq-agriconseil
+ s-subvention/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

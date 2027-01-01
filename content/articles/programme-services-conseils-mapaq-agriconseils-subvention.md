@@ -5,6 +5,8 @@ description: "Agriconseils rembourse de 50 % à 75 % des services-conseils agric
 date: 2026-12-16
 updated: 2027-01-01
 category: subventions
+pour: "exploitations agricoles et transformateurs alimentaires artisanaux"
+deadline_note: "Contrats : possiblement dus dès le 1er janvier. Appelez Agriconseils, 1 866 680-1858"
 deadline: 2027-01-15
 verified: 2027-01-01
 retenir:
@@ -79,12 +81,12 @@ Les documents officiels ne concordent pas :
 | Texte du programme, procédure | Documents à transmettre « au plus tard le 15 janvier de chaque année » |
 | Page Québec.ca (15 décembre 2026) | Projets déposés en continu jusqu'au **15 janvier** de chaque année |
 
-La lecture la plus sûre est celle du guide : contrat au plus tard le 1er janvier, facture au plus tard le 15 janvier. Votre réseau régional peut confirmer la date qu'il applique, au 1 866 680-1858.
+Le guide fixe donc la limite des contrats au 1er janvier inclus, alors que Québec.ca indique le 15 janvier. Seul votre réseau régional peut dire quelle date il applique : 1 866 680-1858.
 
 ## Comment demander?
 
 1. Choisissez un conseiller inscrit dans le répertoire d'[Agriconseils](https://agriconseils.qc.ca/).
-2. Envoyez votre **formulaire d'adhésion** signé au réseau Agriconseils de votre région. Il reste valide pour la durée du programme.
+2. Envoyez votre **formulaire d'adhésion** signé au réseau [Agriconseils](https://agriconseils.qc.ca/) de votre région. Pour obtenir le formulaire et les coordonnées de votre réseau : 1 866 680-1858. Il reste valide pour la durée du programme.
 3. Signez un **contrat de service** avec le conseiller, qui le dépose au réseau.
 4. Attendez la **confirmation d'aide**, qui précise le montant et l'échéance du contrat.
 5. Une fois le service rendu, le conseiller vous facture en déduisant l'aide. Le réseau lui verse directement la partie subventionnée.
@@ -93,7 +95,7 @@ Le contrat doit être reçu **dans les 30 jours suivant sa signature** pour que 
 
 ## Notre analyse : ce que les PME doivent savoir
 
-**Appelez votre réseau dès la reprise.** La date du 1er janvier prévue au guide pour les contrats est passée; la page Québec.ca maintient le 15 janvier. Demandez à votre réseau s'il accepte encore votre contrat cette année ou à quel moment il acceptera les suivants : le programme se poursuit jusqu'au 31 mars 2028, sous réserve des crédits disponibles.
+**Appelez votre réseau avant le 15 janvier.** Si votre contrat est déjà signé, demandez à votre conseiller de le déposer sans attendre. Si vous n'avez pas encore de contrat, demandez au réseau s'il accepte les dépôts jusqu'au 15 janvier, ou à quel moment il acceptera les suivants : le programme se poursuit jusqu'au 31 mars 2028, sous réserve des crédits disponibles.
 
 **Vous n'avez pas à avancer la subvention.** L'aide est déduite de la facture. Pour un plan d'affaires de 8 000 $ avant taxes subventionné à 50 %, l'entreprise paierait 4 000 $, plus les taxes.
 
@@ -101,4 +103,4 @@ Le contrat doit être reçu **dans les 30 jours suivant sa signature** pour que 
 
 **Servez-vous-en pour préparer un plus gros projet.** Un diagnostic ou un plan d'affaires peut appuyer une autre demande, comme celle du [Programme de développement territorial et sectoriel](/programme-developpement-territorial-sectoriel-mapaq-subvention/), ouvert jusqu'au 11 janvier 2027 dans cinq régions. Pour les autres secteurs, voyez notre guide des [subventions pour PME au Québec](/subventions-pme-quebec/).
 
-**Mise à jour (1er janvier 2027)** : la date du 1er janvier indiquée au guide pour les contrats est passée; la page Québec.ca, revérifiée, indique toujours un dépôt jusqu'au 15 janvier de chaque année. Date limite affichée et conseils ajustés.
+**Mise à jour (1er janvier 2027)** : la page Québec.ca, revérifiée, indique toujours un dépôt jusqu'au 15 janvier de chaque année, alors que le guide fixe les contrats au 1er janvier inclus. Date limite affichée et conseils ajustés.

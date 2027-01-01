@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InfoPME Quebec//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SIITEC\, emballages : dernier jour pour contacter un conseille
+ r
+X-WR-TIMEZONE:America/Toronto
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2027-02-01-siitec-emballages-dernier-jour-pour-contacter-un-conseiller@
+ infopmequebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:SIITEC\, emballages : dernier jour pour contacter un conseiller
+DESCRIPTION:À savoir : Étape demandée par PRIMA avant le dépôt du 17 f
+ évrier.\nPour : étude en économie circulaire liée aux emballages\, uti
+ le à plusieurs entreprises.\nhttps://infopmequebec.com/siitec-etude-faisa
+ bilite-emballage-economie-circulaire-subvention/
+URL:https://infopmequebec.com/siitec-etude-faisabilite-emballage-economie-c
+ irculaire-subvention/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

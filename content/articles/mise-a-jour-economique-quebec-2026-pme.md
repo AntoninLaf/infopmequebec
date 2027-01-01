@@ -9,7 +9,7 @@ verified: 2026-12-29
 retenir:
   - "L'**Amortissement immédiat** harmonise l'impôt du Québec avec la **Mégadéduction à la productivité** fédérale : passation en charges immédiate de la plupart des biens amortissables **acquis à compter du 15 septembre 2026** (4,4 G$ sur cinq ans selon le gouvernement)."
   - "**C3i** : le bien doit être acquis **avant le 1er janvier 2028** (au lieu du 1er janvier 2030). **Congé fiscal pour grands projets** : demande de certificat initial au plus tard le **31 décembre 2027** (au lieu de 2029)."
-  - "Le **Fonds de développement économique (FDE)** sera aboli par étapes et Québec veut **réduire de manière importante** les subventions aux entreprises; aucun programme n'est nommé."
+  - "Le **Fonds du développement économique (FDE)** sera aboli par étapes et Québec veut **réduire de manière importante** les subventions aux entreprises; aucun programme n'est nommé."
   - "La **taxe sur les carburants** baisse de **7 ¢/L** du **21 décembre 2026 au 31 décembre 2027** : 12,2 ¢/L pour l'essence et 13,2 ¢/L pour le diesel."
   - "Québec a l'intention de réduire graduellement le taux général d'imposition des sociétés de **11,5 % à 9,5 %**; le plan sera présenté au **budget 2027-2028**."
 sources:
@@ -23,7 +23,7 @@ sources:
     url: "https://www.revenuquebec.ca/fr/salle-de-presse/nouvelles-fiscales/details/2026-12-15/harmonisation-avec-la-mesure-relative-a-linstauration-de-la-megadeduction-a-la-productivite-et-annonce-de-mesures-fiscales-quebecoises-connexes/"
 ---
 
-Le ministre des Finances, Nicolas Marceau, a présenté le 10 décembre 2026 « Le point sur la situation économique et financière du Québec ». Pour les PME, quatre annonces comptent : une version québécoise de la déduction immédiate des investissements, la fin anticipée de deux mesures fiscales, l'abolition du Fonds de développement économique (FDE) et une baisse temporaire de la taxe sur les carburants. Le ministère des Finances a précisé les règles fiscales le même jour dans son bulletin d'information 2026-9.
+Le ministre des Finances, Nicolas Marceau, a présenté le 10 décembre 2026 « Le point sur la situation économique et financière du Québec ». Pour les PME, quatre annonces comptent : une version québécoise de la déduction immédiate des investissements, la fin anticipée de deux mesures fiscales, l'abolition du Fonds du développement économique (FDE) et une baisse temporaire de la taxe sur les carburants. Le ministère des Finances a précisé les règles fiscales le même jour dans son bulletin d'information 2026-9.
 
 > **Mise à jour (11 décembre 2026)** : ajout des règles du bulletin 2026-9 (biens visés par l'Amortissement immédiat, date du 15 septembre 2026, nouvelles échéances du C3i et du congé fiscal, taux de la taxe sur les carburants).
 >

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InfoPME Quebec//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Date limite : SIITEC emballages : 50 000 $ par étude\, dépô
+ t le 17 février
+X-WR-TIMEZONE:America/Toronto
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:siitec-etude-faisabilite-emballage-economie-circulaire-subvention@infop
+ mequebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Date limite : SIITEC emballages : 50 000 $ par étude\, dépôt le 
+ 17 février
+DESCRIPTION:À savoir : Midi selon PRIMA\, 17 h selon le guide : visez midi
+ .\nPour : étude en économie circulaire liée aux emballages\, utile à p
+ lusieurs entreprises.\nhttps://infopmequebec.com/siitec-etude-faisabilite-
+ emballage-economie-circulaire-subvention/
+URL:https://infopmequebec.com/siitec-etude-faisabilite-emballage-economie-c
+ irculaire-subvention/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

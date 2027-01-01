@@ -74,11 +74,11 @@ En contrepartie, le crédit d'impôt du Québec pour **dividendes non détermin�
 
 L'**Amortissement immédiat**, version québécoise de la Mégadéduction à la productivité fédérale, vise la plupart des biens amortissables acquis à compter du 15 septembre 2026. Le bulletin 2026-9 précise toutefois que les modifications québécoises « ne seront adoptées qu'après la sanction de toute loi fédérale ou l'adoption de tout règlement fédéral ». Conservez les factures et les dates d'acquisition.
 
-L'année 2027 est la dernière pour le **crédit d'impôt relatif à l'investissement et à l'innovation (C3i)** : le bien doit être acquis avant le 1er janvier 2028. Les autres effets de la mise à jour économique (abolition du Fonds de développement économique, révision des subventions) sont dans notre [suivi de la révision des aides aux entreprises](/revision-aides-entreprises-quebec/).
+L'année 2027 est la dernière pour le **crédit d'impôt relatif à l'investissement et à l'innovation (C3i)** : le bien doit être acquis avant le 1er janvier 2028. Les autres effets de la mise à jour économique (abolition du Fonds du développement économique, révision des subventions) sont dans notre [suivi de la révision des aides aux entreprises](/revision-aides-entreprises-quebec/).
 
 ## Ce qui n'est pas encore connu
 
-- **Salaire minimum 2027.** Aucune annonce officielle au 21 décembre 2026. Les trois dernières hausses ont été annoncées en janvier et sont entrées en vigueur le 1er mai. Voir notre page [salaire minimum au Québec](/salaire-minimum-quebec/), mise à jour dès l'annonce.
+- **Salaire minimum 2027.** Aucune annonce officielle au 1er janvier 2027, à notre connaissance. Les trois dernières hausses ont été annoncées en janvier et sont entrées en vigueur le 1er mai. Voir notre page [salaire minimum au Québec](/salaire-minimum-quebec/), mise à jour dès l'annonce.
 - **Baisse du taux général d'imposition des sociétés** (de 11,5 % à 9,5 %) : une intention du gouvernement, dont le plan doit être présenté au budget 2027-2028.
 - **Mesures annoncées après le 11 décembre 2026** : la page de Revenu Québec sur les changements de 2027 ne les couvre pas.
 
@@ -87,7 +87,7 @@ L'année 2027 est la dernière pour le **crédit d'impôt relatif à l'investiss
 | Date | Échéance |
 |---|---|
 | 11 janvier 2027 | Programme de développement territorial et sectoriel du MAPAQ, sous-volet 2.2 : fin de l'appel de projets ([article](/programme-developpement-territorial-sectoriel-mapaq-subvention/)) |
-| 15 janvier 2027 | Employeurs qui versent leurs retenues à Revenu Québec chaque trimestre : paiement d'octobre à décembre 2026 |
+| 15 janvier 2027 | Employeurs qui versent leurs retenues à Revenu Québec chaque trimestre (paiement d'octobre à décembre 2026) ou une fois par année (paiement de 2026) |
 | 15 janvier 2027 | Programme services-conseils du MAPAQ : fin du dépôt des projets selon la page Québec.ca (le guide fixait au 1er janvier le dépôt des contrats) ([article](/programme-services-conseils-mapaq-agriconseils-subvention/)) |
 
 Les autres échéances de l'année (T4 et relevés 1, solde d'impôt, CNESST) sont dans notre [calendrier fiscal 2027 des PME](/calendrier-fiscal-pme-quebec/), et les dates limites des programmes d'aide dans notre [calendrier des dates limites](/calendrier/). Pour le sens des sigles, voir notre [lexique](/sigles-programmes-aide-pme-quebec/).

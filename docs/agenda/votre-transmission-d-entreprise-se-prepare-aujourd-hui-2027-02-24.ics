@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InfoPME Quebec//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Votre transmission d'entreprise se prépare aujourd'hui (13 h 
+ 15 à 17 h)
+X-WR-TIMEZONE:America/Toronto
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:votre-transmission-d-entreprise-se-prepare-aujourd-hui-2027-02-24@infop
+ mequebec.com
+DTSTAMP:20270101T120000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Votre transmission d'entreprise se prépare aujourd'hui (13 h 15 à
+  17 h)
+LOCATION:1228\, rue Nobel\, Boucherville
+DESCRIPTION:Heures : 13 h 15 à 17 h\nAprès-midi sur la préparation du tr
+ ansfert d'une entreprise. Demandez à l'organisateur si les non-membres pe
+ uvent s'inscrire.\nOrganisateur : EntreChefs PME\nhttps://zonemembre.entre
+ chefspme.com/events/315269
+URL:https://zonemembre.entrechefspme.com/events/315269
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

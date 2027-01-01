@@ -60,9 +60,13 @@ def read_md(path):
     if not m:
         sys.exit(f"ERREUR : front matter manquant dans {path}")
     meta = yaml.safe_load(m.group(1)) or {}
+    if re.search(r"^ {1,3}[-*+] ", m.group(2), re.M):  # sinon la sous-puce s'affiche au même niveau que sa puce
+        sys.exit(f"ERREUR : {path.name} — une sous-puce doit être décalée de 4 espaces")
     md = markdown.Markdown(extensions=["tables", "attr_list", "sane_lists", "toc"],
                            extension_configs={"toc": {"slugify": lambda v, sep: slugify(v)}})
     body = responsive_tables(md.convert(m.group(2)))
+    if re.search(r"<p>\s*\|", body):  # ligne de tableau isolée par une ligne vide
+        sys.exit(f"ERREUR : {path.name} — tableau brisé (ligne vide au milieu ou en-tête manquant)")
     meta["toc"] = [(t["id"], t["name"]) for t in md.toc_tokens if t["level"] == 2]
     return meta, body
 
@@ -76,20 +80,24 @@ def responsive_tables(h):
     """Tableaux lisibles sur téléphone : en fiches si les cellules sont longues, sinon défilement horizontal."""
     def one(m):
         t = m.group(0)
+        h2 = re.findall(r"<h[23][^>]*>(.*?)</h[23]>", h[:m.start()], re.S)
+        nom = esc(html.unescape(re.sub(r"<[^>]+>", "", h2[-1]))) if h2 else "Tableau"
         heads = [re.sub(r"<[^>]+>", "", x).strip() for x in re.findall(r"<th[^>]*>(.*?)</th>", t, re.S)]
         cells = [re.sub(r"<[^>]+>", "", x) for x in re.findall(r"<td[^>]*>(.*?)</td>", t, re.S)]
         long_cells = cells and sum(map(len, cells)) / len(cells) > 22
-        if len(heads) < 3 or (len(heads) == 3 and not long_cells):
-            return f'<div class="tw" tabindex="0" role="region" aria-label="Tableau">{t}</div>' if len(heads) > 2 else t
+        if (len(heads) == 2 and not long_cells) or 'class="tot"' in t:
+            return t
+        if len(heads) == 3 and not long_cells:
+            return f'<div class="tw" tabindex="0" role="region" aria-label="Tableau : {nom}">{t}</div>'
 
         def row(r):
             it = iter(heads)
             return re.sub(r"<td([^>]*)>(.*?)</td>",
                           lambda c: f'<td role="cell" data-label="{nbsp(next(it, ""))}"{c.group(1)}><div>{c.group(2)}</div></td>',
-                          r.group(0), flags=re.S).replace("<tr>", '<tr role="row">')
+                          r.group(0), flags=re.S).replace("<tr>", '<tr role="row">').replace('role="cell"', 'role="rowheader"', 1)
         t = re.sub(r"<tr>.*?</tr>", row, t, flags=re.S)
         t = t.replace("<th>", '<th role="columnheader" scope="col">')
-        return t.replace("<table>", '<table class="tc" role="table">', 1)
+        return t.replace("<table>", f'<table class="tc{" t2" if len(heads) == 2 else ""}" role="table">', 1)
     return re.sub(r"<table>.*?</table>", one, h, flags=re.S)
 
 
@@ -108,6 +116,22 @@ def nbsp(h):
     return "".join(x if x.startswith("<") else fix(x) for x in parts)
 
 
+def contacts(h):
+    """Rend cliquables les numéros de téléphone et les courriels du texte (jamais dans un lien, un bouton ou un script)."""
+    def fix(t):
+        t = re.sub(r"(?<![\w-])(1)[ \u00a0-](\d{3})[ \u00a0-](\d{3})-(\d{4})(?![\w-])",
+                   lambda m: f'<a class="nw" href="tel:+{"".join(m.groups())}">1{NB}{m[2]}{NB}{m[3]}\u2011{m[4]}</a>', t)
+        return re.sub(r"([\w.+-]+@)([\w-]+(?:\.[\w-]+)+)", r'<a href="mailto:\1\2"><span class="em">\1</span><wbr><span class="em">\2</span></a>', t)
+    out, dans = [], 0
+    for x in re.split(r"(<script.*?</script>|<[^>]+>)", h, flags=re.S):
+        if x.startswith("<"):
+            dans += bool(re.match(r"<(a|button|code)\b", x)) - bool(re.match(r"</(a|button|code)\b", x))
+            out.append(x)
+        else:
+            out.append(x if dans else fix(x))
+    return "".join(out)
+
+
 def esc(s):
     return html.escape(str(s), quote=True)
 
@@ -120,13 +144,13 @@ CSS = """
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
 body{margin:0;font:17px/1.65 var(--sans);color:var(--ink);background:var(--paper);overflow-wrap:break-word}
 a{color:var(--navy-2);text-underline-offset:2px}a:hover{color:var(--gold-ink)}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:2px}
+:focus-visible{outline:3px solid var(--gold-ink);outline-offset:2px;border-radius:2px}
 .skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;z-index:9;background:#fff;padding:8px 14px}
-h1,h2,h3,.brand{font-family:var(--serif);text-wrap:pretty}
+h1,h2,h3,.brand{font-family:var(--serif);text-wrap:pretty}.nw{white-space:nowrap}.em{display:inline-block;max-width:100%;overflow-wrap:anywhere}
 .wrap{max-width:780px;margin:0 auto;padding:0 20px}
 .topbar{background:var(--navy);color:#cfd8e3;font-size:13px}.topbar .wrap{padding-top:6px;padding-bottom:6px;display:flex;justify-content:space-between;gap:12px}
-header.site{border-bottom:3px double var(--navy)}
-header.site .wrap{text-align:center;padding-top:22px}
+.site-h{border-bottom:3px double var(--navy)}
+.site-h .wrap{text-align:center;padding-top:22px}
 .brand{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:38px;line-height:1;color:var(--navy);text-decoration:none;letter-spacing:-.02em}.brand b{font-weight:inherit}.brand span{color:var(--gold)}.flag{height:.8em;width:auto;flex:none;box-shadow:0 0 0 1px rgba(15,42,74,.25)}
 .tag{margin:6px 0 14px;color:var(--muted);font:italic 14px var(--serif)}
 nav.main{display:flex;justify-content:center;flex-wrap:wrap;gap:0 22px;border-top:1px solid var(--line);padding:5px 0}
@@ -136,7 +160,7 @@ h1{font-size:34px;line-height:1.18;letter-spacing:-.01em;margin:.15em 0 .45em;co
 h2{font-size:24px;line-height:1.3;margin:1.8em 0 .5em;color:var(--navy)}h3{font-size:20px;line-height:1.35;margin:1.5em 0 .4em}
 .lead{font-size:18px;color:#333}
 .meta{color:var(--muted);font-size:14px;margin:0 0 12px}
-.kicker{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--gold-ink);text-decoration:none}a.kicker:hover{text-decoration:underline}
+.kicker{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--gold-ink);text-decoration:none}a.kicker{padding:4px 0}a.kicker:hover{text-decoration:underline}
 .section-title{font:800 13px var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--navy);border-bottom:2px solid var(--navy);padding-bottom:8px;margin:44px 0 4px}.lead+.section-title{margin-top:28px}
 .deadline{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:13px;line-height:1.5;padding:3px 10px;border-radius:2px}.deadline.done{background:#e7eaef;color:#4a525d}
 .left{font-weight:700;color:var(--gold-ink)}.left.soon{color:#b42318}.deadline .left,.deadline .left.soon{color:#fff}
@@ -154,7 +178,7 @@ ul.list p{margin:0;color:var(--muted);font-size:15px;line-height:1.55}ul.list .m
 .dl li{display:grid;grid-template-columns:74px 1fr;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
 .dl .day{text-align:center;border:2px solid var(--navy);border-radius:2px;line-height:1.1;padding:6px 0}
 .dl .day b{display:block;font-family:var(--serif);font-size:28px;color:var(--navy)}.dl .day small{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.dl a.t{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--ink);text-decoration:none;line-height:1.3}.dl a.t:hover{color:var(--navy-2);text-decoration:underline}.dl p{margin:3px 0 0;font-size:14px;color:var(--muted)}
+.dl a.t{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--ink);text-decoration:none;line-height:1.3}.dl a.t:hover{color:var(--navy-2);text-decoration:underline}.dl p{margin:3px 0 0;font-size:14px;color:var(--muted)}.dl .nt{color:#734c00;font-weight:600}.nt{color:#734c00}[hidden]{display:none!important}
 .cards{list-style:none;padding:0;margin:16px 0;display:grid;grid-template-columns:1fr 1fr;gap:14px}.cards li{border:1px solid var(--line);border-top:3px solid var(--navy);padding:14px 16px;position:relative}.cards li:hover{border-top-color:var(--gold);background:var(--soft)}
 .cards a{font-family:var(--serif);font-size:18px;font-weight:700;line-height:1.3;color:var(--navy);text-decoration:none}.cards a::after{content:"";position:absolute;inset:0}.cards p{margin:6px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
 .arch{list-style:none;padding:0;margin:0}.arch li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);line-height:1.45}.arch time{color:var(--muted);font-size:14px;padding-top:2px}
@@ -162,22 +186,29 @@ ul.list p{margin:0;color:var(--muted);font-size:15px;line-height:1.55}ul.list .m
 .more{display:inline-block;padding:6px 0;font-size:15px;font-weight:700;text-decoration:none}.more:hover{text-decoration:underline}
 footer.site{border-top:3px double var(--navy);background:var(--soft);color:var(--muted);font-size:14px;padding:28px 0 36px}
 footer.site a{color:var(--navy-2);text-decoration:none}footer.site a:hover{text-decoration:underline}
-.fcols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:24px;margin:18px 0}.fcols b{display:block;color:var(--navy);font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}.fcols a{display:block;padding:4px 0}
+.fcols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:24px;margin:18px 0}.fcols b{display:block;color:var(--navy);font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}.fcols a{display:block;padding:4px 0}.fil{font-size:14px;margin:0 0 6px;color:var(--muted)}.fil a{display:inline-block;padding:3px 0}.fil .kicker{font-size:12px}
 .flag-f{height:18px;width:auto;vertical-align:-3px;margin-right:8px;box-shadow:0 0 0 1px rgba(15,42,74,.25)}
 @media(max-width:640px){
-.topbar span:last-child,.tag{display:none}body{font-size:16px}main{padding-top:24px}.lead{font-size:16px}h1{font-size:27px}h1.home{font-size:25px}h2{font-size:22px}
-header.site .wrap{padding-top:18px}.brand{font-size:30px;gap:9px;margin-bottom:14px}nav.main{gap:0 16px}nav.main a{font-size:12px;letter-spacing:.03em;padding-top:8px}
+.topbar span:first-child,.tag{display:none}.topbar .wrap{justify-content:center}body{font-size:16px}main{padding-top:24px}.lead{font-size:16px}h1{font-size:27px}h1.home{font-size:25px}h2{font-size:22px}
+.site-h .wrap{padding-top:18px}.brand{font-size:30px;gap:9px;margin-bottom:14px}nav.main{gap:0 14px;justify-content:space-evenly}nav.main a{font-size:12.5px;letter-spacing:0;padding:10px 1px 8px}
 .dl li{grid-template-columns:60px 1fr;gap:12px;align-items:start}.dl .day b{font-size:22px}.dl a.t{font-size:17px}ul.list h2,ul.list h3{font-size:19px}
 .toc ol{columns:1}.cards{grid-template-columns:1fr}.fcols{grid-template-columns:1fr 1fr}.fcols div:first-child{grid-column:1/-1}.fcols a{padding:6px 0}.arch li{grid-template-columns:1fr;gap:0}
 .tc,.tc tbody,.tc tr,.tc td{display:block;border:0}.tc thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .tc tr{border:1px solid var(--line);border-top:3px solid var(--navy);margin-bottom:14px}.tc td{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding:8px 12px;border-bottom:1px solid var(--line)}.tc td:last-child{border-bottom:0}
-.tc td::before{content:attr(data-label);font-size:13px;font-weight:700;color:var(--muted)}.tc td:first-child{display:block;background:var(--soft);font-weight:700}.tc td:first-child::before{content:none}
+.tc td::before{content:attr(data-label);font-size:13px;font-weight:700;color:var(--muted)}.tc td:first-child{display:block;background:var(--soft);font-weight:700}.tc td:first-child::before{content:none}.t2 td{display:block}.t2 td::before{content:none}
+@supports (content:"a"/""){.tc td::before{content:attr(data-label)/""}.tc td:first-child::before,.t2 td::before{content:none}}
+th,td{overflow-wrap:anywhere;hyphens:auto}.tw th,.tw td{overflow-wrap:normal;hyphens:manual}
 }
-@media print{.topbar,nav.main,footer.site,.rel,.toc{display:none}body{font-size:12pt}}
+@media(max-width:300px){.fcols{grid-template-columns:1fr}}
+@media(forced-colors:active){nav.main a:not([aria-current]){border-color:Canvas}}
+@media print{.topbar,nav.main,footer.site,.rel,.toc,.box,.hook,.skip,.fil{display:none}body{font-size:10.5pt;line-height:1.45}main{padding:12px 0}h1{font-size:20pt}h2{font-size:14pt}h1,h2,h3{break-after:avoid}tr,li,.retenir{break-inside:avoid}.wrap{max-width:none}
+.sources a::after,.src a::after{content:" (" attr(href) ")";font-size:8.5pt;overflow-wrap:anywhere}}
 """
+# Tailles de texte en rem : la page suit la taille de police choisie dans le navigateur ou le téléphone.
+en_rem = lambda css: re.sub(r"(font-size:|font:[^;}]*?)([\d.]+)px", lambda m: f"{m[1]}{float(m[2]) / 16:g}rem", css)
 
 # Compte à rebours en jours de calendrier, à l'heure de Montréal (0 = dernier jour)
-COUNTDOWN = """<script>(function(){var t=Date.parse(new Date().toLocaleDateString('sv-SE',{timeZone:'America/Toronto'}));document.querySelectorAll('[data-deadline]').forEach(function(e){var n=Math.round((Date.parse(e.dataset.deadline)-t)/864e5),m=e.dataset.mot||'il reste',f=e.dataset.fin;e.textContent=' · '+(n<0?(f&&Date.parse(f)>=t?'en cours':'terminé'):n===0?"c'est aujourd'hui":n===1?m+' 1 jour':m+' '+n+' jours');if(n<=7&&!f)e.classList.add('soon')})})()</script>"""
+COUNTDOWN = """<script>(function(){var t=Date.parse(new Date().toLocaleDateString('sv-SE',{timeZone:'America/Toronto'}));document.querySelectorAll('[data-deadline]').forEach(function(e){var n=Math.round((Date.parse(e.dataset.deadline)-t)/864e5),m=e.dataset.mot||'il reste',f=e.dataset.fin;e.textContent=' · '+(n<0?(f&&Date.parse(f)>=t?'en cours':'terminé'):n===0?(f?"c'est aujourd'hui":"dernier jour aujourd'hui"):n===1?(f?'demain':'dernier jour demain'):m+' '+n+' jours');if(n>=0&&n<=7&&!f)e.classList.add('soon')});document.querySelectorAll('[data-passe]').forEach(function(e){if(Date.parse(e.dataset.passe)<t)e.hidden=true});document.querySelectorAll('.ev').forEach(function(u){if(!u.querySelector('li:not([hidden])')){u.hidden=true;if(u.previousElementSibling&&u.previousElementSibling.tagName==='H2')u.previousElementSibling.hidden=true}});document.querySelectorAll('.deadline[data-fin-le]').forEach(function(e){if(Date.parse(e.dataset.finLe)<t){e.className='deadline done';e.textContent='Terminé depuis le '+e.dataset.txt}})})()</script>"""
 
 GUIDES = []  # rempli par build() avant l'écriture des pages
 
@@ -225,25 +256,25 @@ def layout(title, description, path, body, *, schema=None, og_type="website", no
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#0f2a4a">
-<style>{CSS}{outils.CSS_BASE}{css}</style>
+<style>{en_rem(CSS + outils.CSS_BASE + css)}</style>
 {schema_tag}
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<div class="topbar"><div class="wrap"><span>Subventions · Programmes d'aide · Dates limites</span><span>Sources officielles vérifiées</span></div></div>
-<header class="site"><div class="wrap">
+<header><div class="topbar"><div class="wrap"><span>Subventions · Programmes d'aide · Dates limites</span><span>Sources officielles vérifiées</span></div></div>
+<div class="site-h"><div class="wrap">
 <a class="brand" href="/">{FLAG}<b>InfoPME<span> Québec</span></b></a>
 <p class="tag">{esc(CONFIG['tagline'])}</p>
 <nav class="main" aria-label="Navigation principale">{nav}</nav>
-</div></header>
+</div></div></header>
 <main id="contenu"><div class="wrap">
-{nbsp(body)}
+{contacts(nbsp(body))}
 </div></main>
 <footer class="site"><div class="wrap">
-<p>{FLAG_FOOT}<strong>{esc(CONFIG['name'])}</strong> — {esc(CONFIG['tagline'])}</p>
+<p>{FLAG_FOOT}<a href="/"><strong>{esc(CONFIG['name'])}</strong></a> — {esc(CONFIG['tagline'])}</p>
 <div class="fcols"><div><b>Guides</b>{fguides}<a href="/guides/">Tous les guides</a></div>
 <div><b>Outils gratuits</b>{ftools}<b style="margin-top:16px">Rubriques</b><a href="/calendrier/">Dates limites</a><a href="/nouvelles/">Toutes les nouvelles</a>{fcats}</div>
-<div><b>Le site</b><a href="/a-propos/">À propos</a><a href="/politique-editoriale/">Politique éditoriale</a><a href="/corrections/">Corrections et contact</a><a href="/feed.xml">Fil RSS</a></div></div>
+<div><b>Le site</b><a href="/">Accueil</a><a href="/sigles-programmes-aide-pme-quebec/">Sigles et mots à connaître</a><a href="/a-propos/">À propos</a><a href="/politique-editoriale/">Politique éditoriale</a><a href="/corrections/">Corrections et contact</a><a href="/feed.xml">Fil RSS</a><a href="#contenu">Haut de la page ↑</a></div></div>
 <p>Information générale seulement. Vérifiez toujours les conditions auprès de l'organisme responsable avant de déposer une demande.</p>
 </div></footer>
 {script}{js}
@@ -350,13 +381,34 @@ def cat(slug):
     return next(c for c in CONFIG["categories"] if c["slug"] == slug)
 
 
-def badge(a):
-    """Pastille de date limite : en gris une fois la date passée."""
+def badge(a, note=True):
+    """Pastille de date limite : en gris une fois la date passée. `deadline_note` : réserve affichée à côté de la date."""
     if not a.get("deadline"):
         return ""
+    d = fr_date(a["deadline"])
     if a["deadline"] < TODAY:
-        return f'<span class="deadline done">Terminé depuis le {fr_date(a["deadline"])}</span>'
-    return f'<span class="deadline">Date limite : {fr_date(a["deadline"])}<span class="left" data-deadline="{a["deadline"]}"></span></span>'
+        return f'<span class="deadline done">Terminé depuis le {d}</span>'
+    n = f' <span class="nt">{esc(a["deadline_note"])}</span>' if note and a.get("deadline_note") else ""
+    return f'<span class="deadline" data-fin-le="{a["deadline"]}" data-txt="{d}">Date limite : {d}<span class="left" data-deadline="{a["deadline"]}"></span></span>{n}'
+
+
+def item_echeance(x):
+    """Entrée d'agenda d'une échéance."""
+    return {"uid": x["uid"], "debut": x["date"], "fin": x["date"], "titre": x["agenda"], "lieu": "", "url": BASE + x["path"], "maj": x["maj"],
+            "details": "\n".join(y for y in (f"À savoir : {x['note']}." if x["note"] else "", f"Pour : {x['pour']}." if x["pour"] else "", BASE + x["path"]) if y)}
+
+
+def echeances(arts, pages):
+    """Dates limites des articles + échéances de data/echeances.yml, de la plus proche à la plus lointaine."""
+    by = {x["path"].strip("/"): x for x in arts + pages}
+    L = [dict(uid=a["slug"], date=a["deadline"], titre=a["court"], agenda="Date limite : " + a["court"], path=a["path"], maj=a["updated"],
+              pour=a.get("pour", ""), note=a.get("deadline_note", "")) for a in arts if a.get("deadline")]
+    for e in yaml.safe_load((ROOT / "data" / "echeances.yml").read_text(encoding="utf-8")) or []:
+        if e["page"] not in by:
+            sys.exit(f"ERREUR : data/echeances.yml — page inconnue {e['page']}")
+        L.append(dict(uid=f"{e['date']}-{slugify(e['titre'])[:60]}", date=e["date"], titre=e["titre"], agenda=e["titre"], path=by[e["page"]]["path"],
+                      maj=by[e["page"]]["updated"], pour=e.get("pour", ""), note=e.get("note", "")))
+    return sorted((x for x in L if x["date"] >= TODAY), key=lambda x: x["date"])
 
 
 STOP = set("le la les de des du un une et en au aux pour par sur dans d l à a qu que qui est ce ne pas plus jusqu ou avec entreprise "
@@ -383,10 +435,19 @@ def related_articles(a, arts, n=4):
     return sorted((x for x in arts if x["slug"] != a["slug"]), key=score, reverse=True)[:n]
 
 
+def choisis(a, arts):
+    """Champ facultatif `lies` : liens connexes choisis à la main (slugs d'articles ou de guides)."""
+    by = {x["path"].strip("/"): x for x in arts + GUIDES}
+    if [x for x in a.get("lies") or [] if x not in by]:
+        sys.exit(f"ERREUR : {a['path']} — page inconnue dans `lies`")
+    return [by[x] for x in a.get("lies") or []]
+
+
 def rel_block(a, arts):
     """Guides qui citent l'article (sinon guides de la même catégorie), puis articles proches."""
     guides = [g for g in GUIDES if g["path"] != a["path"] and f'href="{a["path"]}"' in g["body"]]
-    guides += [g for g in GUIDES if g not in guides and g["path"] != a["path"] and g["category"] == a["category"]]
+    guides = [g for g in guides if g not in arts]
+    guides += [g for g in GUIDES if g not in guides and g not in arts and g["path"] != a["path"] and g["category"] == a["category"]]
     out = '<nav class="rel" aria-label="À lire aussi">'
     if guides:
         out += "<h2>Guides pratiques</h2><ul>" + "".join(f'<li><a href="{g["path"]}">{esc(g["court"])}</a></li>' for g in guides[:3]) + "</ul>"
@@ -395,19 +456,28 @@ def rel_block(a, arts):
     return out + "</nav>"
 
 
+def bloc_retenir(L):
+    items = "".join(f"<li>{markdown.markdown(x)[3:-4]}</li>" for x in L)
+    return f'<aside class="retenir"><h2>Ce qu\'il faut retenir</h2><ul>{items}</ul></aside>'
+
+
 def article_page(a, arts):
     c = cat(a["category"])
     retenir = ""
     if a.get("retenir"):
-        items = "".join(f"<li>{markdown.markdown(x)[3:-4]}</li>" for x in a["retenir"])
-        retenir = f'<aside class="retenir"><h2>Ce qu\'il faut retenir</h2><ul>{items}</ul></aside>'
+        retenir = bloc_retenir(a["retenir"])
     upd = f" · Mis à jour le <time datetime=\"{a['updated']}\">{fr_date(a['updated'])}</time>" if a["updated"] != a["date"] else ""
     dl = f"<p>{badge(a)}</p>" if a.get("deadline") else ""
+    if a.get("deadline") and a["deadline"] >= TODAY:
+        dl += outils.liens_agenda(item_echeance(dict(uid=a["slug"], date=a["deadline"], agenda="Date limite : " + a["court"], path=a["path"], maj=a["updated"],
+                                                     pour=a.get("pour", ""), note=a.get("deadline_note", ""))))
+    avis = ("Information générale, pas un avis juridique ou fiscal. Vérifiez la règle auprès de l'organisme responsable." if a["category"] in ("regles", "fiscalite")
+            else "Information à titre indicatif. Vérifiez les conditions auprès de l'organisme responsable avant de déposer une demande.")
     srcs = "".join(
         f'<li><a href="{esc(s["url"])}" rel="noopener">{esc(s["name"])}</a></li>' for s in a["sources"]
     )
     body = f"""<article>
-<a class="kicker" href="/categorie/{c['slug']}/">{esc(c['name'])}</a>
+<p class="fil"><a href="/">Accueil</a> › <a class="kicker" href="/categorie/{c['slug']}/">{esc(c['name'])}</a></p>
 <h1>{esc(a['title'])}</h1>
 <p class="meta">Par <a href="/a-propos/">La rédaction</a> · Publié le <time datetime="{a['date']}">{fr_date(a['date'])}</time>{upd}</p>
 {dl}
@@ -416,11 +486,11 @@ def article_page(a, arts):
 <div class="sources">
 <p><strong>Sources officielles</strong> (vérifiées le {fr_date(a['verified'])}) :</p>
 <ul>{srcs}</ul>
-<p class="disclaimer">Information à titre indicatif. Vérifiez les conditions auprès de l'organisme responsable avant de déposer une demande. Une erreur? <a href="/corrections/">Signalez-la</a>.</p>
+<p class="disclaimer">{avis} Une erreur? <a href="/corrections/">Signalez-la</a>.</p>
 </div>
 </article>
 {outils.tool_box(a['category'])}
-{rel_block(a, related_articles(a, arts))}"""
+{rel_block(a, choisis(a, arts) or related_articles(a, arts))}"""
     sec = f"/categorie/{c['slug']}/"
     schema = [article_schema("NewsArticle", a, c["name"]), crumbs((c["name"], sec), (a["court"], a["path"]))]
     write(a["path"], layout(a["title"], a["description"], a["path"], body, schema=schema, og_type="article",
@@ -443,14 +513,15 @@ def fixed_page(m, arts):
     linked = [a for a in arts if f'href="{a["path"]}"' in m["body"]]
     extra = [] if len(linked) >= 4 else [a for a in arts if a["category"] == m["category"] and a not in linked][:4]
     body = f"""<article>
-<a class="kicker" href="/guides/">Guide pratique</a>
+<p class="fil"><a href="/">Accueil</a> › <a class="kicker" href="/guides/">Guides pratiques</a></p>
 <h1>{esc(m['title'])}</h1>
 <p class="meta">Par <a href="/a-propos/">La rédaction</a> · Mis à jour le <time datetime="{m['updated']}">{fr_date(m['updated'])}</time></p>
+{bloc_retenir(m["retenir"]) if m.get("retenir") else ""}
 {inner}
 <p class="disclaimer">Information à titre indicatif. Vérifiez les conditions auprès de l'organisme responsable. Une erreur? <a href="/corrections/">Signalez-la</a>.</p>
 </article>
-{outils.tool_box(m['category'])}
-{rel_block(m, extra)}"""
+{outils.tool_box(m['category'], guide=True)}
+{rel_block(m, choisis(m, arts) or extra)}"""
     schema = [article_schema("Article", m, "Guides"), crumbs(("Guides", "/guides/"), (m["court"], m["path"]))]
     write(m["path"], layout(m["title"], m["description"], m["path"], body, schema=schema, og_type="article",
                             seo_title=m.get("titre_seo"), active="/guides/"))
@@ -473,12 +544,14 @@ def list_html(arts, h="h2", kicker=True):
 MOIS_C = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
 
 
-def deadlines_html(L):
+def deadlines_html(L, agenda=False):
     return '<ul class="dl">' + "".join(
-        f'<li><div class="day" aria-hidden="true"><b>{a["deadline"].day}</b><small>{MOIS_C[a["deadline"].month-1]}</small></div>'
-        f'<div><a class="t" href="{a["path"]}">{esc(a["court"])}</a>'
-        f'<p><time datetime="{a["deadline"]}">{fr_date(a["deadline"])}</time><span class="left" data-deadline="{a["deadline"]}"></span></p></div></li>'
-        for a in L) + "</ul>"
+        f'<li data-passe="{x["date"]}"><div class="day" aria-hidden="true"><b>{x["date"].day}</b><small>{MOIS_C[x["date"].month-1]}</small></div>'
+        f'<div><a class="t" href="{x["path"]}">{esc(x["titre"])}</a>'
+        f'<p><time datetime="{x["date"]}">{fr_date(x["date"])}</time><span class="left" data-deadline="{x["date"]}"></span></p>'
+        + (f'<p class="nt">{esc(x["note"])}</p>' if x["note"] else "") + (f'<p>Pour : {esc(x["pour"])}</p>' if x["pour"] else "")
+        + (outils.liens_agenda(item_echeance(x)) if agenda else "") + "</div></li>"
+        for x in L) + "</ul>"
 
 
 def cards_html(guides):
@@ -510,15 +583,15 @@ def build():
     for m in pages:
         fixed_page(m, arts)
 
-    future = sorted([a for a in arts if a.get("deadline") and a["deadline"] >= today], key=lambda a: a["deadline"])
+    future = echeances(arts, GUIDES)
     past = sorted([a for a in arts if a.get("deadline") and a["deadline"] < today], key=lambda a: a["deadline"], reverse=True)
 
     # Accueil : dates limites d'abord, puis nouvelles, puis guides
     up_html = (deadlines_html(future[:5]) + '<a class="more" href="/calendrier/">Voir tout le calendrier →</a>'
                if future else "<p>Aucune date limite à venir pour le moment.</p>")
     home = f"""<h1 class="home">Les subventions et programmes d'aide pour les PME du Québec, avant la date limite</h1>
-<p class="lead">{esc(CONFIG['intro'])}</p>
 {outils.chips_home()}
+<p class="meta" style="margin:16px 0 0;font-size:15px">{esc(CONFIG['intro'])}</p>
 <h2 class="section-title">Prochaines dates limites</h2>
 {up_html}
 <h2 class="section-title">Outils gratuits</h2>
@@ -536,7 +609,7 @@ def build():
     # Catégories (une catégorie sans article n'a pas de page)
     cats = [c for c in CONFIG["categories"] if any(a["category"] == c["slug"] for a in arts)]
     for c in cats:
-        items = [a for a in arts if a["category"] == c["slug"]]
+        items = [a for a in arts if a["category"] == c["slug"] or c["slug"] in (a.get("aussi") or [])]  # `aussi` : autres rubriques
         gs = [g for g in GUIDES if g["category"] == c["slug"]]
         path = f"/categorie/{c['slug']}/"
         body = f"<h1>{esc(c['name'])}</h1><p class=\"lead\">{esc(c['description'])}</p>" + (
@@ -564,16 +637,16 @@ def build():
                                 schema=collection_schema("Toutes les nouvelles", nd, "/nouvelles/", arts)))
 
     # Calendrier des dates limites : aussi la page « calendrier des subventions [année] »
-    year = future[0]["deadline"].year if future else today.year
+    year = future[0]["date"].year if future else today.year
     cd = f"Calendrier {year} des subventions et programmes d'aide pour les PME du Québec : toutes les prochaines dates limites de dépôt, de la plus proche à la plus lointaine."
-    cal_upd = newest(future + past) or today
+    cal_upd = max([x["maj"] for x in future] + [a["updated"] for a in past], default=today)
     cal = (f"<h1>Calendrier {year} des dates limites pour les PME du Québec</h1>"
            f'<p class="meta">Mis à jour le <time datetime="{cal_upd}">{fr_date(cal_upd)}</time></p>'
            f'<p class="lead">Les prochaines dates limites des subventions, programmes d\'aide et appels de projets couverts par InfoPME Québec, '
            f"de la plus proche à la plus lointaine.</p>"
            + '<h2 class="section-title">À venir</h2>'
-           + (deadlines_html(future) if future else "<p>Aucune date limite à venir pour le moment.</p>")
-           + outils.agenda_box("dates-limites.ics", "ces dates limites")
+           + (deadlines_html(future, agenda=True) if future else "<p>Aucune date limite à venir pour le moment.</p>")
+           + outils.agenda_box("dates-limites.ics", "toutes ces dates")
            + '<h2 class="section-title">Aussi utile</h2><ul>'
              '<li>Beaucoup de programmes acceptent les demandes en continu : voir le <a href="/subventions-pme-quebec/">guide des subventions pour PME</a>.</li>'
              '<li>Salons, forums et congrès : voir les <a href="/evenements-entrepreneurs-quebec/">événements pour entrepreneurs au Québec</a>.</li>'
@@ -582,10 +655,10 @@ def build():
                f'<li><time datetime="{a["deadline"]}">{fr_date(a["deadline"])}</time><a href="{a["path"]}">{esc(a["court"])}</a></li>' for a in past) + "</ul>" if past else ""))
     write("/calendrier/", layout(f"Calendrier {year} des dates limites", cd, "/calendrier/", cal,
                                  seo_title=f"Calendrier des subventions {year} pour PME : dates limites",
-                                 schema=collection_schema("Calendrier des dates limites", cd, "/calendrier/", future)))
+                                 schema=collection_schema("Calendrier des dates limites", cd, "/calendrier/", [dict(path=x["path"], court=x["titre"]) for x in future])))
 
     # Outils (outils.py, données dans data/)
-    ctx = SimpleNamespace(today=today, fr_date=fr_date, mois=MOIS, mois_c=MOIS_C, tables=responsive_tables,
+    ctx = SimpleNamespace(today=today, fr_date=fr_date, mois=MOIS, mois_c=MOIS_C, tables=responsive_tables, slugify=slugify,
                           by_slug={x["path"].strip("/"): x for x in arts + GUIDES})
     tools = [outils.trouveur(ctx), outils.calculateur(ctx), outils.evenements(ctx)]
     for o in tools:
@@ -602,11 +675,12 @@ def build():
                              schema=collection_schema("Outils gratuits", od, "/outils/", outils.OUTILS)))
 
     # Agendas à abonnement (Outlook, Apple, Google)
-    (OUT / "dates-limites.ics").write_bytes(outils.ics("InfoPME Québec : dates limites", [
-        (a["slug"], a["deadline"], a["deadline"], "Date limite : " + a["court"], "", BASE + a["path"], a["updated"]) for a in future]).encode("utf-8"))
-    (OUT / "evenements.ics").write_bytes(outils.ics("InfoPME Québec : événements", [
-        (slugify(e["nom"]) + "-" + str(e["debut"]), e["debut"], e.get("fin") or e["debut"], e["nom"],
-         ", ".join(x for x in (e.get("lieu"), e["ville"]) if x), e["url"], e["verifie"]) for e in outils.evenements_a_venir(ctx)[0]]).encode("utf-8"))
+    ech, evs = [item_echeance(x) for x in future], [outils.item_evenement(e, ctx) for e in outils.evenements_a_venir(ctx)[0]]
+    (OUT / "dates-limites.ics").write_bytes(outils.ics("InfoPME Québec : dates limites", ech))
+    (OUT / "evenements.ics").write_bytes(outils.ics("InfoPME Québec : événements", evs))
+    (OUT / "agenda").mkdir()
+    for it in ech + evs:  # une date à la fois (iPhone, Mac, Outlook)
+        (OUT / "agenda" / f"{it['uid']}.ics").write_bytes(outils.ics(it["titre"], [it]))
 
     write("/404.html", layout("Page introuvable", "Cette page n'existe pas ou a été déplacée.", "/404.html",
                               '<h1>Page introuvable</h1><p class="lead">Cette page n\'existe pas ou a été déplacée. Ces pages pourraient vous aider :</p>'

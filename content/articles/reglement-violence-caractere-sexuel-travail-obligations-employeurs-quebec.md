@@ -3,7 +3,10 @@ title: "Violence à caractère sexuel au travail : les nouvelles obligations des
 titre_seo: "Règlement violence sexuelle au travail : obligations mai 2027"
 description: "Dès le 27 mai 2027, tout employeur du Québec doit informer son personnel par écrit, prévoir une procédure de plainte et désigner un responsable."
 date: 2026-12-17
+updated: 2027-01-01
 category: regles
+aussi: [emploi]
+lies: [cotisations-employeur-quebec, salaire-minimum-quebec, calendrier-fiscal-pme-quebec]
 verified: 2026-12-17
 retenir:
   - "Le nouveau règlement vise **tout employeur**, sans seuil de taille : une PME de quelques employés est concernée."
@@ -17,7 +20,7 @@ sources:
   - name: "CNESST — Violence à caractère sexuel en milieu de travail"
     url: "https://www.cnesst.gouv.qc.ca/fr/prevention-securite/identifier-corriger-risques/liste-informations-prevention/violence-caractere-sexuel-en-milieu-travail"
 ---
-Tous les employeurs du Québec auront de nouvelles obligations pour prévenir la violence à caractère sexuel au travail à partir du **27 mai 2027**. Une deuxième étape, la formation obligatoire de tout le personnel, suivra le **27 mai 2028**. Le règlement a été publié à la Gazette officielle du Québec le 27 mai 2026 : les PME ont donc un peu plus de cinq mois pour se préparer à la première échéance.
+Tous les employeurs du Québec auront de nouvelles obligations pour prévenir la violence à caractère sexuel au travail à partir du **27 mai 2027**. Une deuxième étape, la formation obligatoire de tout le personnel, suivra le **27 mai 2028**. Le règlement a été publié à la Gazette officielle du Québec le 27 mai 2026 : les PME ont jusqu'au printemps pour se préparer à la première échéance.
 
 ## Quels employeurs sont visés?
 

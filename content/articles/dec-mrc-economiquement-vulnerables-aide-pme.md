@@ -3,11 +3,12 @@ title: "MRC économiquement vulnérables : DEC finance jusqu'à 75 % des projets
 titre_seo: "MRC vulnérables : DEC finance jusqu'à 75 % des projets des PME"
 description: "Appui ciblé de DEC aux MRC économiquement vulnérables : aide sans intérêt jusqu'à 75 % pour les PME de 8 territoires du Québec. Demandes acceptées en continu."
 date: 2026-11-25
+updated: 2027-01-01
 category: subventions
 verified: 2026-11-25
 retenir:
   - "L'**Appui ciblé aux MRC économiquement vulnérables du Québec** de DEC est **ouvert** : DEC accepte les demandes. C'est une initiative temporaire de trois ans (2024-2027)."
-  - "Il vise **8 territoires** : Golfe-du-Saint-Laurent, Avignon, La Haute-Gaspésie, Rocher-Percé, La Tuque, Kativik, Pontiac et La Vallée-de-la-Gatineau."
+  - "Il vise **8 territoires** : Golfe-du-Saint-Laurent, Avignon, La Haute-Gaspésie, Rocher-Percé, La Tuque, Kativik, Pontiac et La Vallée-de-la-Gatineau (région de Maniwaki, pas la ville de Gatineau)."
   - "Pour une PME : aide pouvant aller jusqu'à **75 % des coûts autorisés**, généralement **remboursable, sans intérêt et sans garantie**, avec remboursements à compter de **deux ans après la fin du projet**."
   - "À titre exceptionnel, une **aide non remboursable inférieure à 100 000 $** pourrait être considérée pour une PME, si certaines conditions sont remplies."
   - "Exemples d'activités admissibles : hébergement et attraits touristiques, première transformation (agroalimentaire, pêches, forêt, mines) **même non innovante**, services ou commerces jugés essentiels parce qu'ils créent ou maintiennent des emplois."
@@ -18,7 +19,7 @@ sources:
     url: "https://www.canada.ca/fr/developpement-economique-regions-quebec/nouvelles/2024/08/une-nouvelle-approche-de-financement-sur-mesure-pour-les-mrc-economiquement-vulnerables-du-quebec.html"
 ---
 
-Une PME située dans l'une des huit MRC que Développement économique Canada pour les régions du Québec (DEC) juge économiquement vulnérables peut obtenir une aide couvrant jusqu'à **75 %** des coûts de son projet, généralement remboursable sans intérêt. L'**Appui ciblé aux MRC économiquement vulnérables du Québec** est ouvert et accepte les demandes en continu. Il assouplit, pour ces territoires, les conditions habituelles de DEC.
+Développement économique Canada pour les régions du Québec (DEC) juge huit territoires économiquement vulnérables. Une PME qui a un projet dans l'un d'eux peut obtenir jusqu'à **75 %** de ses coûts. En général, cette aide se rembourse, mais sans intérêt. L'**Appui ciblé aux MRC économiquement vulnérables du Québec** est ouvert et accepte les demandes en continu. Il assouplit, pour ces territoires, les conditions habituelles de DEC.
 
 ## Quels territoires sont visés?
 
@@ -30,13 +31,19 @@ DEC désigne ces MRC à l'aide de son indice de développement économique (IDE)
 | Gaspésie–Îles-de-la-Madeleine | MRC Avignon, MRC de La Haute-Gaspésie, MRC du Rocher-Percé |
 | Mauricie | MRC La Tuque |
 | Nord-du-Québec | Administration régionale Kativik |
-| Outaouais | MRC de Pontiac, MRC de La Vallée-de-la-Gatineau |
+| Outaouais | MRC de Pontiac, MRC de La Vallée-de-la-Gatineau (région de Maniwaki, pas la ville de Gatineau) |
 
 Selon DEC, ces assouplissements s'ajoutent à ceux que l'Agence offre déjà aux **75 MRC** du Québec qu'elle considère comme ayant un faible potentiel de croissance. Les huit territoires ci-dessus sont, parmi ces 75 MRC, les plus vulnérables économiquement.
 
 ## Qui est admissible?
 
-La page cite les clientèles suivantes : les PME, les organismes à but non lucratif (y compris ceux de l'écosystème d'affaires ou qui offrent des services aux entreprises), les regroupements d'entreprises, les coopératives, les cégeps et universités, ainsi que les municipalités et les organismes municipaux de développement économique.
+Peuvent faire une demande :
+
+- les PME;
+- les organismes à but non lucratif, dont ceux qui offrent des services aux entreprises;
+- les regroupements d'entreprises et les coopératives;
+- les cégeps et les universités;
+- les municipalités et leurs organismes de développement économique.
 
 La page ne définit pas la PME par un nombre d'employés ou un chiffre d'affaires.
 
