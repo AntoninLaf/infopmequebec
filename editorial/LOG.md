@@ -456,3 +456,12 @@
 - Veille par recherche : salaire minimum 2027 (aucune annonce officielle), DEC (rien de nouveau), Fonds régional de transformation alimentaire (aucune page officielle dans les résultats, seulement un site tiers; article inchangé).
 - IndexNow : workflows du 30 déc. réussis (dernier IndexNow 52753671939). Celui de ce push à vérifier au prochain passage.
 
+
+## 2027-01-01 (avec Antonin) — export Search Console de décembre
+- Export reçu et enregistré (editorial/gsc/2027-01-01/); bilan dans RAPPORTS.md, priorités dans PLAN.md, leçon ajoutée à CLAUDE.md.
+- /commission-dastous-…/ : définition en tête, sous-titres en questions, nouveau titre; pages Québec.ca relues (mises à jour le 15 et le 18 déc. 2026), toujours aucune date de fin.
+- /cotisations-employeur-quebec/ : CNESST ajoutée (maximum assurable 106 000 $, hebdomadaire 2 032,99 $, page CNESST; taux moyen 1,71 $, communiqué du 16 juin 2026); calcul des charges sociales pour trois salaires (40 000 $, 60 000 $, 90 000 $) à partir des taux officiels; sous-titres avec sigle et année.
+- /salaire-minimum-quebec/ : tableau par semaine, mois et année (calcul à 16,60 $); aucun taux 2027 annoncé au 1er janvier.
+- /calendrier-fiscal-pme-quebec/ : date de la Déclaration des salaires confirmée par le guide 2026 de la CNESST (avant le 15 mars 2027; pénalité de 25 $ à 2 500 $). Le PDF garde l'ancien nom de fichier (guide-declaration-salaires2025.pdf).
+- /ce-qui-change-1er-janvier-pme-quebec/ : CNESST ajoutée.
+- Titres de recherche seulement : TVQ, impôt des PME, PSCE.

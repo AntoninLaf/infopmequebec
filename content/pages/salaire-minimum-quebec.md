@@ -1,13 +1,13 @@
 ---
-title: "Salaire minimum au Québec : taux actuel (16,60 $), pourboire, hausse de 2027 et historique depuis 2018"
-titre_seo: "Salaire minimum au Québec : 16,60 $ l'heure, hausse de 2027"
-description: "Salaire minimum au Québec : 16,60 $ l'heure, 13,30 $ au pourboire. Hausse du 1er mai 2027 : ce qu'on sait. Exceptions, historique depuis 2018, coût pour l'employeur."
+title: "Salaire minimum au Québec en 2027 : taux actuel (16,60 $), prochaine hausse, salaire annuel et historique"
+titre_seo: "Salaire minimum au Québec en 2027 : taux actuel et hausse"
+description: "Salaire minimum au Québec : 16,60 $ l'heure, soit 34 528 $ par an à 40 heures; 13,30 $ au pourboire. Hausse de 2027 : ce qu'on sait, historique, exceptions."
 court: "Salaire minimum au Québec"
 resume: "Taux en vigueur, pourboire, exceptions, historique et hausse de 2027."
 category: emploi
 ordre: 7
 date: 2026-12-15
-updated: 2026-12-15
+updated: 2027-01-01
 ---
 
 Le salaire minimum général au Québec est de **16,60 $ l'heure** depuis le 1er mai 2026. Pour les salariés au pourboire, il est de **13,30 $ l'heure**. Cette page donne les taux en vigueur, l'état de la hausse de 2027, les exceptions et l'historique, à partir des communiqués du gouvernement du Québec et de la CNESST.
@@ -25,9 +25,19 @@ Le salaire minimum général au Québec est de **16,60 $ l'heure** depuis le 1er
 
 Les taux au kilo visent les personnes affectées exclusivement à la cueillette durant une période de paie. Selon le communiqué de janvier 2026, cette hausse touche 258 900 personnes.
 
+## Salaire minimum par semaine, par mois et par année
+
+Au taux général de 16,60 $ l'heure, le salaire brut (avant impôt et cotisations) est le suivant. Calcul sur 52 semaines payées.
+
+| Semaine de travail | Par semaine | Par mois (moyenne) | Par année |
+|---|---|---|---|
+| 30 heures | 498 $ | 2 158 $ | 25 896 $ |
+| 35 heures | 581 $ | 2 517,67 $ | 30 212 $ |
+| 40 heures | 664 $ | 2 877,33 $ | 34 528 $ |
+
 ## Quelle hausse au 1er mai 2027?
 
-Aucun taux officiel n'a été trouvé au 15 décembre 2026. Deux repères aident à planifier :
+Aucun taux officiel n'a été trouvé au 1er janvier 2027. Deux repères aident à planifier :
 
 - **Le moment de l'annonce.** Les trois dernières ont été faites en janvier : le 31 janvier 2024, le 31 janvier 2025 et le 22 janvier 2026, pour une entrée en vigueur le 1er mai.
 - **La cible du gouvernement.** La politique en place en 2026 vise un salaire minimum égal à environ 50 % du salaire horaire moyen. La hausse de 2026 portait ce ratio à près de 50 % pour 2026-2027.

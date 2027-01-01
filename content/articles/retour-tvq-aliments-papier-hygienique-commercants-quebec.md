@@ -1,6 +1,6 @@
 ---
 title: "La TVQ revient le 15 février 2027 sur des collations, des desserts individuels et le papier hygiénique : ce que les commerçants doivent savoir"
-titre_seo: "TVQ : retour le 15 février 2027 sur des aliments et le papier"
+titre_seo: "Retour de la TVQ le 15 février 2027 : liste des produits taxables"
 description: "La TVQ sera rétablie le 15 février 2027 sur sept catégories d'aliments, le papier hygiénique et les mouchoirs. Liste des produits et conseils aux commerçants."
 date: 2026-12-18
 updated: 2026-12-21

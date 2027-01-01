@@ -1,6 +1,6 @@
 ---
 title: "Impôt des PME au Québec : le taux passe de 3,2 % à 2,2 %, selon la date de début de votre exercice"
-titre_seo: "DPE au Québec : taux d'impôt des PME de 2,2 % au lieu de 3,2 %"
+titre_seo: "Taux d'imposition des PME au Québec en 2027 : 2,2 % ou 3,2 %"
 description: "Le taux d'impôt du Québec sur les premiers 500 000 $ des PME baisse à 2,2 % pour les exercices commencés après le 29 avril 2026. Conditions, dates, dividendes."
 date: 2026-12-18
 category: fiscalite

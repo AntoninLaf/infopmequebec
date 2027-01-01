@@ -13,8 +13,14 @@
 - Travaux avec Antonin : titres de recherche courts (`titre_seo`, 4 déc.), aucune sollicitation de liens (4 déc.), audit SEO et UI/UX (28 déc. : 13 pages qui débordaient sur téléphone corrigées, schémas sur les guides, /guides/ et /nouvelles/, Lighthouse mobile 100), retrait de la mention de l'éditeur (28 déc.).
 
 ### Search Console
-- Export de décembre non reçu au moment du rapport (aucun fichier dans editorial/gsc/ après celui du 4 déc., rien trouvé dans Google Drive). Bilan fait sans lui; il sera lu dès son dépôt.
-- Rappel du dernier export (8 nov. au 2 déc.) : 1 053 impressions, 9 clics, position moyenne d'environ 10; gains sur les sigles de programmes (PAPDE, IRIA, IRRT, EEC en positions 5 à 9), termes génériques loin derrière (45 à 62).
+- Export reçu le 1er janvier 2027 (8 nov. au 30 déc.; fichiers dans editorial/gsc/2027-01-01/).
+- **Décembre (1er au 30) : 82 clics, 4 600 impressions, CTR 1,8 %, position moyenne 9,5.** Novembre (8 au 30) : 6 clics, 840 impressions, position 11,4.
+- **Dépendance à une seule page** : Commission D'Astous, 51 clics sur 88 depuis le lancement (58 %). Pic du 11 au 22 déc. (64 clics), puis 8 clics du 23 au 30 déc. (fêtes et fin de l'actualité).
+- Deuxième moteur : cotisations de l'employeur, 13 clics et 911 impressions en deux semaines. Ensuite : subvention salariale (8 clics, CTR 4,2 %), PAPDE (4).
+- Salaire minimum : 349 impressions, 1 clic, position 10,5. À surveiller pour l'annonce de janvier.
+- Mobile : 20 clics sur 1 767 impressions (0 clic sur 259 au 2 déc.). L'effet des correctifs du 28 déc. n'est pas encore mesurable.
+- Génériques toujours loin : « subvention pme » 72, « financement pme québec » 58; ESSOR 46 en moyenne, PSCE 28.
+- Indexation : 45 pages indexées, 9 non indexées (3 redirections et 1 noindex, normales; 3 explorées et 2 détectées sans indexation). Aucune impression encore : /calendrier-fiscal-pme-quebec/ (en ligne depuis le 11 déc.) et /paupme-tarifs-douaniers-pret-150000-admissibilite/.
 - IndexNow : workflow réussi à chaque push vérifié (dernier : 30 déc.).
 
 ### Ce qui fonctionne
@@ -25,7 +31,7 @@
 - Salaire minimum 2027 : mise à jour de /salaire-minimum-quebec/, des cotisations et du calendrier fiscal le jour de l'annonce (annoncé fin janvier les années passées).
 - Bascules prévues : PDTS après le 11 janvier, services-conseils après le 15 janvier; guetter les dates PSCE volet 2 du printemps et une réouverture de CanExport PME.
 - Ressources de la file : aides pour démarrer une entreprise, pilier subventions salariales; article sur l'autorisation des aides ESSOR et DÉPART avant le 31 mars 2027 si la révision des aides ne change pas la donne.
-- Dès l'arrivée de l'export Search Console : retravailler titres et descriptions des pages en positions 3 à 15.
+- Export lu le 1er janvier : pages D'Astous, cotisations, salaire minimum, calendrier fiscal et « ce qui change » enrichies; titres TVQ, impôt des PME et PSCE refaits. Mesurer l'effet dans l'export de février.
 
 ## Novembre 2026 (rapport du 2026-12-01)
 

@@ -1,16 +1,16 @@
 ---
-title: "Cotisations de l'employeur au Québec en 2027 : RRQ, RQAP, assurance-emploi, FSS, normes du travail (taux et maximums)"
-titre_seo: "Cotisations de l'employeur 2027 au Québec : taux et maximums"
-description: "Taux et maximums 2027 des cotisations de l'employeur au Québec : RRQ (76 700 $), RQAP (106 000 $), assurance-emploi (70 800 $), FSS, normes du travail, FDRCMO."
+title: "Cotisations de l'employeur au Québec en 2027 : taux et maximums du RRQ, du RQAP, de l'assurance-emploi, du FSS, de la CNT et de la CNESST"
+titre_seo: "Cotisations employeur 2027 au Québec : taux RRQ, RQAP, AE, FSS"
+description: "Taux et maximums 2027 des cotisations de l'employeur au Québec : RRQ, RQAP, assurance-emploi, FSS, normes du travail, CNESST. Exemples de charges sociales."
 court: "Cotisations de l'employeur en 2027"
-resume: "Taux et maximums : RRQ, RQAP, assurance-emploi, FSS et normes du travail."
+resume: "Taux et maximums : RRQ, RQAP, assurance-emploi, FSS, normes du travail et CNESST."
 category: emploi
 ordre: 6
 date: 2026-12-14
-updated: 2026-12-14
+updated: 2027-01-01
 ---
 
-Chaque année, les maximums des cotisations sur la paie changent au 1er janvier. Cette page réunit les taux et les maximums de 2027 que doit appliquer un employeur du Québec : Régime de rentes du Québec (RRQ), Régime québécois d'assurance parentale (RQAP), assurance-emploi, Fonds des services de santé (FSS), cotisation aux normes du travail et Fonds de développement et de reconnaissance des compétences de la main-d'œuvre (FDRCMO). Chaque chiffre vient de Revenu Québec, d'Emploi et Développement social Canada ou de l'Agence du revenu du Canada (ARC), cités en bas de page.
+Chaque année, les maximums des cotisations sur la paie changent au 1er janvier. Cette page réunit les taux et les maximums de 2027 que doit appliquer un employeur du Québec : Régime de rentes du Québec (RRQ), Régime québécois d'assurance parentale (RQAP), assurance-emploi, Fonds des services de santé (FSS), cotisation aux normes du travail et Fonds de développement et de reconnaissance des compétences de la main-d'œuvre (FDRCMO). Chaque chiffre vient de Revenu Québec, d'Emploi et Développement social Canada, de l'Agence du revenu du Canada (ARC) ou de la CNESST, cités en bas de page.
 
 *Les chiffres de Revenu Québec visent les mesures annoncées avant le 11 décembre 2026. Cette page ne remplace pas votre logiciel de paie ni l'avis de votre comptable.*
 
@@ -24,11 +24,28 @@ Chaque année, les maximums des cotisations sur la paie changent au 1er janvier.
 | Assurance-emploi (taux du Québec) | 1,81 $ par 100 $ | 70 800 $ | 1 278,65 $ |
 | FSS | 1,25 % à 4,26 % selon la masse salariale | Aucun maximum par employé | — |
 | Normes du travail | 0,06 % | 106 000 $ | — |
+| CNESST (santé et sécurité du travail) | Propre à chaque employeur; taux moyen de 1,71 $ par 100 $ de masse salariale | 106 000 $ | — |
 | FDRCMO | 1 % de la masse salariale, moins les dépenses de formation admissibles | Seulement si la masse salariale dépasse 2 millions de dollars | — |
 
-## Régime de rentes du Québec (RRQ)
+## Combien coûtent les charges sociales d'un employé en 2027?
 
-L'employeur verse une cotisation égale à celle de l'employé. Le taux ne change pas en 2027; les plafonds augmentent.
+Voici notre calcul, à partir des taux de 2027, pour trois salaires annuels. Il vise un employé à temps plein toute l'année, dans une PME dont la masse salariale totale est de 1 million de dollars ou moins, hors des secteurs primaire et manufacturier.
+
+| Cotisation de l'employeur | Salaire de 40 000 $ | Salaire de 60 000 $ | Salaire de 90 000 $ |
+|---|---|---|---|
+| RRQ | 2 299,50 $ | 3 559,50 $ | 5 039,60 $ |
+| RQAP | 240,80 $ | 361,20 $ | 541,80 $ |
+| Assurance-emploi | 722,40 $ | 1 083,60 $ | 1 278,65 $ |
+| FSS (taux de 1,65 %) | 660,00 $ | 990,00 $ | 1 485,00 $ |
+| Normes du travail | 24,00 $ | 36,00 $ | 54,00 $ |
+| **Total, avant la CNESST** | **3 946,70 $** | **6 030,30 $** | **8 399,05 $** |
+| Part du salaire | environ 9,9 % | environ 10,1 % | environ 9,3 % |
+
+Il faut y ajouter la cotisation à la CNESST, selon le taux propre à l'entreprise, et le FDRCMO si la masse salariale dépasse 2 millions de dollars. Les vacances, les congés payés et les assurances collectives ne sont pas inclus. L'assurance-emploi est calculée à 1,4 fois la cotisation de l'employé, arrondie au cent.
+
+## RRQ : taux de cotisation et maximum en 2027
+
+Au Régime de rentes du Québec (RRQ), l'employeur verse une cotisation égale à celle de l'employé. Le taux ne change pas en 2027; les plafonds augmentent.
 
 | | 2026 | 2027 |
 |---|---|---|
@@ -44,9 +61,9 @@ L'employeur verse une cotisation égale à celle de l'employé. Le taux ne chang
 
 La deuxième cotisation supplémentaire ne touche que la partie du salaire située entre le maximum des gains admissibles et le maximum supplémentaire, soit entre 76 700 $ et 87 400 $ en 2027. Pour un employé qui gagne 87 400 $ ou plus, l'employeur verse donc au plus 5 039,60 $ au RRQ en 2027 (4 611,60 $ + 428 $).
 
-## Régime québécois d'assurance parentale (RQAP)
+## RQAP : taux de cotisation et maximum en 2027
 
-Les taux restent ceux de 2026, après la baisse de cette année-là. Le maximum de revenus assurables passe de 103 000 $ à 106 000 $.
+Les taux du Régime québécois d'assurance parentale (RQAP) restent ceux de 2026, après la baisse de cette année-là. Le maximum de revenus assurables passe de 103 000 $ à 106 000 $.
 
 | | 2026 | 2027 |
 |---|---|---|
@@ -56,7 +73,7 @@ Les taux restent ceux de 2026, après la baisse de cette année-là. Le maximum 
 | Taux de l'employeur | 0,602 % | 0,602 % |
 | Cotisation maximale de l'employeur | 620,06 $ | 638,12 $ |
 
-## Assurance-emploi : taux réduit du Québec
+## Assurance-emploi 2027 : taux réduit du Québec
 
 Parce que le RQAP verse les prestations de maternité et parentales au Québec, les employés et les employeurs québécois paient un taux d'assurance-emploi plus bas que dans le reste du Canada. L'employeur paie 1,4 fois la cotisation de l'employé.
 
@@ -70,9 +87,9 @@ Parce que le RQAP verse les prestations de maternité et parentales au Québec, 
 
 Hors Québec, le taux de l'employé est de 1,64 $ par 100 $ en 2027 (2,30 $ pour l'employeur). Ce taux ne s'applique pas aux employés qui travaillent au Québec.
 
-## Fonds des services de santé (FSS)
+## FSS : taux de l'employeur en 2027
 
-Le taux du FSS dépend de la **masse salariale totale** de l'employeur, et non du salaire de chaque employé. Le tableau de 2027 est identique à celui de 2026.
+Le taux de cotisation au Fonds des services de santé (FSS) va de **1,25 % à 4,26 %** en 2027. Il dépend de la **masse salariale totale** de l'employeur, et non du salaire de chaque employé. Le tableau de 2027 est identique à celui de 2026.
 
 | Masse salariale totale | Employeurs des secteurs primaire et manufacturier | Autres employeurs (sauf secteur public) |
 |---|---|---|
@@ -84,7 +101,7 @@ Les employeurs du secteur public paient 4,26 % quelle que soit leur masse salari
 
 **Congé de cotisation pour l'agriculture, la foresterie et la pêche.** Pour 2026 et 2027, certains employeurs de ces secteurs peuvent bénéficier d'un congé temporaire de cotisation au FSS, total ou partiel (réduction de 50 %). Revenu Québec précise qu'il faut quand même déterminer le taux selon la masse salariale totale. Vérifiez les conditions auprès de Revenu Québec.
 
-## Cotisation relative aux normes du travail
+## Normes du travail (CNT) : taux et maximum en 2027
 
 - **Taux** : 0,06 % de la rémunération assujettie versée aux employés dans l'année.
 - **Maximum** : 106 000 $ de rémunération par employé en 2027 (103 000 $ en 2026).
@@ -100,9 +117,15 @@ Les employeurs du secteur public paient 4,26 % quelle que soit leur masse salari
 
 Le FDRCMO finance notamment les appels de projets Productivité-Compétences de la CPMT, dont l'appel [Formation aux gestionnaires](/productivite-competences-formation-gestionnaires-pme/).
 
-## Et la CNESST?
+## CNESST : taux moyen et maximum assurable en 2027
 
-La cotisation à la Commission des normes, de l'équité, de la santé et de la sécurité du travail (CNESST) pour la santé et la sécurité du travail n'a pas de taux unique : chaque employeur reçoit son propre taux, selon son unité de classification et son dossier. Elle n'est donc pas dans le tableau. La déclaration des salaires se fait chaque année (avant le 15 mars selon le guide de l'an dernier : voir notre [calendrier fiscal](/calendrier-fiscal-pme-quebec/)).
+- **Salaire maximum annuel assurable** : 106 000 $ en 2027 (103 000 $ en 2026).
+- **Maximum hebdomadaire assurable** : 2 032,99 $ en 2027 (1 975,45 $ en 2026).
+- **Taux moyen** : 1,71 $ par 100 $ de masse salariale en 2027, en hausse par rapport à 2026.
+
+Ce taux moyen est un repère, pas le vôtre. La cotisation à la Commission des normes, de l'équité, de la santé et de la sécurité du travail (CNESST) pour la santé et la sécurité du travail n'a pas de taux unique : chaque employeur reçoit son propre taux, selon son unité de classification et son dossier.
+
+La Déclaration des salaires de 2026 doit être transmise à la CNESST **avant le 15 mars 2027**, même si l'entreprise n'a versé aucun salaire (voir notre [calendrier fiscal](/calendrier-fiscal-pme-quebec/)).
 
 ## Notre analyse : ce que les PME doivent savoir
 
@@ -125,4 +148,7 @@ Pour le taux horaire minimum à respecter, voir notre page [salaire minimum au Q
 - Emploi et Développement social Canada — [La Commission de l'assurance-emploi du Canada confirme le taux de cotisation à l'assurance-emploi pour 2027](https://www.canada.ca/en/employment-social-development/news/2026/09/canada-employment-insurance-commission-confirms-2027-employment-insurance-premium-rate.html) (14 septembre 2026)
 - Agence du revenu du Canada — [Taux de cotisation à l'AE et maximums](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html)
 - Agence du revenu du Canada — [T4127, Formules pour le calcul des retenues sur la paie, 124e édition, en vigueur le 1er janvier 2027](https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html) (confirmation des chiffres RRQ et RQAP de 2027)
+- CNESST — [Salaire maximum annuel assurable](https://www.cnesst.gouv.qc.ca/fr/demarches-formulaires/employeurs/assurance-sante-securite-travail/tarification/annexes-tableaux/salaire-maximum-annuel-assurable)
+- CNESST — [La CNESST fixe le taux moyen de cotisation pour l'année 2027](https://www.quebec.ca/nouvelles/actualites/details/financement-du-regime-quebecois-de-sante-et-de-securite-du-travail-pour-2027-la-cnesst-fixe-le-taux-moyen-de-cotisation-pour-lannee-2027-71222) (16 juin 2026)
+- CNESST — [Guide de la Déclaration des salaires 2026](https://www.cnesst.gouv.qc.ca/sites/default/files/documents/guide-declaration-salaires2025.pdf) (janvier 2027)
 - Québec.ca — [Taux de cotisation au RQAP](https://www.quebec.ca/entreprises-et-travailleurs-autonomes/administrer-gerer/embauche-gestion-personnel/assurance-parentale/taux-cotisations) (chiffres de 2026)

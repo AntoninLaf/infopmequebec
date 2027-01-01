@@ -26,6 +26,18 @@ Le site francophone le plus fiable et le plus rapide pour savoir quelles aides f
 5. **Ressource citable** : « Calendrier des subventions 2027 » = la page /calendrier/ (titre et année automatiques depuis le 2026-12-28). Ne pas créer une deuxième page : elle lui ferait concurrence. L'enrichir en ajoutant le champ `deadline` aux articles.
 6. Catégorie règles : hausse du salaire minimum 2027 dès l'annonce officielle (requête « salaire minimum québec 2027 » déjà vue).
 
+## Search Console — bilan du 2027-01-01 (détail dans RAPPORTS.md, fichiers dans editorial/gsc/2027-01-01/)
+Ce qui gagne, par ordre de rendement :
+1. **Expliquer une nouvelle mesure ou un nouvel organisme du gouvernement dans les 24 à 48 h** (Commission D'Astous : 51 clics). Les gens cherchent « c'est quoi », « qu'est-ce que » et le nom écrit sans accent ni apostrophe. Commencer l'article par une définition, avec un sous-titre « Qu'est-ce que…? ».
+2. **Les taux annuels officiels** (cotisations 2027) : « taux fss 2027 », « taux cotisation rrq 2027 », « cnt 2027 », « maximum cnesst 2027 ». Un sous-titre par cotisation avec le sigle et l'année.
+3. Les noms et sigles de programmes peu couverts (PAPDE, PDTS, IRRT).
+Ce qui ne gagne pas encore : ESSOR, PSCE et les termes génériques (autorité insuffisante). Ne pas y mettre plus d'une mise à jour par mois.
+À faire :
+- **Salaire minimum 2027 : priorité absolue de janvier.** Dernières annonces : 22 et 31 janvier. Vérifier la page des nouvelles du ministère du Travail à chaque passage dès le 15 janvier. Le jour de l'annonce : page /salaire-minimum-quebec/ (titre avec le nouveau taux, tableau par semaine, mois et année), cotisations, calendrier fiscal, ce qui change, et un article de nouvelle.
+- Commission D'Astous : revérifier les deux pages de Québec.ca chaque semaine (date de fin, rapport, rencontres).
+- « priorités locales emploi été canada » (22 impressions) : section à ajouter à l'article EEC si une source officielle le permet.
+- « mapaq subvention » (15 impressions, position 25) : quatre articles MAPAQ publiés; envisager un guide « Subventions du MAPAQ pour les entreprises ».
+
 ## Occasions SEO au-delà des nouvelles (file, ajoutée le 2026-12-11 à la demande d'Antonin)
 Une ressource de référence par semaine minimum (voir CLAUDE.md). Constat Search Console : on gagne sur les sigles et noms de programmes (positions 5 à 9), on perd sur les termes génériques (45 à 60). Les pages de référence permanentes et citables bâtissent l'autorité sans sollicitation.
 Publiées :

@@ -23,7 +23,7 @@ Pour les taux, maximums et mesures qui changent au tournant de l'année, voir [c
 | Vendredi 15 janvier 2027 | Employeurs qui versent leurs retenues à Revenu Québec chaque trimestre | Paiement des retenues et cotisations d'octobre à décembre 2026 |
 | Lundi 1er mars 2027 | Tous les employeurs | Transmission des relevés 1 et des feuillets T4 de 2026 (le dernier jour de février tombe un dimanche) |
 | Lundi 1er mars 2027 | Employeurs | Paiement à Revenu Québec de la cotisation aux normes du travail et, s'il y a lieu, de la cotisation au FDRCMO (avec le sommaire 1) |
-| Avant le 15 mars 2027 | Employeurs inscrits à la CNESST | Déclaration des salaires de 2026 (date du guide de l'an dernier : voir plus bas) |
+| Avant le 15 mars 2027 | Employeurs inscrits à la CNESST | Déclaration des salaires de 2026 |
 | Lundi 15 mars 2027 | Particuliers qui doivent verser des acomptes provisionnels au fédéral | 1er acompte de 2027 |
 | Vendredi 30 avril 2027 | Particuliers, dont les travailleurs autonomes | Paiement du solde d'impôt de 2026 (fédéral et Québec) |
 | Mardi 15 juin 2027 | Travailleurs autonomes (et leur conjoint) | Production de la déclaration de revenus de 2026 (fédéral et Québec) |
@@ -77,7 +77,7 @@ Une société qui exploite une entreprise au Québec produit aussi une déclarat
 
 ## CNESST : la déclaration des salaires
 
-Tout employeur ayant un établissement au Québec et au moins un travailleur doit être inscrit à la CNESST et transmettre chaque année une **Déclaration des salaires**, même s'il n'a versé aucun salaire durant l'année. Pour la déclaration de 2025, le guide de la CNESST fixait la date limite « avant le 15 mars 2026 ». Le guide de la déclaration de 2026, à transmettre en 2027, n'était pas encore publié au moment de notre vérification : nous ajouterons sa date dès sa publication. La déclaration se fait en ligne, dans l'espace sécurisé de la CNESST; un formulaire papier existe aussi.
+Tout employeur ayant un établissement au Québec et au moins un travailleur doit être inscrit à la CNESST et transmettre chaque année une **Déclaration des salaires**, même s'il n'a versé aucun salaire durant l'année. La déclaration de 2026 doit être transmise **avant le 15 mars 2027**, selon le guide de la CNESST publié en janvier 2027. Un retard peut entraîner une pénalité de 25 $ à 2 500 $, en plus d'intérêts. Le salaire maximum annuel assurable est de 103 000 $ pour 2026 et de 106 000 $ pour 2027. La déclaration se fait en ligne, dans l'espace sécurisé de la CNESST; un formulaire papier existe aussi.
 
 ## Les échéances des mesures fiscales et des aides que nous suivons
 
@@ -119,5 +119,5 @@ Les dates limites des programmes d'aide ouverts sont aussi dans notre [calendrie
 - Agence du revenu du Canada — [Quand produire votre déclaration de revenus des sociétés](https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/societes/declaration-revenus-societes/quand-devez-vous-produire-votre-declaration-revenus-societes.html)
 - Agence du revenu du Canada — [Dates limites de paiement des sociétés](https://www.canada.ca/fr/agence-revenu/services/impot/entreprises/sujets/societes/paiements-societes/payer-a-temps.html)
 - Gouvernement du Canada — [Dates limites de production des déclarations de revenus pour les entreprises et les travailleurs indépendants](https://www.canada.ca/fr/services/impots/ressources-intention-des-petites-et-moyennes-entreprises/dates-limites-production-declarations-revenus-2026-entreprises-canadiennes-travailleurs-independants.html)
-- CNESST — [Guide de la déclaration des salaires 2025](https://www.cnesst.gouv.qc.ca/sites/default/files/documents/guide-declaration-salaires2025.pdf)
+- CNESST — [Guide de la Déclaration des salaires 2026](https://www.cnesst.gouv.qc.ca/sites/default/files/documents/guide-declaration-salaires2025.pdf)
 - Ministère des Finances du Québec — [Bulletin d'information 2026-9](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/FR/BULFR_2026-9.pdf) (C3i, congé fiscal, taxe sur les carburants)

@@ -82,7 +82,7 @@ def responsive_tables(h):
         def row(r):
             it = iter(heads)
             return re.sub(r"<td([^>]*)>(.*?)</td>",
-                          lambda c: f'<td role="cell" data-label="{next(it, "")}"{c.group(1)}><div>{c.group(2)}</div></td>',
+                          lambda c: f'<td role="cell" data-label="{nbsp(next(it, ""))}"{c.group(1)}><div>{c.group(2)}</div></td>',
                           r.group(0), flags=re.S).replace("<tr>", '<tr role="row">')
         t = re.sub(r"<tr>.*?</tr>", row, t, flags=re.S)
         t = t.replace("<th>", '<th role="columnheader" scope="col">')

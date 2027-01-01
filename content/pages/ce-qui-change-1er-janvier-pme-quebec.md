@@ -7,7 +7,7 @@ resume: "Cotisations, impôt, dividendes, TVQ et carburants : les changements po
 category: fiscalite
 ordre: 8
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2027-01-01
 ---
 
 Chaque 1er janvier, les plafonds des cotisations sur la paie, les tables d'impôt et plusieurs mesures fiscales changent. Cette page réunit ce qui change pour une PME du Québec au tournant de 2027, avec la date d'entrée en vigueur et la source officielle de chaque mesure. Elle distingue ce qui s'applique déjà de ce qui est seulement annoncé.
@@ -19,7 +19,7 @@ Chaque 1er janvier, les plafonds des cotisations sur la paie, les tables d'impô
 | Date | Mesure | Ce qui change | Statut |
 |---|---|---|---|
 | 21 décembre 2026 | Taxe sur les carburants | Baisse de 7 ¢/L : 12,2 ¢/L pour l'essence, 13,2 ¢/L pour le mazout, qui inclut le diesel | En vigueur jusqu'au 31 décembre 2027 |
-| 1er janvier 2027 | Cotisations de l'employeur | Nouveaux maximums : RRQ 76 700 $, RQAP 106 000 $, assurance-emploi 70 800 $ | Confirmé |
+| 1er janvier 2027 | Cotisations de l'employeur | Nouveaux maximums : RRQ 76 700 $, RQAP 106 000 $, assurance-emploi 70 800 $, CNESST 106 000 $ | Confirmé |
 | 1er janvier 2027 | Impôt du Québec des particuliers (retenues à la source) | Paramètres indexés de 3,15 % | Confirmé |
 | 1er janvier 2027 (exercice civil) | Déduction pour petite entreprise | Taux de 2,2 % au lieu de 3,2 % sur les premiers 500 000 $, pour les années d'imposition qui débutent après le 29 avril 2026 | Annoncé le 29 avril 2026 |
 | Dividendes reçus après le 31 décembre 2026 | Crédit d'impôt pour dividendes non déterminés | 2,69 % du montant majoré au lieu de 3,42 % | Annoncé le 29 avril 2026 |
@@ -40,6 +40,7 @@ Les taux de cotisation de l'employeur bougent peu; ce sont surtout les plafonds 
 | Assurance-emploi (taux du Québec) | 1,29 $ (employé) et 1,81 $ (employeur) par 100 $, maximum de 70 800 $ | Maximum de 68 900 $ en 2026 |
 | Fonds des services de santé (FSS) | 1,65 % sous 1 M$ de masse salariale (1,25 % dans les secteurs primaire et manufacturier), jusqu'à 4,26 % à partir de 7,8 M$ | Tableau identique à celui de 2026 |
 | Cotisation relative aux normes du travail | Maximum de rémunération de 106 000 $ | 103 000 $ en 2026 |
+| CNESST (santé et sécurité du travail) | Salaire maximum assurable de 106 000 $; taux moyen de 1,71 $ par 100 $ de masse salariale | 103 000 $ en 2026; taux moyen en hausse |
 
 Le congé temporaire de cotisation au FSS pour certains employeurs de l'agriculture, de la foresterie et de la pêche s'applique « pour les années 2026 et 2027 », selon Revenu Québec. Le détail de chaque cotisation, avec les chiffres de 2026, est dans notre page [cotisations de l'employeur au Québec](/cotisations-employeur-quebec/).
 
@@ -105,6 +106,7 @@ Cette page sera mise à jour en janvier 2027 (salaire minimum, TVQ sur les biens
 
 ## Sources
 
+- CNESST — [Salaire maximum annuel assurable](https://www.cnesst.gouv.qc.ca/fr/demarches-formulaires/employeurs/assurance-sante-securite-travail/tarification/annexes-tableaux/salaire-maximum-annuel-assurable) et [taux moyen de cotisation pour 2027](https://www.quebec.ca/nouvelles/actualites/details/financement-du-regime-quebecois-de-sante-et-de-securite-du-travail-pour-2027-la-cnesst-fixe-le-taux-moyen-de-cotisation-pour-lannee-2027-71222)
 - Revenu Québec — [Employeur : principaux changements pour l'année 2027](https://www.revenuquebec.ca/fr/entreprises/retenues-a-la-source-et-cotisations-de-lemployeur/employeur-principaux-changements-2027/) (RRQ, RQAP, FSS, normes du travail, indexation, tables d'impôt)
 - Revenu Québec — [Employeur : principaux changements pour l'année 2026](https://www.revenuquebec.ca/fr/entreprises/retenues-a-la-source-et-cotisations-de-lemployeur/employeur-principaux-changements-2027/employeur-principaux-changements-2026/) (chiffres de 2026)
 - Emploi et Développement social Canada — [La Commission de l'assurance-emploi du Canada confirme le taux de cotisation pour 2027](https://www.canada.ca/en/employment-social-development/news/2026/09/canada-employment-insurance-commission-confirms-2027-employment-insurance-premium-rate.html) (14 septembre 2026)
